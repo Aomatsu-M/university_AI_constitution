@@ -63,11 +63,23 @@
         "https://www.pref.gunma.jp/page/3563.html",
         "https://search.keinet.ne.jp/search/pref_search?pref=10"
       ]
+    },
+    {
+      "id": "05",
+      "name": "埼玉",
+      "prefectures": [
+        "埼玉県"
+      ],
+      "rosterUrls": [
+        "https://www.mext.go.jp/b_menu/link/1401818.htm",
+        "https://search.keinet.ne.jp/search/pref_search?pref=11",
+        "https://search.keinet.ne.jp/search/pref_search?region=2"
+      ]
     }
   ],
   "nextBatch": {
     "id": "05",
-    "name": "埼玉",
+    "name": "埼玉（残りの私立大学）",
     "prefectures": [
       "埼玉県"
     ]
@@ -1975,16 +1987,18 @@
     },
     {
       "id": "KK-U27",
-      "name": "桐生大学",
+      "name": "ぐんま未来大学",
       "prefecture": "群馬県",
       "region": "関東",
       "sector": "私立",
-      "aliases": [],
+      "aliases": [
+        "桐生大学"
+      ],
       "domain": "kiryu-u.ac.jp",
       "checkedOn": "2026-12-24",
       "batch": "04",
       "status": "公開資料未発見",
-      "followUp": "検索で見つかった募集要項は2024年度まで。2027年度版と学生便覧を再調査。",
+      "followUp": "2026年4月に桐生大学から改称。旧ドメインの検索では募集要項が2024年度までしか見つからない。改称後のサイトで2027年度の要項と学生便覧を再調査。",
       "scopes": []
     },
     {
@@ -2102,6 +2116,229 @@
       "status": "文書名のみ確認",
       "followUp": "本部は伊勢崎キャンパス。留学生の手引の該当箇所、履修要項、課題レポートの作成上の注意を次に読む。",
       "scopes": []
+    },
+    {
+      "id": "ST-U01",
+      "name": "埼玉大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "saitama-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "学内",
+      "followUp": "学生向け通知の本文を最優先で確認する。募集要項での扱いも再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "ST-U02",
+      "name": "埼玉県立大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "spu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "文書名のみ確認",
+      "followUp": "高等教育開発センターのページに基本方針のPDFがある。本文を最優先で確認する。",
+      "scopes": []
+    },
+    {
+      "id": "ST-U03",
+      "name": "浦和大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "urawa.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "学内",
+      "followUp": "2027年度の募集要項のうち、事前提出の小論文での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "ST-U04",
+      "name": "共栄大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyoei.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "公開資料未発見",
+      "followUp": "2027年度の入学試験要項は、検索の抽出範囲に生成AIの記載がない。要項の全文と学生便覧、シラバスを再調査。",
+      "scopes": []
+    },
+    {
+      "id": "ST-U05",
+      "name": "埼玉医科大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "saitama-med.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "入試のみ",
+      "followUp": "在学生向けの資料を再調査。併設の短期大学には2023年の学生向け通知があるが、短期大学単独の資料のため収録していない。",
+      "scopes": [
+        "入試"
+      ]
+    },
+    {
+      "id": "ST-U06",
+      "name": "埼玉学園大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "saigaku.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "授業限定",
+      "followUp": "全学の方針と募集要項での扱いを再調査。",
+      "scopes": [
+        "授業限定"
+      ]
+    },
+    {
+      "id": "ST-U07",
+      "name": "埼玉工業大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "sit.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "学内・入試",
+      "followUp": "2027年度の総合型選抜課題と、2026年度の学生便覧での扱いを再調査。",
+      "scopes": [
+        "学内",
+        "入試"
+      ]
+    },
+    {
+      "id": "ST-U08",
+      "name": "十文字学園女子大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "jumonji-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "学内",
+      "followUp": "ガイドラインの教育・研究・業務の各項目を全文で確認する。総合型選抜の事前レポートは生成AIを題材に選べるが、作成時の利用条件は確認できていない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "ST-U09",
+      "name": "城西大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "josai.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "学内",
+      "followUp": "情報推進課の生成AIガイドラインの本文と、総合型選抜の課題レポートでの扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "ST-U10",
+      "name": "尚美学園大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "shobi-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "学内・入試",
+      "followUp": "2023年10月の大学の方針の本文と、ほかの選抜区分の要項を再調査。",
+      "scopes": [
+        "学内",
+        "入試"
+      ]
+    },
+    {
+      "id": "ST-U11",
+      "name": "駿河台大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "surugadai.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "学内",
+      "followUp": "募集要項での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "ST-U12",
+      "name": "聖学院大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "seigakuin-univ.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "学内",
+      "followUp": "旧ドメイン seigakuin.jp も検索対象。2024年のガイドラインの本文と、入試要項での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "ST-U13",
+      "name": "西武文理大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "bunri-c.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "公開資料未発見",
+      "followUp": "生成AIを題材にした入試課題はあるが、利用条件を示す資料ではない。学生便覧と2027年度の選抜要項を再調査。",
+      "scopes": []
+    },
+    {
+      "id": "ST-U14",
+      "name": "日本栄養大学",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [
+        "女子栄養大学"
+      ],
+      "domain": "eiyo.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "05",
+      "status": "学内・入試",
+      "followUp": "2026年4月に女子栄養大学から改称。学生に別途示された基本方針と、改称後の学内資料を再調査。",
+      "scopes": [
+        "学内",
+        "入試"
+      ]
     }
   ],
   "documents": [
@@ -5565,6 +5802,553 @@
       ],
       "checkedOn": "2026-12-24",
       "batch": "04"
+    },
+    {
+      "id": "ST-D01",
+      "universityIds": [
+        "ST-U01"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "教職員",
+      "title": "埼玉大学教職員における生成AI利活用基本ガイドライン（教育関係の留意事項を含む）",
+      "dateLabel": "2023-07-27",
+      "documentDate": "2023-07-27",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "レポートなどでの利用を認めるか禁じるかを学生に明確に示し、認める場合は使ったAIの種類と部分の明記を勧める。評価では、授業中に書かせる、提出物を説明させてから採点する、口述試験を併せるなどの方法を挙げる。",
+      "note": "判別ツールは確実ではないとする。指示に従わない場合のペナルティも事前に伝えるよう求める。",
+      "tags": [
+        "授業",
+        "教員の指示",
+        "レポート",
+        "評価",
+        "口頭試問",
+        "試験",
+        "検出ツール",
+        "利用申告",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "ST-D01-S1",
+        "ST-D01-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D02",
+      "universityIds": [
+        "ST-U01"
+      ],
+      "scope": "学内",
+      "kind": "学長メッセージ",
+      "audience": "学生",
+      "title": "学生の皆さんへ 新年度学長メッセージ「生成AIの利用について」",
+      "dateLabel": "2025年4月",
+      "documentDate": null,
+      "year": 2025,
+      "academicYear": null,
+      "summary": "楽だからとAIに頼って考えることをやめると、能力を高める機会を失うと注意する。思考力を伸ばす使い方を各自で工夫するよう求める。",
+      "note": "年月は掲載ファイル名による。レポートなどの具体的な可否は示していない。",
+      "tags": [
+        "学習過程"
+      ],
+      "sourceIds": [
+        "ST-D02-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D03",
+      "universityIds": [
+        "ST-U03"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教員",
+      "title": "浦和大学生成AI利用に関するガイドライン",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "大学として一律には禁止しない。レポートや卒業論文で使う場合は、事前に担当教員の了解を得る。出力をそのまま提出することは剽窃に当たる。",
+      "note": "アイデア出しや、自分の文章の添削・推敲を活用例に挙げる。日付は本文で確認できていない。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "事前確認",
+        "丸写し",
+        "アイデア出し",
+        "校正",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "ST-D03-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D04",
+      "universityIds": [
+        "ST-U05"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型・帰国生・一般・共通テスト利用選抜",
+      "audience": "志願者",
+      "title": "2027年度 SMU学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "自己推薦文などは、AIや他者に作らせず、志願者本人が考えて作ったものを提出する。",
+      "note": "自己推薦文は所定の様式に自筆で書く。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "ST-D04-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D05",
+      "universityIds": [
+        "ST-U06"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "AI（人工知能）の履修者",
+      "title": "AI（人工知能）「評価方法」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "AIの使用は禁じないが、AIの成果物を自分の意見と偽ることは禁じる。AIを使う演習課題は例外とする。",
+      "note": "当該科目に限る。年度は掲載URLによる。",
+      "tags": [
+        "授業",
+        "評価",
+        "丸写し"
+      ],
+      "sourceIds": [
+        "ST-D05-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D06",
+      "universityIds": [
+        "ST-U07"
+      ],
+      "scope": "学内",
+      "kind": "学長通知",
+      "audience": "学生",
+      "title": "ChatGPTなど生成AI使用の取扱いについて",
+      "dateLabel": "2023-06-15",
+      "documentDate": "2023-06-15",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "目的に応じて適切に使うことを基本とする。レポートや卒業論文は学生本人が書くことを前提とし、出力をそのまま転記すると不正行為になる可能性がある。",
+      "note": "授業での使用は担当教員の指示に従う。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "丸写し",
+        "不正行為",
+        "教員の指示",
+        "研究"
+      ],
+      "sourceIds": [
+        "ST-D06-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D07",
+      "universityIds": [
+        "ST-U07"
+      ],
+      "scope": "学内",
+      "kind": "法人の基本方針",
+      "audience": "教職員",
+      "title": "学校法人智香寺学園 生成AI利用に関する基本的方針（教職員向け）",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "教育・研究・事務の発展や効率化に向けた活用を期待する。個人情報と機密事項の入力は禁じ、学生や生徒がAIに頼りすぎないよう注意を促す。",
+      "note": "掲載URLは2024年9月。埼玉工業大学を設置する法人の方針。",
+      "tags": [
+        "業務",
+        "研究",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "ST-D07-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D08",
+      "universityIds": [
+        "ST-U07"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜課題",
+      "audience": "工学部情報システム学科の志願者",
+      "title": "2026年度 総合型選抜課題（工学部 情報システム学科）",
+      "dateLabel": "2026年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "出願時に出す課題レポートでAIを使った場合は、使った箇所を示し、参考文献にツール名を書く。",
+      "note": "生成AIの利点と課題を論じる選択課題もある。2027年度版は未確認。",
+      "tags": [
+        "入試",
+        "レポート",
+        "利用申告",
+        "引用・出典明示"
+      ],
+      "sourceIds": [
+        "ST-D08-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D09",
+      "universityIds": [
+        "ST-U08"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教職員",
+      "title": "十文字学園女子大学における生成AI利用ガイドライン",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "AIの活用を進める立場をとる。そのうえで、学生の修学の妨げ、研究不正、秘密の漏えいを防ぐために一定の制限を設ける。",
+      "note": "教育・研究・業務ごとに留意事項をまとめた資料。確認できたのは全体方針までで、各項目の条件は未確認。日付も本文で確認できていない。",
+      "tags": [
+        "授業",
+        "研究",
+        "業務",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "ST-D09-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D10",
+      "universityIds": [
+        "ST-U08"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの考え方",
+      "audience": "学生・教職員",
+      "title": "生成系AIに関する本学の考え方と留意点",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "大学専用のAI環境（Gemini、Copilotなど）を用意し、学習や研究での適切な利用を勧める。引用するときは、AIを使ったことも含めて出典を明記する。",
+      "note": "回答は複数の情報源で裏付ける。個人情報や大学の内部資料は入力しない。",
+      "tags": [
+        "授業",
+        "引用・出典明示",
+        "利用申告",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "ST-D10-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D11",
+      "universityIds": [
+        "ST-U09"
+      ],
+      "scope": "学内",
+      "kind": "学長通知",
+      "audience": "学生",
+      "title": "生成系AI（ChatGPT等）利用上の留意点等について",
+      "dateLabel": "2023-05-19",
+      "documentDate": "2023-05-19",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "授業、課題、レポート試験での利用は、授業担当教員や指導教員の指示を受ける。自学自習、課外活動、就職活動での利用には効率化の効果を期待する。",
+      "note": null,
+      "tags": [
+        "授業",
+        "レポート",
+        "試験",
+        "教員の指示",
+        "学習支援",
+        "就職活動"
+      ],
+      "sourceIds": [
+        "ST-D11-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D12",
+      "universityIds": [
+        "ST-U09"
+      ],
+      "scope": "学内",
+      "kind": "図書館の教材",
+      "audience": "学生",
+      "title": "レポート・論文を書く前に 研究倫理について考えよう",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "課題やレポートは学生本人が作ることを基本とし、AIだけで完成させて提出することを認めない。利用の可否は授業担当教員の判断によるため、必ず確かめる。",
+      "note": "全面禁止の授業や、AIの種類と使ったプロンプトを文末に書かせる授業を例に挙げる。日付は確認できていない。",
+      "tags": [
+        "レポート",
+        "論文",
+        "全文生成",
+        "教員の指示",
+        "利用申告",
+        "プロンプト",
+        "プログラミング",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "ST-D12-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D13",
+      "universityIds": [
+        "ST-U10"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "2027年度 総合型選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "志願書や活動報告書などは、特別な指示がない限りAIを使えない。情報表現学科の作品には、指定のAI（Adobe Firefly）を使える分野があり、使い方と箇所を書いて提出する。",
+      "note": "実写映像、写真、音楽などの作品ではAIの使用を認めない。分野ごとの条件は要項で確認する。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "作品",
+        "利用申告"
+      ],
+      "sourceIds": [
+        "ST-D13-S1",
+        "ST-D13-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D14",
+      "universityIds": [
+        "ST-U10"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜（公募）",
+      "audience": "志願者",
+      "title": "2027年度 学校推薦型選抜（公募）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "志願書、活動報告書、小論文などの提出課題では、特別な指示がない限りAIの使用を認めない。",
+      "note": null,
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "ST-D14-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D15",
+      "universityIds": [
+        "ST-U10"
+      ],
+      "scope": "学内",
+      "kind": "図書館の教材",
+      "audience": "学生",
+      "title": "レポート作成ガイド",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "授業担当教員などが許可しない限り、AIは使えない。許可された場合の引用は、ツール名、入力した文章、参照日を示す。",
+      "note": "出典が明らかでない回答は引用しない。出力をそのまま自分の文章として出すことは剽窃とする。2023年10月の大学の方針に基づく。",
+      "tags": [
+        "レポート",
+        "教員の指示",
+        "引用・出典明示",
+        "プロンプト",
+        "出典確認",
+        "丸写し",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "ST-D15-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D16",
+      "universityIds": [
+        "ST-U11"
+      ],
+      "scope": "学内",
+      "kind": "学生向け通知",
+      "audience": "学生",
+      "title": "生成AI（ChatGPT等）利用上の注意点について",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "課題、レポート、論文に出力をそのまま使うと、著作権の侵害に当たる可能性がある。授業や課題、レポート試験などで使えるかは担当教員に確かめる。",
+      "note": "日付は本文で確認できていない。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "試験",
+        "事前確認",
+        "丸写し",
+        "著作権",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "ST-D16-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D17",
+      "universityIds": [
+        "ST-U12"
+      ],
+      "scope": "学内",
+      "kind": "注意喚起",
+      "audience": "学生",
+      "title": "ChatGPT等の生成系AIの利用に関する注意喚起",
+      "dateLabel": "2023-06-01",
+      "documentDate": "2023-06-01",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "課題、試験の解答、レポート、論文に出力をそのまま使わない。授業やゼミによって制限・禁止・活用が分かれるため、担当教員の指示に従う。",
+      "note": "日付は旧サイトの掲載URLによる。そのままの使用は、剽窃という不正行為に当たる可能性がある。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "試験",
+        "丸写し",
+        "不正行為",
+        "教員の指示",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "ST-D17-S1",
+        "ST-D17-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D18",
+      "universityIds": [
+        "ST-U14"
+      ],
+      "scope": "学内",
+      "kind": "学長通知",
+      "audience": "学生",
+      "title": "生成AIの利活用に関する本学の対応について",
+      "dateLabel": "2024年4月",
+      "documentDate": null,
+      "year": 2024,
+      "academicYear": null,
+      "summary": "一律には禁止しない。課題、論文、レポートの作成に直接使わず、アイデア出し、論点の整理、情報収集など、自分で考えるための補助として使う。",
+      "note": "授業での活用は担当教員の指示に従う。改称前の女子栄養大学と短期大学部の共通通知。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "教員の指示",
+        "アイデア出し",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "ST-D18-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
+    },
+    {
+      "id": "ST-D19",
+      "universityIds": [
+        "ST-U14"
+      ],
+      "scope": "入試",
+      "kind": "入試",
+      "audience": "志願者",
+      "title": "2027年度 学生募集要項「入学者選抜における生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類は受入方針を確かめ、自分の責任で十分に考えたものを提出する。",
+      "note": "確認した範囲では、AIの使用を全面的に禁じる文言はない。短期大学部と共通。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "ST-D19-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "05"
     }
   ],
   "sources": [
@@ -6491,6 +7275,138 @@
       "role": "本文掲載先",
       "url": "https://www.kyoai.ac.jp/information/20230720-7970/",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://www.saitama-u.ac.jp/media/20230727AIguideline.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D01-S2",
+      "role": "関連情報",
+      "url": "https://www.saitama-u.ac.jp/student_archives/202402-136.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://www.saitama-u.ac.jp/media/202504forstudents.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.urawa.ac.jp/urawa-info/important/8992",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://adm.saitama-med.ac.jp/wp-content/uploads/2026/07/fa58cf881ba4ac57b5c60b69b2ac25d2.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D05-S1",
+      "role": "本文掲載先",
+      "url": "https://www.saigaku.ac.jp/wp-content/uploads/syllabus/2026/syllabus_e/keikei_71",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D06-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sit.ac.jp/news/230615_1/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D07-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sit.ac.jp/information/disclose/240902_1/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D08-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sit.ac.jp/media/2026system.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D09-S1",
+      "role": "本文掲載先",
+      "url": "https://www.jumonji-u.ac.jp/campuslife/ai_guidelines/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D10-S1",
+      "role": "本文掲載先",
+      "url": "https://www.jumonji-u.ac.jp/campuslife/ai_chatgpt/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D11-S1",
+      "role": "本文掲載先",
+      "url": "https://www.josai.ac.jp/news-archive/aboutcgpt/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D12-S1",
+      "role": "本文掲載先",
+      "url": "https://libopac.josai.ac.jp/apply/path/ethics_jp.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D13-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shobi-u.ac.jp/pdf/entrance_examination/guideline/2027Sougou_requirements.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D13-S2",
+      "role": "関連情報",
+      "url": "https://www.shobi-u.ac.jp/entrance_examination/guidelines",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D14-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shobi-u.ac.jp/pdf/entrance_examination/guideline/2027Koubo_requirements.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D15-S1",
+      "role": "本文掲載先",
+      "url": "https://library.shobi-u.ac.jp/lib/ja/reportguide",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D16-S1",
+      "role": "本文掲載先",
+      "url": "https://www.surugadai.ac.jp/news/001166.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D17-S1",
+      "role": "本文掲載先",
+      "url": "https://www.seigakuin-univ.ac.jp/news/197/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D17-S2",
+      "role": "関連情報",
+      "url": "https://www.seigakuin.jp/news/info/20230601/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D18-S1",
+      "role": "本文掲載先",
+      "url": "https://www.eiyo.ac.jp/news/2024/041102.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-D19-S1",
+      "role": "本文掲載先",
+      "url": "https://www.eiyo.ac.jp/uploads/2026/07/2027%E3%80%90%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%E3%80%91(PDF).pdf",
+      "checkedOn": "2026-12-24"
     }
   ],
   "unverifiedDocuments": [
@@ -6637,6 +7553,62 @@
       "status": "レポートや課題の説明に、AIが生成したものへの言及があることを検索の抜粋で確認。文が途中で切れており、条件の内容は未確認。",
       "evidenceUrl": "https://www.tokyo-fukushi.ac.jp/foreignstudent/images/pdf/2025fsmanual_jp.pdf",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-L01",
+      "universityId": "ST-U01",
+      "title": "学習における生成AIの利用について（通知）",
+      "status": "2023年7月5日付、翌日掲載の学生向け通知。教職員向けガイドラインに、レポートや課題での利用は教員の指示に従うと定めた旨の記載。PDFの本文は未確認。",
+      "evidenceUrl": "https://www.saitama-u.ac.jp/student_archives/2023/2023-0706-1108-9.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-L02",
+      "universityId": "ST-U02",
+      "title": "生成AIの利活用に関する基本方針（学生向け）",
+      "status": "高等教育開発センターのページで文書名を確認。2023年9月に策定・公表したことを事業報告書で確認。本文は未確認。",
+      "evidenceUrl": "https://www.spu.ac.jp/about/facilities/tabid603.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-L03",
+      "universityId": "ST-U02",
+      "title": "教育における生成AIに関する基本方針（教員向け）",
+      "status": "2023年9月に策定したことを事業報告書で確認。本文は未確認。",
+      "evidenceUrl": "https://www.spu.ac.jp/Portals/0/zaimu/R5%E6%B1%BA%E7%AE%97/03.05jigyouhoukokusyo.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-L04",
+      "universityId": "ST-U09",
+      "title": "生成AIガイドライン",
+      "status": "情報推進課のページで文書名のみ確認。",
+      "evidenceUrl": "https://www.josai.ac.jp/inforesearch/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-L05",
+      "universityId": "ST-U10",
+      "title": "レポート課題における生成系AI（ChatGPT等）の利用について",
+      "status": "2023年10月の大学の方針。図書館のレポート作成ガイドで文書名と一部の内容を確認。原文は未確認。",
+      "evidenceUrl": "https://library.shobi-u.ac.jp/lib/ja/reportguide",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-L06",
+      "universityId": "ST-U12",
+      "title": "生成系AI利用ガイドライン",
+      "status": "2024年4月の制定のお知らせで、活用と安全な利用を目的とすることを確認。本文は未確認。",
+      "evidenceUrl": "https://www.seigakuin.jp/news/info/20240415/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "ST-L07",
+      "universityId": "ST-U14",
+      "title": "生成AIの活用に関する基本方針（学生向け）",
+      "status": "2024年4月の通知に、学生へ別途示す旨の記載。本文は未確認。",
+      "evidenceUrl": "https://www.eiyo.ac.jp/news/2024/041102.html",
+      "checkedOn": "2026-12-24"
     }
   ],
   "previousVersions": [
@@ -6708,6 +7680,41 @@
       "versionLabel": "初版 2023-12-21",
       "url": "https://www.gunma-u.ac.jp/studentlife/stu010/g170739",
       "note": "法人運営の資料で制定日を確認。初版の本文は未確認。同じURLが第2版に差し替えられている。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "ST-D02",
+      "versionLabel": "2024年度",
+      "url": "https://www.saitama-u.ac.jp/media/202404forstudents.pdf",
+      "note": "前年度の学長メッセージも同じ趣旨。誤情報が混ざる点への注意も述べる。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "ST-D04",
+      "versionLabel": "2026年度入試",
+      "url": "https://adm.saitama-med.ac.jp/wp-content/uploads/2025/07/78ff2445c6dfd089e1fabaced5cb4bc8.pdf",
+      "note": "ChatGPT等の生成AIの利用を禁止すると明記。2027年度は、AIや他者による作成ではないものを求める表現に変わった。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "ST-D04",
+      "versionLabel": "2025年度入試",
+      "url": "https://adm.saitama-med.ac.jp/wp-content/uploads/2024/07/3938c59d8e168128bcd3ae078a7afb52.pdf",
+      "note": "2026年度と同じく、生成AIの利用を禁止すると明記。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "ST-D13",
+      "versionLabel": "2026年度入試",
+      "url": "https://shobi-u.ac.jp/pdf/entrance_examination/2026Sougou_requirements.pdf?20250820=",
+      "note": "提出書類での使用は2026年度も原則不可。作品は、静止画では画面の70%以上を本人が描くこと、映像ではAIの使用を全体の30%以下にすることなどの目安を示していた。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "ST-D19",
+      "versionLabel": "2025年度入試",
+      "url": "https://www.eiyo.ac.jp/uploads/2026/03/2025boshuyoko.pdf",
+      "note": "改称前の女子栄養大学の要項にも同じ趣旨の留意事項を記載。",
       "checkedOn": "2026-12-24"
     }
   ]
