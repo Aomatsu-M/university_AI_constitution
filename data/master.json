@@ -51,22 +51,25 @@
       "name": "北関東",
       "prefectures": [
         "茨城県",
-        "栃木県"
+        "栃木県",
+        "群馬県"
       ],
       "rosterUrls": [
         "https://www.mext.go.jp/b_menu/link/1401815.htm",
         "https://shingakunet.com/area/ibaraki/",
         "https://studychain.jp/daigakudb/p-ibaraki/",
         "https://www.pref.tochigi.lg.jp/a01/documents/r7daigaku_tandai_zyokyo.pdf",
-        "https://search.keinet.ne.jp/search/pref_search?pref=9"
+        "https://search.keinet.ne.jp/search/pref_search?pref=9",
+        "https://www.pref.gunma.jp/page/3563.html",
+        "https://search.keinet.ne.jp/search/pref_search?pref=10"
       ]
     }
   ],
   "nextBatch": {
-    "id": "04",
-    "name": "北関東（残り）",
+    "id": "05",
+    "name": "埼玉",
     "prefectures": [
-      "群馬県"
+      "埼玉県"
     ]
   },
   "notes": [
@@ -1877,6 +1880,228 @@
       "scopes": [
         "入試"
       ]
+    },
+    {
+      "id": "KK-U21",
+      "name": "群馬大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "gunma-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "教員向けガイドラインの本文と、募集要項での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U22",
+      "name": "群馬県立女子大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "gpwu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "2023年の学長メッセージ以後の方針と、募集要項での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U23",
+      "name": "群馬県立県民健康科学大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "gchs.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "確認した冊子の正式な資料名と最新年度版、授業での利用条件を再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U24",
+      "name": "前橋工科大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "maebashi-it.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "公開資料未発見",
+      "followUp": "教職員向けの生成AI講座の開催記録はあるが、学生の利用条件を示す資料ではない。学生便覧、シラバス、2027年度の募集要項を再調査。",
+      "scopes": []
+    },
+    {
+      "id": "KK-U25",
+      "name": "高崎経済大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "tcue.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "履修要綱とシラバス、2027年度の募集要項での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U26",
+      "name": "育英大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "ikuei-g.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "公開資料未発見",
+      "followUp": "2025年度の学生必携は前半（全体の約6割）を読み、生成AIの記載はなかった。後半と2026年度版、募集要項を再調査。",
+      "scopes": []
+    },
+    {
+      "id": "KK-U27",
+      "name": "桐生大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kiryu-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "公開資料未発見",
+      "followUp": "検索で見つかった募集要項は2024年度まで。2027年度版と学生便覧を再調査。",
+      "scopes": []
+    },
+    {
+      "id": "KK-U28",
+      "name": "群馬パース大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "paz.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "公開資料未発見",
+      "followUp": "2024・2025年度の学生便覧は公開されているが、検索の抽出範囲に生成AIの記載はない。便覧の全文と2026年度版を次に読む。",
+      "scopes": []
+    },
+    {
+      "id": "KK-U29",
+      "name": "群馬医療福祉大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "shoken-gakuen.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "公開資料未発見",
+      "followUp": "検索では古いシラバスが中心で、生成AIの記載は確認できていない。最新の学生便覧と募集要項を再調査。",
+      "scopes": []
+    },
+    {
+      "id": "KK-U30",
+      "name": "高崎健康福祉大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "takasaki-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "2023年4月時点の資料。更新の有無と2027年度の募集要項を再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U31",
+      "name": "高崎商科大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "tuc.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "公開資料未発見",
+      "followUp": "2026年11月のPC必携化の案内で、学長が生成AIなどを日常的に使いこなすよう勧めている。レポートなどの利用条件は示していない。学生便覧と2027年度入学者選抜の注意事項を再調査。",
+      "scopes": []
+    },
+    {
+      "id": "KK-U32",
+      "name": "上武大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "jobu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "公開資料未発見",
+      "followUp": "2027年度の募集要項に課題論文があるが、検索の抽出範囲に生成AIの記載はない。要項の全文と学生便覧を次に読む。",
+      "scopes": []
+    },
+    {
+      "id": "KK-U33",
+      "name": "関東学園大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kanto-gakuen.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "公開資料未発見",
+      "followUp": "学生便覧、シラバス、2027年度の募集要項を再調査。",
+      "scopes": []
+    },
+    {
+      "id": "KK-U34",
+      "name": "共愛学園前橋国際大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyoai.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "方針は2023年7月時点。更新の有無と、出願書類での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U35",
+      "name": "東京福祉大学",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "tokyo-fukushi.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "文書名のみ確認",
+      "followUp": "本部は伊勢崎キャンパス。留学生の手引の該当箇所、履修要項、課題レポートの作成上の注意を次に読む。",
+      "scopes": []
     }
   ],
   "documents": [
@@ -5129,6 +5354,217 @@
       ],
       "checkedOn": "2026-12-24",
       "batch": "04"
+    },
+    {
+      "id": "KK-D34",
+      "universityIds": [
+        "KK-U21"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生",
+      "title": "教育における生成AIの利活用に関するガイドライン【学生向け】第2版",
+      "dateLabel": "2026-09-28",
+      "documentDate": "2026-09-28",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "授業ごとに定めたルールに従う。出力をそのまま引用する場合は、ツール名、日付、プロンプトなどを示す。引用の記載例も2種類ある。",
+      "note": "検索に使った場合は元の文献を確かめて示す。そのままの提出は盗用になる場合があり、不正行為として処分されることもある。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "引用・出典明示",
+        "プロンプト",
+        "出典確認",
+        "アイデア出し",
+        "プログラミング",
+        "要約",
+        "不正行為",
+        "個人情報",
+        "著作権",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "KK-D34-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D35",
+      "universityIds": [
+        "KK-U21"
+      ],
+      "scope": "学内",
+      "kind": "注意喚起",
+      "audience": "学生",
+      "title": "ChatGPTなどの生成系AIについての注意喚起",
+      "dateLabel": "2023-04-13",
+      "documentDate": "2023-04-13",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "出力をほとんどそのまま写してレポートや学位論文を作ることは剽窃に当たり、不正行為として扱う場合がある。使うときは教員の指示を受ける。",
+      "note": "学士・修士・博士の論文が対象。後に学生向けガイドラインが作られている。",
+      "tags": [
+        "レポート",
+        "卒論・学位論文",
+        "丸写し",
+        "不正行為",
+        "教員の指示"
+      ],
+      "sourceIds": [
+        "KK-D35-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D36",
+      "universityIds": [
+        "KK-U22"
+      ],
+      "scope": "学内",
+      "kind": "学長メッセージ",
+      "audience": "学生",
+      "title": "ChatGPT等の生成系AIについて",
+      "dateLabel": "2023-04-18",
+      "documentDate": "2023-04-18",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "レポートや卒業論文は学生本人が書くことを前提とし、出力をそのまま転記すると不正行為になる可能性がある。授業で担当教員の指示があれば従う。",
+      "note": null,
+      "tags": [
+        "レポート",
+        "卒論・学位論文",
+        "丸写し",
+        "不正行為",
+        "教員の指示"
+      ],
+      "sourceIds": [
+        "KK-D36-S1",
+        "KK-D36-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D37",
+      "universityIds": [
+        "KK-U23"
+      ],
+      "scope": "学内",
+      "kind": "学生向け冊子",
+      "audience": "学生",
+      "title": "学生向け冊子（正式な資料名は未確認）のレポート・論文に関する注意",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "AIで作ったレポートや論文を、自分で作ったものとして提出することを、論文の代作と並べて戒める。",
+      "note": "成績評価や履修の説明を載せた冊子。掲載URLは2025年4月。",
+      "tags": [
+        "レポート",
+        "論文",
+        "丸写し"
+      ],
+      "sourceIds": [
+        "KK-D37-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D38",
+      "universityIds": [
+        "KK-U25"
+      ],
+      "scope": "学内",
+      "kind": "注意喚起",
+      "audience": "学生",
+      "title": "ChatGPT等の自然言語処理モデルの利用に関する注意",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "回答をそのままレポートなどに使うことを不正行為の例に挙げる。補助的な道具として使い、情報の正確さを確かめるよう求める。",
+      "note": "日付は本文で確認できていない。機密情報は入力しない。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "不正行為",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "KK-D38-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D39",
+      "universityIds": [
+        "KK-U30"
+      ],
+      "scope": "学内",
+      "kind": "学長通知",
+      "audience": "学生・教職員",
+      "title": "生成AIの利用について",
+      "dateLabel": "2023-04-24",
+      "documentDate": "2023-04-24",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "学生には、出力をそのままレポートや学位論文に使わず、授業では担当教員の指示に従うよう求める。教員には、一律に禁止するのではなく使う場面と方法を示し、課題・試験・評価方法を工夫するよう求める。",
+      "note": "2023年4月28日掲載。そのまま使うと、剽窃や著作権侵害などの不正行為として処罰されることもある。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "丸写し",
+        "不正行為",
+        "教員の指示",
+        "評価",
+        "試験",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KK-D39-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D40",
+      "universityIds": [
+        "KK-U34"
+      ],
+      "scope": "学内",
+      "kind": "基本方針",
+      "audience": "学生・教職員",
+      "title": "生成AIに関する本学の方針について",
+      "dateLabel": "2023-07-20",
+      "documentDate": "2023-07-20",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "使用を禁じる科目では、課題、レポート、試験などで使えない。認める科目では、使ったことを明記し、プロンプトや対話などの記録を残すことを条件とする。",
+      "note": "研究では原則として使用を制限し、AI技術に関わる研究は明記すれば認める。個人情報と機密情報の入力は禁止。",
+      "tags": [
+        "授業",
+        "レポート",
+        "試験",
+        "利用申告",
+        "履歴保存",
+        "プロンプト",
+        "研究",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D40-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
     }
   ],
   "sources": [
@@ -6007,6 +6443,54 @@
       "role": "本文掲載先",
       "url": "https://www.dokkyomed.ac.jp/upload/CommonFile/files/dokkyo_20250903111154.pdf",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D34-S1",
+      "role": "本文掲載先",
+      "url": "https://www.gunma-u.ac.jp/studentlife/stu010/g170739",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D35-S1",
+      "role": "本文掲載先",
+      "url": "https://www.gunma-u.ac.jp/information/156030",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D36-S1",
+      "role": "本文掲載先",
+      "url": "https://www.gpwu.ac.jp/info/asset/000425_01.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D36-S2",
+      "role": "関連情報",
+      "url": "https://www.gpwu.ac.jp/info/2023/04/-chatgpt-ai.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D37-S1",
+      "role": "本文掲載先",
+      "url": "https://www.gchs.ac.jp/cms/wp-content/uploads/2025/04/ae0df9c1738cf9c3c0fccf8d278b080f.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D38-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tcue.ac.jp/news/1726.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D39-S1",
+      "role": "本文掲載先",
+      "url": "https://www.takasaki-u.ac.jp/public/76877",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D40-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyoai.ac.jp/information/20230720-7970/",
+      "checkedOn": "2026-12-24"
     }
   ],
   "unverifiedDocuments": [
@@ -6137,6 +6621,22 @@
       "status": "学内限定。基本方針のページで文書名のみ確認。",
       "evidenceUrl": "https://www.sakushin-u.ac.jp/topics/page.php?id=2226",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-L06",
+      "universityId": "KK-U21",
+      "title": "教育における生成AIの利活用に関するガイドライン（教員向け）",
+      "status": "2023年12月21日に教員向けと学生向けの指針を定めたことを、法人運営の資料で確認。教員向けの本文は未確認。",
+      "evidenceUrl": "https://www.gunma-u.ac.jp/wp-content/uploads/2025/03/96881dda5ab731031241d4b6351ee958.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-L07",
+      "universityId": "KK-U35",
+      "title": "2025年度 学部留学生の手引（池袋キャンパス）",
+      "status": "レポートや課題の説明に、AIが生成したものへの言及があることを検索の抜粋で確認。文が途中で切れており、条件の内容は未確認。",
+      "evidenceUrl": "https://www.tokyo-fukushi.ac.jp/foreignstudent/images/pdf/2025fsmanual_jp.pdf",
+      "checkedOn": "2026-12-24"
     }
   ],
   "previousVersions": [
@@ -6201,6 +6701,13 @@
       "versionLabel": "Ver1.0 2025-03-25",
       "url": "https://www.iuhw.ac.jp/about/pdf/guideline_genai_utilization_4student.pdf",
       "note": "改訂履歴で公開日を確認。初版と2026年10月23日のVer2.0の本文は未確認。同じURLが新版に差し替えられている。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "KK-D34",
+      "versionLabel": "初版 2023-12-21",
+      "url": "https://www.gunma-u.ac.jp/studentlife/stu010/g170739",
+      "note": "法人運営の資料で制定日を確認。初版の本文は未確認。同じURLが第2版に差し替えられている。",
       "checkedOn": "2026-12-24"
     }
   ]
