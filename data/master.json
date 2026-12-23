@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "batches": [
     {
       "id": "01",
@@ -50,12 +50,15 @@
       "id": "04",
       "name": "北関東",
       "prefectures": [
-        "茨城県"
+        "茨城県",
+        "栃木県"
       ],
       "rosterUrls": [
         "https://www.mext.go.jp/b_menu/link/1401815.htm",
         "https://shingakunet.com/area/ibaraki/",
-        "https://studychain.jp/daigakudb/p-ibaraki/"
+        "https://studychain.jp/daigakudb/p-ibaraki/",
+        "https://www.pref.tochigi.lg.jp/a01/documents/r7daigaku_tandai_zyokyo.pdf",
+        "https://search.keinet.ne.jp/search/pref_search?pref=9"
       ]
     }
   ],
@@ -63,7 +66,6 @@
     "id": "04",
     "name": "北関東（残り）",
     "prefectures": [
-      "栃木県",
       "群馬県"
     ]
   },
@@ -1729,6 +1731,152 @@
       "status": "公開資料未発見",
       "followUp": "在学生ページに学生便覧と2学科のシラバスが公開されている。各PDFの本文は未確認で、次に読む。",
       "scopes": []
+    },
+    {
+      "id": "KK-U12",
+      "name": "宇都宮大学",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "utsunomiya-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "全学の授業向けガイドラインの本文を最優先で確認する。募集要項での扱いも再調査。",
+      "scopes": [
+        "学内",
+        "授業限定"
+      ]
+    },
+    {
+      "id": "KK-U13",
+      "name": "足利大学",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "ashitech.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "新ドメイン ashikaga.ac.jp も検索対象。学部・研究科ごとの使用ルールと2027年度の募集要項を再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U14",
+      "name": "白鴎大学",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [
+        "白鷗大学"
+      ],
+      "domain": "hakuoh.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "教務委員会等の方針と、2026年度の「学生のてびき」・履修要綱での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U15",
+      "name": "作新学院大学",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "sakushin-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "学生向けガイドラインは学内限定。2027年度の募集要項と課題レポートでの扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U16",
+      "name": "国際医療福祉大学",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "iuhw.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "本部は大田原キャンパス。成田・小田原など他キャンパスの履修ガイドと、募集要項での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U17",
+      "name": "宇都宮共和大学",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyowa-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内・入試",
+      "followUp": null,
+      "scopes": [
+        "学内",
+        "入試"
+      ]
+    },
+    {
+      "id": "KK-U18",
+      "name": "文星芸術大学",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "bunsei.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "学内",
+      "followUp": "2027年度の募集要項は一部にパスワードがある。出願書類と持参作品での扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KK-U19",
+      "name": "自治医科大学",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "jichi.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "公開資料未発見",
+      "followUp": "生成AIの倫理教育の報告はあるが、利用条件を示す資料ではない。研究・論文発表のチェックリストに生成AIの記載はない。公開中の2026年度 医学部教育要項と、看護学部の学生向け資料を次に読む。",
+      "scopes": []
+    },
+    {
+      "id": "KK-U20",
+      "name": "獨協医科大学",
+      "prefecture": "栃木県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "dokkyomed.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "status": "入試のみ",
+      "followUp": "入試の条件のみ確認。公開済みの2027年度要項（医学部・看護学部）と、在学生向けの資料を再調査。",
+      "scopes": [
+        "入試"
+      ]
     }
   ],
   "documents": [
@@ -4597,6 +4745,390 @@
       ],
       "checkedOn": "2026-12-23",
       "batch": "04"
+    },
+    {
+      "id": "KK-D21",
+      "universityIds": [
+        "KK-U12"
+      ],
+      "scope": "学内",
+      "kind": "学生向け通知",
+      "audience": "学生",
+      "title": "ChatGPT等生成AIの修学上での利用について",
+      "dateLabel": "2023-04-28",
+      "documentDate": "2023-04-28",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "出力をそのまま写してレポートや学位論文を作ることは不適切な利用とみなし、不正行為として扱う場合がある。学修で使うときは教員の指示を受ける。",
+      "note": "個人情報と機密情報の入力も禁止。後に全学の授業向けガイドラインが作られている。",
+      "tags": [
+        "レポート",
+        "卒論・学位論文",
+        "丸写し",
+        "不正行為",
+        "教員の指示",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D21-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D22",
+      "universityIds": [
+        "KK-U12"
+      ],
+      "scope": "授業限定",
+      "kind": "実験ガイダンス",
+      "audience": "情報電子オプティクス実験Bの履修者",
+      "title": "情報電子オプティクス実験B ガイダンス資料",
+      "dateLabel": "2024年度前期",
+      "documentDate": null,
+      "year": 2024,
+      "academicYear": 2024,
+      "summary": "AIが作った文章を書き写したレポートは不適切な利用とみなす。レポートから理解が不十分と判断した場合は、口頭試問か筆記の試験を行って成績を決める。",
+      "note": "工学部の当該科目に限る。口頭試問はAI利用の有無にかかわらず行う確認方法。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "評価",
+        "口頭試問"
+      ],
+      "sourceIds": [
+        "KK-D22-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D23",
+      "universityIds": [
+        "KK-U12"
+      ],
+      "scope": "授業限定",
+      "kind": "演習ガイダンス",
+      "audience": "プログラミング演習IIIの履修者",
+      "title": "プログラミング演習III ガイダンス資料",
+      "dateLabel": "2024年度",
+      "documentDate": null,
+      "year": 2024,
+      "academicYear": 2024,
+      "summary": "AIが作った文章を書き写したレポートは不適切な利用とみなす。課題の理解が足りないと判断した場合は、口頭試問や追加の課題を行う。",
+      "note": "当該科目に限る。レポートはプログラムの動作も含めて評価する。",
+      "tags": [
+        "授業",
+        "レポート",
+        "プログラミング",
+        "丸写し",
+        "評価",
+        "口頭試問"
+      ],
+      "sourceIds": [
+        "KK-D23-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D24",
+      "universityIds": [
+        "KK-U13"
+      ],
+      "scope": "学内",
+      "kind": "学生向け通知",
+      "audience": "学生",
+      "title": "生成系AI（ChatGPT、BingAIなど）の使用について",
+      "dateLabel": "2023-08-14",
+      "documentDate": "2023-08-14",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "卒業論文やレポートでAIの回答をそのまま使ったり無断で載せたりすると、盗用や剽窃の問題になりうると注意する。",
+      "note": "日付は掲載URLによる。学部・分野・研究科が別に使用ルールを定める場合がある。",
+      "tags": [
+        "卒論・学位論文",
+        "レポート",
+        "丸写し",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D24-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D25",
+      "universityIds": [
+        "KK-U14"
+      ],
+      "scope": "学内",
+      "kind": "情報センターの留意事項",
+      "audience": "学生",
+      "title": "生成AI利用に関する留意事項",
+      "dateLabel": "2026年6月",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": null,
+      "summary": "出力を完成品として使わず、考える手助けとして使う。授業やレポートでの使い方は担当教員や教務委員会等の方針に従う。",
+      "note": "情報処理教育研究センターの案内。学内では大学アカウントのMicrosoft Copilotを勧める。",
+      "tags": [
+        "レポート",
+        "教員の指示",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D25-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D26",
+      "universityIds": [
+        "KK-U15"
+      ],
+      "scope": "学内",
+      "kind": "基本方針",
+      "audience": "学生・教職員",
+      "title": "本学における生成AIの利用に関する基本方針",
+      "dateLabel": "2024-02-28",
+      "documentDate": "2024-02-28",
+      "year": 2024,
+      "academicYear": null,
+      "summary": "論文やレポートにAIの生成物をそのまま使わず、AIを使った場合はその旨を明記する。授業での可否は担当教員・指導教員の指示に従う。",
+      "note": "2024年3月15日掲載。女子短期大学部と共通。業務では効率化のための積極的な利用の検討も促す。",
+      "tags": [
+        "レポート",
+        "論文",
+        "丸写し",
+        "利用申告",
+        "教員の指示",
+        "情報検証",
+        "著作権",
+        "個人情報",
+        "業務"
+      ],
+      "sourceIds": [
+        "KK-D26-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D27",
+      "universityIds": [
+        "KK-U16"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教職員",
+      "title": "生成AI利活用基本ガイドライン（Ver2.1）",
+      "dateLabel": "2026-12-09",
+      "documentDate": "2026-12-09",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "教員は授業ごとに「利用不可」「補助利用可」「積極利用可」などの条件を示す。評価では授業中の活動、口頭試問、作成過程の確認などを組み合わせ、検出ツールの結果だけで不正と断定しない。",
+      "note": "資料名は大学サイトの掲載名。大学が管理するAIを優先し、無料の一般向けAIは使わせない。軽微な校正は利用の表示を省ける。",
+      "tags": [
+        "授業",
+        "教員の指示",
+        "評価",
+        "口頭試問",
+        "学習過程",
+        "検出ツール",
+        "利用申告",
+        "レポート",
+        "論文",
+        "研究",
+        "翻訳",
+        "校正",
+        "出典確認",
+        "個人情報",
+        "業務"
+      ],
+      "sourceIds": [
+        "KK-D27-S1",
+        "KK-D27-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D28",
+      "universityIds": [
+        "KK-U16"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学部生",
+      "title": "生成AI利用ガイドライン【学部生向け要点整理】Ver2.1",
+      "dateLabel": "2026-12-09",
+      "documentDate": "2026-12-09",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "授業や課題では大学が提供するAIだけを大学アカウントで使う。提出物に使った場合は、教員の指示に応じてAIの名称、目的、箇所、主なプロンプト、確認や修正の方法を示せるようにする。",
+      "note": "教員が認めた場合を除き、出力をほぼそのまま出したものは本人の学修成果とみなさない。臨床実習では実習先の規則にも従う。",
+      "tags": [
+        "授業",
+        "レポート",
+        "教員の指示",
+        "利用申告",
+        "プロンプト",
+        "丸写し",
+        "翻訳",
+        "校正",
+        "アイデア出し",
+        "出典確認",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KK-D28-S1",
+        "KK-D28-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D29",
+      "universityIds": [
+        "KK-U16"
+      ],
+      "scope": "学内",
+      "kind": "履修ガイド",
+      "audience": "大田原キャンパスの学生",
+      "title": "2026年度 履修ガイド「レポート課題に関する注意事項」ほか",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "AIなどに作らせたレポートを、許可なく自分で作成したものとして提出することを不正行為に挙げる。",
+      "note": "大田原キャンパスの履修ガイド。",
+      "tags": [
+        "レポート",
+        "不正行為",
+        "丸写し",
+        "事前確認"
+      ],
+      "sourceIds": [
+        "KK-D29-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D30",
+      "universityIds": [
+        "KK-U17"
+      ],
+      "scope": "学内",
+      "kind": "基本方針",
+      "audience": "学生・教職員",
+      "title": "Chat GPTをはじめとする生成AIの利活用について",
+      "dateLabel": "2023-07-03",
+      "documentDate": "2023-07-03",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "AIを適切に使う力を身につけるよう促す一方、出力をそのままレポートや卒業論文の一部に使うことを認めない。",
+      "note": "機密情報と個人情報の入力は禁止。出力の真偽は自分で確かめる。",
+      "tags": [
+        "レポート",
+        "卒論・学位論文",
+        "丸写し",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D30-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D31",
+      "universityIds": [
+        "KK-U17"
+      ],
+      "scope": "入試",
+      "kind": "入試",
+      "audience": "志願者",
+      "title": "2027年度 入学試験要項「生成AIの取扱いについて」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "入学者選抜での受験生のAI使用を認めない。事前課題や活動報告書などにAIの生成物があっても、本人の成果物とみなさない。",
+      "note": "出願時に提出するものと、試験当日に持参するものの両方が対象。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "KK-D31-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D32",
+      "universityIds": [
+        "KK-U18"
+      ],
+      "scope": "学内",
+      "kind": "学長の指針",
+      "audience": "学生・教員",
+      "title": "文星芸術大学における生成AIの利用について",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "出力をそのままレポートや論文に使ったり、自分の作品として提出したりしないよう求める。引用した場合は出典を明記する。授業での使い方は最終的に担当教員が判断する。",
+      "note": "作品制作にも触れた指針。継続して見直す予定と記す。",
+      "tags": [
+        "レポート",
+        "論文",
+        "作品",
+        "丸写し",
+        "引用・出典明示",
+        "教員の指示",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D32-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
+    },
+    {
+      "id": "KK-D33",
+      "universityIds": [
+        "KK-U20"
+      ],
+      "scope": "入試",
+      "kind": "一般選抜・地域枠選抜",
+      "audience": "志願者",
+      "title": "令和8（2026）年度 学生募集要項（医学部 一般選抜・地域枠）",
+      "dateLabel": "2026年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "出願書類はAIを使わず、自分の言葉で書くよう求める。",
+      "note": "2027年度版は公開済みだが、記載は未確認。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "KK-D33-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04"
     }
   ],
   "sources": [
@@ -5385,6 +5917,96 @@
       "role": "本文掲載先",
       "url": "https://tius.ac.jp/students/tiu-about-the-use-of-generative-ai.html",
       "checkedOn": "2026-12-23"
+    },
+    {
+      "id": "KK-D21-S1",
+      "role": "本文掲載先",
+      "url": "https://www.utsunomiya-u.ac.jp/docs/20230428chatgpt.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D22-S1",
+      "role": "本文掲載先",
+      "url": "http://www.ced.is.utsunomiya-u.ac.jp/lecture/2024/jikkenb/R6guidance.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D23-S1",
+      "role": "本文掲載先",
+      "url": "http://www.ced.is.utsunomiya-u.ac.jp/lecture/2024/prog/p3/guidance/index.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D24-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ashitech.ac.jp/news/2023-au/20230814-GenerativeAI.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D25-S1",
+      "role": "本文掲載先",
+      "url": "https://hakuoh.jp/about/about_18_04_04.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D26-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sakushin-u.ac.jp/topics/page.php?id=2226",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D27-S1",
+      "role": "本文掲載先",
+      "url": "https://www.iuhw.ac.jp/about/pdf/guideline_genai_utilization.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D27-S2",
+      "role": "関連情報",
+      "url": "https://www.iuhw.ac.jp/about/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D28-S1",
+      "role": "本文掲載先",
+      "url": "https://www.iuhw.ac.jp/about/pdf/guideline_genai_utilization_4student.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D28-S2",
+      "role": "関連情報",
+      "url": "https://www.iuhw.ac.jp/about/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D29-S1",
+      "role": "本文掲載先",
+      "url": "https://www.iuhw.ac.jp/about/pdf/rishu_otawara0.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D30-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyowa-u.ac.jp/student/file/citylife/chatgpt.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D31-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyowa-u.ac.jp/admission/pdf/summary.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D32-S1",
+      "role": "本文掲載先",
+      "url": "https://geidai.bunsei.ac.jp/news/%E6%96%87%E6%98%9F%E8%8A%B8%E8%A1%93%E5%A4%A7%E5%AD%A6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90ai%E3%81%AE%E5%88%A9%E7%94%A8%E3%81%A4%E3%81%84%E3%81%A6/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D33-S1",
+      "role": "本文掲載先",
+      "url": "https://www.dokkyomed.ac.jp/upload/CommonFile/files/dokkyo_20250903111154.pdf",
+      "checkedOn": "2026-12-24"
     }
   ],
   "unverifiedDocuments": [
@@ -5499,6 +6121,22 @@
       "status": "2024年10月9日の受験者向け通知に、在学生へ注意喚起している旨の記載。原文は未確認。",
       "evidenceUrl": "https://www.ibaraki.ac.jp/admission/2025/03/AI-oshirase2025.pdf",
       "checkedOn": "2026-12-23"
+    },
+    {
+      "id": "KK-L04",
+      "universityId": "KK-U12",
+      "title": "宇都宮大学における生成系AIを利用する授業等に関するガイドライン",
+      "status": "学務関係規定リンク集に掲載。2024年1月10日の教育研究評議会で報告されたことも議事要録で確認。本文は未確認。",
+      "evidenceUrl": "https://www.utsunomiya-u.ac.jp/convenient/campuslife/post_163.php",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-L05",
+      "universityId": "KK-U15",
+      "title": "生成AIの利用についてのガイドライン（学生向け）",
+      "status": "学内限定。基本方針のページで文書名のみ確認。",
+      "evidenceUrl": "https://www.sakushin-u.ac.jp/topics/page.php?id=2226",
+      "checkedOn": "2026-12-24"
     }
   ],
   "previousVersions": [
@@ -5550,6 +6188,20 @@
       "url": "https://www.rku.ac.jp/with/shared/pdf/2025guidebook_foreigner-gen.pdf",
       "note": "前年度の外国人留学生選抜要項にも同じ趣旨の禁止を記載。",
       "checkedOn": "2026-12-23"
+    },
+    {
+      "documentId": "KK-D27",
+      "versionLabel": "Ver1.0 2025-03-01",
+      "url": "https://www.iuhw.ac.jp/about/pdf/guideline_genai_utilization.pdf",
+      "note": "初版も、授業での可否を教員が伝え、使ったツールや用途を学生に示させるよう求めていた。同じURLが新版に差し替えられている。Ver2.0は2026年10月23日公開。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "KK-D28",
+      "versionLabel": "Ver1.0 2025-03-25",
+      "url": "https://www.iuhw.ac.jp/about/pdf/guideline_genai_utilization_4student.pdf",
+      "note": "改訂履歴で公開日を確認。初版と2026年10月23日のVer2.0の本文は未確認。同じURLが新版に差し替えられている。",
+      "checkedOn": "2026-12-24"
     }
   ]
 }
