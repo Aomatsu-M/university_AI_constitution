@@ -402,3 +402,16 @@ export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 
   for (const x of S.outside.filter((x) => /生成|ChatGPT|便覧|手引|要項|履修/.test(x)).slice(0, 5)) out.push("外 " + x.slice(0, 110));
   return [...out, `弱い言及${weak} 読めない: ${bad.slice(0, 12).join(" / ")}`];
 }
+
+// recheck() が「弱い言及」として件数だけを出した箇所を、すべて短い抜粋で返す。読まずに済ませないために使う。
+// 科目名や学科名の並びなど、同じ文は1回だけ示す。
+export function weak({ before = 45, after = 90 } = {}) {
+  const S = window.__s || { pdf: [] }, R = window.__r || { extra: [] }, P = window.__p || { hit: new Map() };
+  const cut = (x) => { const i = x.search(new RegExp(ANY)); return i < 0 ? "" : x.slice(Math.max(0, i - before), i + after); };
+  const seen = new Set(), out = [];
+  const put = (at, c) => { const k = c.slice(before, before + 40); if (c && !seen.has(k)) { seen.add(k); out.push(`${at} ${c}`); } };
+  let head = "";
+  for (const x of [...S.pdf, ...(R.extra || [])]) { if (!x.startsWith("  [")) head = x.split(" 全")[0].slice(-24); else put(head + x.slice(2, 8), cut(x.slice(8))); }
+  for (const [p, h] of P.hit) for (const t of h) put(decodeURI(p).slice(-34), cut(t));
+  return out;
+}
