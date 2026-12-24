@@ -197,6 +197,7 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
   const want = (u, l) => (only ? only.test(l + name(u)) : FILE.test(l + name(u)) && !OLD.test(l));
   const list = [...new Set([...extra.map((e) => new URL(e, location.origin).href), ...[...files].filter(([u, l]) => want(u, l)).map(([u]) => u)])];
   const run = list.slice(0, limit);
+  S.read = new Set(run); // 名前が同じで中身の違うPDFを読み飛ばさないように、URLで覚える
   S.links = [...files];
   S.skip = [...files].filter(([u]) => !run.includes(u)).map(([u, l]) => `${l} ${name(u)}`);
   const top = `ページ${n} 未巡回${queue.length} 失敗${err} PDF${files.size} 対象${list.length}`;
@@ -538,8 +539,8 @@ export async function line(seconds = 5) {
 // 裏で動くので、題名の「追加」の残りが0になってから fresh() で読む。戻り値は、これから読む件数と、除いた件数。
 const UNLIKELY = /サークル|履歴書|申請書|申込|届|様式|アンケート|過去問|問題|解答|合格|受験番号|入札|調達|財務|決算|貸借|損益|チラシ|ポスター|時間割|日程|地図|紀要|論文集|就任|人事|名簿|一覧表|シフト|クリニック|外来|診療|circle|rireki|form\d|shinsei|moushikomi|question|poster|flyer|kakomon|gokaku|(?<!\d)(?:20(?:0\d|1\d|2[0-2])|[HhSs]\d{1,2}(?!\d)|[Rr][1-4](?!\d))|平成|昭和|令和(?:元|[1-4１-４])/;
 export function rest({ no = UNLIKELY, only = null, workers = 3 } = {}) {
-  const R = window.__r, done = new Set(window.__s.pdf.concat(R.extra).filter((x) => !x.startsWith("  [")).map((x) => x.split(" 全")[0].split(" ").pop()));
-  const all = [...new Map([...window.__s.links, ...window.__p.files]).entries()].filter(([u]) => !R.tried.has(u) && !done.has(name(u)));
+  const R = window.__r, done = new Set(window.__s.pdf.concat(R.extra).filter((x) => !x.startsWith("  [")).map((x) => x.split(" 全")[0].split(" ").pop())), read = window.__s.read;
+  const all = [...new Map([...window.__s.links, ...window.__p.files]).entries()].filter(([u]) => !R.tried.has(u) && !(read ? read.has(u) : done.has(name(u))));
   const list = all.filter(([u, l]) => { const t = l + " " + dec(u.replace(/%(?![0-9A-F]{2})/gi, "%25")).split("/").slice(-2).join("/"); return only ? only.test(t) : !no.test(t); }), n = list.length;
   R.more = n;
   for (let i = 0; i < workers; i++) (async () => { while (list.length) {
@@ -617,13 +618,13 @@ export async function strict({ max = 9000, no = /tsecchi|nsecchi|設置の趣旨
 export function save() {
   const S = window.__s, P = window.__p, R = window.__r, bad = new Set([...S.pdf, ...R.extra].filter((x) => /読めない/.test(x) && !x.startsWith("  [")).map((x) => x.split(" 読めない")[0].split(" ").pop()));
   const keep = (L) => L.filter((x) => x.startsWith("  [") ? /生成|A[Il]|GPT|翻訳/.test(x) : !/読めない/.test(x));
-  sessionStorage.setItem("scan", JSON.stringify({ state: S.state, links: S.links, pdf: keep(S.pdf), extra: keep(R.extra), tried: [...R.tried].filter((u) => !bad.has(name(u))), files: [...P.files], hit: [...P.hit], named: [...P.named], hosts: [...P.hosts], n: P.n, ok: P.ok, queue: P.queue.slice(0, 20000), seen: [...P.seen] }));
+  sessionStorage.setItem("scan", JSON.stringify({ state: S.state, links: S.links, pdf: keep(S.pdf), extra: keep(R.extra), tried: [...R.tried].filter((u) => !bad.has(name(u))), read: [...(S.read || [])], files: [...P.files], hit: [...P.hit], named: [...P.named], hosts: [...P.hosts], n: P.n, ok: P.ok, queue: P.queue.slice(0, 20000), seen: [...P.seen] }));
   return `${R.tried.size}件を預けた（読めなかった${bad.size}件は読み直す）`;
 }
 export function load({ max = 9000, pace = 0, ...others } = {}) {
   gap = pace; awake();
   const d = JSON.parse(sessionStorage.getItem("scan"));
-  window.__s = { state: d.state, html: [], outside: [], skip: [], links: d.links, pdf: d.pdf };
+  window.__s = { state: d.state, html: [], outside: [], skip: [], links: d.links, pdf: d.pdf, read: d.read ? new Set(d.read) : undefined };
   window.__p = { seen: new Set(d.seen || []), queue: d.queue || [], map: true, n: d.n, ok: d.ok, bad: [], files: new Map(d.files), hit: new Map(d.hit), named: new Map(d.named), hosts: new Map(d.hosts) };
   const R = (window.__r = { done: !d.queue?.length, wp: [], extra: d.extra, tried: new Set(d.tried), limit: 1e9, job: null }), P = window.__p;
   setInterval(() => { document.title = R.more ? `追加 残り${R.more}` : `${R.more === 0 ? "ALLDONE " : ""}${P.n}/${P.queue.length}`; }, 3000);
