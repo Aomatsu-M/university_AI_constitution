@@ -511,6 +511,21 @@ export async function courses(re, { before = 110, len = 260, mark = /科目名(.
   return out.join("\n").replace(/[?=&]/g, " ").match(/[\s\S]{1,900}/g);
 }
 
+// 「読めない」と出たPDFを、時間を置いて1つずつ読み直す。サーバーの混雑などで一時的に失敗したものが多い。
+export async function retry({ seconds = 35 } = {}) {
+  const S = window.__s, R = window.__r, end = Date.now() + seconds * 1000, bad = (x) => /読めない/.test(x) && !/Password/.test(x) && !x.startsWith("  [");
+  const at = new Map([...S.links, ...window.__p.files].map(([u]) => [name(u), u]));
+  R.again ??= [...new Set([...S.pdf, ...R.extra].filter(bad).map((x) => x.replace(/ 読めない.*/, "").split(" ").pop()))];
+  while (R.again.length && Date.now() < end) {
+    const n = R.again.shift(), u = at.get(n) || [...at].find(([k]) => k.endsWith(n))?.[1];
+    if (!u) continue;
+    let t; try { t = await readPdf(u); } catch { continue; }
+    for (const L of [S.pdf, R.extra]) for (let i = L.length - 1; i >= 0; i--) if (bad(L[i]) && L[i].includes(n)) L.splice(i, 1);
+    R.extra.push(...t);
+  }
+  return `読み直しの残り${R.again.length} まだ読めない${[...S.pdf, ...R.extra].filter(bad).length}`;
+}
+
 const limitOf = (R) => R.limit || 200;
 export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = {}) {
   const o = await recheck({ seconds, partial: true });
