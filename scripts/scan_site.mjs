@@ -328,7 +328,17 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
   const end = Date.now() + seconds * 1000, host = location.hostname.replace(/^www\./, "");
   // about/about/about のように、相対リンクの誤りで無限に増えるURLをたどらない
   const loop = (p) => { const a = p.split("/").filter(Boolean); return a.length - new Set(a).size > 1; };
-  const add = (h) => { h = h.split("#")[0]; if (location.protocol === "https:") h = h.replace(/^http:/, "https:"); /* http のままだとブラウザが読み込みを断る */ const u = new URL(h); if (u.hostname !== location.hostname && u.hostname.replace(/^www\./, "") === host) { u.hostname = location.hostname; h = u.href; } /* www の有無だけが違うURLは、今のサイトにそろえないと読めない */ if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && !u.search && !loop(u.pathname) && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { P.seen.add(h); P.queue.push(h); } };
+  // page.php?id=7 や ?p=123 のように、? のあとの番号で頁を分けるサイトがある。番号らしいものだけをたどり、検索や並べ替え、カレンダーのURLは除く
+  P.query ??= new Map();
+  const numbered = (u) => {
+    const q = [...u.searchParams];
+    if (!q.length || q.length > 2 || u.search.length > 45 || !q.every(([k, v]) => /^(id|p|page_id|post|content|contents?_?id|no|num|nid|cid|aid|eid|pid|tid|sid|gid|entry|entry_?id|item_?id|article|article_?id|news|news_?id|topics?|topics?_?id|detail|info|info_?id|seq|code|key|bid|did|uid|kiji|m|c|cat|type|page|act|action|mode|cmd)$/i.test(k) && /^[\w-]{1,24}$/.test(v))) return false;
+    if (!q.some(([k, v]) => /\d/.test(v) || /^(content|page|key|code|detail|p|id)$/i.test(k)) || q.some(([k, v]) => /^(m|cat|c)$/i.test(k) && q.length === 1 && /^\d{6,8}$/.test(v)) || /search|calendar|login|print|cart|rss|feed/i.test(u.href)) return false;
+    const n = P.query.get(u.pathname) || 0, all = [...P.query.values()].reduce((a, b) => a + b, 0);
+    if (n >= 1500 || all >= 4000) return false;
+    return true;
+  };
+  const add = (h) => { h = h.split("#")[0]; if (location.protocol === "https:") h = h.replace(/^http:/, "https:"); /* http のままだとブラウザが読み込みを断る */ const u = new URL(h); if (u.hostname !== location.hostname && u.hostname.replace(/^www\./, "") === host) { u.hostname = location.hostname; h = u.href; } /* www の有無だけが違うURLは、今のサイトにそろえないと読めない */ if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && (!u.search || (!P.seen.has(h) && numbered(u))) && !loop(u.pathname) && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { if (u.search) P.query.set(u.pathname, (P.query.get(u.pathname) || 0) + 1); P.seen.add(h); P.queue.push(h); } };
   if (!P.map) {
     P.map = true;
     const maps = ["/sitemap.xml", "/sitemap_index.xml", "/wp-sitemap.xml"].map((x) => location.origin + x), read = new Set();
@@ -362,7 +372,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
         const doc = new DOMParser().parseFromString(await body(r), "text/html");
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
         const h = near(norm(doc.body.textContent));
-        if (h.length) P.hit.set(new URL(u).pathname, h);
+        if (h.length) P.hit.set(new URL(u).pathname + new URL(u).search, h);
         const from = root(doc, r, u);
         for (const a of doc.querySelectorAll("a[href]")) {
           let x; try { x = new URL(a.getAttribute("href"), from); } catch { continue; }
@@ -595,7 +605,7 @@ export async function retry({ seconds = 35 } = {}) {
 const RULE = new RegExp("(?:" + ANY + "|A[Il]ツール|言語モデル|翻訳ツール|機械翻訳|翻訳アプリ)[^。]{0,90}(?:禁止|禁じ|不可|認め(?:ない|ませ)|不正|剽窃|そのまま|丸写し|明記|明示|ないこと|ないで|せず|許可|頼ら|鵜呑|避け|不合格|減点|失格|対象外|自分の言葉|自ら|指示に|取扱|取り扱|ガイドライン|指針|方針)|(?:禁止|不正|剽窃|丸写し)[^。]{0,60}(?:" + ANY + ")|" + EN + "[^。]{0,140}(?:[Nn]ot|NOT|[Pp]rohibit|[Ff]orbid|[Pp]lagiari|[Pp]ermi|[Aa]llowed|[Cc]heat|[Aa]cknowledg|[Dd]isclos)|(?:[Nn]ot|NOT|[Pp]rohibit|[Ff]orbid|[Pp]lagiari)[^。]{0,80}" + EN, "g");
 export async function strict({ max = 9000, no = /tsecchi|nsecchi|設置の趣旨|認定制度/, before = 90, len = 330 } = {}) {
   const m = (window.__master ??= await fetch(new URL("../data/master.json", import.meta.url)).then((r) => r.json()));
-  const key = (u) => { try { const h = new URL(u, location.origin); return h.hostname.replace(/^www\./, "") + decodeURIComponent(h.pathname); } catch { return ""; } };
+  const key = (u) => { try { const h = new URL(u, location.origin); return h.hostname.replace(/^www\./, "") + decodeURIComponent(h.pathname + h.search); } catch { return ""; } };
   const known = new Set([...m.sources, ...m.previousVersions].map((x) => key(x.url)));
   const S = window.__s, R = window.__r, P = window.__p, out = [], seen = new Set();
   const at = new Map([...S.links, ...P.files].map(([u]) => [name(u), u]));
