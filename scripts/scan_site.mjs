@@ -72,12 +72,12 @@ export async function ocrPdf(url, { pages = null, width = 1500, workers = 2 } = 
   S.state += " 完了";
 }
 
-export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", only = null, limit = 60 } = {}) {
+export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", only = null, limit = 60, until = Infinity } = {}) {
   const S = (window.__s = { state: "開始", html: [], outside: [], pdf: [], skip: [] });
   const host = location.hostname.replace(/^www\./, "");
   const seen = new Set(), files = new Map(), labels = new Map();
   let queue = seeds.map((s) => [new URL(s, location.origin).href, 0]), n = 0, err = 0;
-  while (queue.length && n < max) {
+  while (queue.length && n < max && Date.now() < until) {
     const batch = queue.splice(0, 8).filter(([u]) => !seen.has(u) && seen.add(u));
     n += batch.length;
     await Promise.all(batch.map(async ([u, depth]) => {
@@ -157,3 +157,38 @@ export function brief(len = 330) {
 
 // 名前に word を含むPDFのURLを返す。
 export const urls = (word) => (window.__s.links || []).filter(([u, l]) => (l + decodeURI(u)).includes(word)).map(([u, l]) => `${l} ${new URL(u).pathname}`);
+
+// 登録済みの大学の見落とし点検。data/master.json にないものだけを短く返す。
+// 対象は、? 付きURLのPDF、外部サイトに置かれた方針、生成AIの条件を書いたページ。
+export async function audit({ seeds = ["/"], max = 90, seconds = 40 } = {}) {
+  const end = Date.now() + seconds * 1000;
+  const key = (u) => { const h = new URL(u, location.origin); return (h.hostname.replace(/^www\./, "") + decodeURI(h.pathname)).replace(/(\/index\.\w+|\/)$/, ""); };
+  const master = await fetch(new URL("../data/master.json", import.meta.url)).then((r) => r.json());
+  const known = new Set([...master.sources.map((x) => x.url), ...master.previousVersions.map((x) => x.url), ...master.unverifiedDocuments.map((x) => x.evidenceUrl)].filter(Boolean).map((u) => { try { return key(u); } catch { return ""; } }));
+  await scan({ seeds, max, limit: 0, until: end - seconds * 400 });
+  const S = window.__s, AIWORD = /生成[系型]?A[Il]|ChatGPT/;
+  const RULE = /(?:生成[系型]?A[Il]|ChatGPT)[^。]{0,120}(?:禁止|認め|不正|剽窃|そのまま|指示に従|明記|明示|留意|ガイドライン|指針|方針|注意)/;
+  const query = S.links.filter(([u]) => !/\.pdf$/i.test(new URL(u).pathname));
+  const out = [document.title.slice(0, 24) + " " + S.state.replace(/ 対象.*/, "") + ` ?付き${query.length}`];
+  const pages = new Map();
+  for (const h of S.html) {
+    const m = h.match(/^\[([^\]]*)\] ([\s\S]*)/), hit = m && m[2].match(RULE);
+    if (hit && !known.has(key(m[1])) && !pages.has(m[1])) pages.set(m[1], m[2].slice(hit.index, hit.index + 130));
+  }
+  for (const [p, t] of [...pages].slice(0, 6)) out.push(`頁 ${p} ${t}`);
+  for (const x of S.outside.filter((x) => (AIWORD.test(x) || /便覧|手引|履修|要項/.test(x)) && !/mext\.go|cao\.go|prtimes/.test(x)).slice(0, 6)) out.push("外 " + x.slice(0, 130));
+  for (const [u, l] of S.links) if (!known.has(key(u)) && (AIWORD.test(l) || /gpt|genai|seisei|ai[_-]?guid/i.test(decodeURI(u).split("/").pop()))) out.push(`AI文書 ${l} ${new URL(u).pathname}`);
+  const want = query.filter(([u, l]) => FILE.test(l + decodeURI(new URL(u).search)) && !OLD.test(l) && !/過去問|結果|解答/.test(l));
+  let k = 0;
+  for (const [u, l] of want) {
+    if (Date.now() > end) break;
+    k++;
+    try {
+      const t = await readPdf(u), hits = t.slice(1).filter((x) => RULE.test(x));
+      if (hits.length) out.push(`?付きPDF ${l} ${hits.map((x) => { const i = x.search(RULE); return x.slice(2, 8) + x.slice(i, i + 160); }).slice(0, 2).join(" ／ ")}`);
+      if (/【文字化け】|文字なし=\d+頁/.test(t[0])) out.push(`読めない ${l} ${t[0].slice(0, 60)}`);
+    } catch { /* 読めないPDFは件数に出る */ }
+  }
+  if (want.length) out.push(`?付きPDF ${want.length}件中${k}件を確認`);
+  return out;
+}
