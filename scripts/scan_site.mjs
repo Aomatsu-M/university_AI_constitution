@@ -8,7 +8,9 @@ const FILE = /便覧|履修|要項|要覧|ハンドブック|ガイド|手引|�
 const OLD = /20(1\d|2[0-4])年|令和[元1-6]年|平成|評価書|報告書|決算/;
 const HIT = "(?:生成[系型]?A[Il]|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z]))";
 // URLの ? 以降には利用者ごとの情報が入りうるので、結果に出さない
-const norm = (s) => s.normalize("NFKC").replace(/\?[\w%.-]+=[^\s<>"]*/g, "").replace(/\s+/g, "");
+// 英数字だけが29文字ずれて化けるPDFがある（AI が「$,」、ChatGPT が「&KDW*37」になる）ので、元に戻して検索する
+const fix = (s) => s.replace(/&?KDW\*37/g, "ChatGPT").replace(/(生成(?:系|型)?|人工知能\(?|等の|各種)\$,/g, "$1AI").replace(/\$,(?=[をがはにのでも、。やによ技ツ利活])/g, "AI");
+const norm = (s) => fix(s.normalize("NFKC").replace(/\?[\w%.-]+=[^\s<>"]*/g, "").replace(/\s+/g, ""));
 const name = (u) => decodeURI(u.split("?")[0].split("/").pop()).slice(-50);
 
 // 古いページは Shift_JIS や EUC-JP のことがある。ヘッダーに文字コードがなければ、HTMLの meta から判断する
