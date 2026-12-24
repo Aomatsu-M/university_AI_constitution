@@ -101,7 +101,7 @@
   ],
   "nextBatch": {
     "id": "08",
-    "name": "東京（1）国公立。その前に、本文確認済みの大学の検索し直しを続ける",
+    "name": "東京（1）国公立。その前に、本文確認済みの大学の検索し直しを続ける（次は東北北部）",
     "prefectures": [
       "東京都"
     ]
@@ -176,10 +176,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "hokudai.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、工学院（2,500頁）、情報科学院（2,504頁）、文学院（656頁まで）、オープンエデュケーションセンター（303頁）のサイトと、総合型の募集要項を検索し直した。大学の本サイト（約410頁まで）と理学院は、応答が止まるため途中でやめた。ほかの学部と、検索システムの中のシラバスは未確認。",
       "scopes": [
         "学内"
       ]
@@ -192,12 +192,13 @@
       "sector": "国立",
       "aliases": [],
       "domain": "hokkyodai.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
-      "status": "学内",
-      "followUp": null,
+      "status": "学内・入試",
+      "followUp": "2026年12月24日に、サイト内の約3,860頁とPDF約820件を検索し直した。附属学校の資料や議事要旨は除いた。検索システムの中のシラバスは未確認。",
       "scopes": [
-        "学内"
+        "学内",
+        "入試"
       ]
     },
     {
@@ -208,12 +209,13 @@
       "sector": "国立",
       "aliases": [],
       "domain": "otaru-uc.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "法人共通",
-      "followUp": "設置法人共通の指針を掲載。大学独自の追加規定は要確認。",
+      "followUp": "大学独自の全学の方針は見つからず、設置法人共通の指針がある。2026年12月24日に、サイト内の約9,000頁を検索し直した。2026年度のシラバスは701科目を確認した。古いお知らせなどの頁は残っている。",
       "scopes": [
-        "学内"
+        "学内",
+        "授業限定"
       ]
     },
     {
@@ -224,10 +226,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "muroran-it.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の2,055頁とPDF1,168件を検索し直した。検索システムの中のシラバスは未確認。",
       "scopes": [
         "学内"
       ]
@@ -240,10 +242,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "obihiro.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "法人共通",
-      "followUp": "設置法人共通の指針を掲載。大学独自の追加規定は要確認。",
+      "followUp": "設置法人共通の指針を掲載。大学独自の追加規定は見つからない。2026年12月24日に、サイト内の6,536頁とPDF2,332件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -256,10 +258,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "kitami-it.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "法人共通",
-      "followUp": "設置法人共通の指針を掲載。大学独自の追加規定は要確認。",
+      "followUp": "設置法人共通の指針を掲載。2026年12月24日に、サイト内の4,308頁とPDF1,191件を検索し直した。大学独自の方針は、2023年の会議で報告された題名だけが分かる。",
       "scopes": [
         "学内"
       ]
@@ -272,12 +274,14 @@
       "sector": "国立",
       "aliases": [],
       "domain": "asahikawa-med.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
-      "status": "学内",
-      "followUp": null,
+      "status": "学内・入試",
+      "followUp": "2026年12月24日に、サイト内の7,801頁を検索し直した。規程と病院関係のPDFの一部は残っている。私費外国人留学生の要項には、記載がない。",
       "scopes": [
-        "学内"
+        "学内",
+        "入試",
+        "公募限定"
       ]
     },
     {
@@ -288,10 +292,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "sapmed.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の約9,000頁とPDF約1,400件を検索し直した。助産学専攻科の要項と学修の手引きは、文字認識で確認した。応答が止まるようになったため、残りのPDF約740件（古い広報誌や診療科の資料が中心）は読んでいない。",
       "scopes": [
         "学内"
       ]
@@ -304,10 +308,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "kushiro-pu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の703頁とPDF293件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -320,10 +324,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "fun.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の3,290頁とPDF1,033件を検索し直した。学生向けの別サイトは開けない。",
       "scopes": [
         "学内"
       ]
@@ -336,12 +340,14 @@
       "sector": "公立",
       "aliases": [],
       "domain": "nayoro.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
-      "status": "学内",
-      "followUp": null,
+      "status": "学内・入試",
+      "followUp": "2026年12月24日に、サイト内の949頁を検索し直した。",
       "scopes": [
-        "学内"
+        "学内",
+        "入試",
+        "授業限定"
       ]
     },
     {
@@ -366,12 +372,14 @@
       "sector": "公立",
       "aliases": [],
       "domain": "chitose.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
-      "status": "学内",
-      "followUp": null,
+      "status": "学内・入試",
+      "followUp": "2026年12月24日に、サイト内の1,642頁を検索し直した。以前の暫定的な方針（2023年）は、会議の記録に題名だけがある。",
       "scopes": [
-        "学内"
+        "学内",
+        "入試",
+        "授業限定"
       ]
     },
     {
@@ -382,10 +390,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "asahikawa-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の約690頁と、2027年度の要項、2026年度の手引き、履修ガイドを検索し直した。シラバスは未確認。",
       "scopes": [
         "学内"
       ]
@@ -398,10 +406,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "sapporo-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の9,009頁とPDF約1,300件を検索し直した。シラバスの専用サイトは未確認。",
       "scopes": [
         "学内"
       ]
@@ -414,10 +422,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "sgu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内・入試",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の5,387頁とPDF3,087件を検索し直した。",
       "scopes": [
         "学内",
         "入試"
@@ -445,10 +453,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "fujijoshi.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の4,234頁とPDF875件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -461,10 +469,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hokusei.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の6,441頁とPDF756件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -477,10 +485,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hgu.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の2,747頁とPDF628件を検索し直した。経営学部の学修ガイドの画像の頁は、一部だけを文字認識で確認した。",
       "scopes": [
         "学内"
       ]
@@ -493,10 +501,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hus.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の1,483頁とPDF559件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -509,10 +517,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "rakuno.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内・入試",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の約3,560頁を検索し直した。入試用のサイトも含む。",
       "scopes": [
         "入試",
         "学内"
@@ -526,10 +534,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hoku-iryo-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の4,979頁とPDF約3,050件を検索し直した。2025年度以前のシラバスは読んでいない。",
       "scopes": [
         "学内"
       ]
@@ -542,10 +550,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hokkai.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の429頁とPDF171件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -558,10 +566,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "seisadohto.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の310頁とPDF837件を検索し直した。2025・2026年度のシラバスも含む。",
       "scopes": [
         "学内"
       ]
@@ -574,12 +582,13 @@
       "sector": "私立",
       "aliases": [],
       "domain": "do-johodai.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の約330（通信教育部）頁とPDF798（大学）件を検索し直した。通学課程のシラバスは未確認。",
       "scopes": [
-        "学内"
+        "学内",
+        "授業限定"
       ]
     },
     {
@@ -590,10 +599,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "siu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の286頁を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -636,10 +645,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "rchokkaido-cn.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の269頁とPDF213件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -666,10 +675,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "tenshi.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の890頁を検索し直した。2027年度の要項3件は、文字認識で確認した。",
       "scopes": [
         "学内"
       ]
@@ -703,10 +712,10 @@
         }
       ],
       "domain": "sapporo-otani.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "入試のみ",
-      "followUp": "学内向け資料は未確認。",
+      "followUp": "学内向けの資料は見つからない。2026年12月24日に、サイト内の2,836（札幌大谷大学）と235（札幌芸術大学）頁を検索し直した。短期大学部の要項にも同じ条件があるが、対象外とした。",
       "scopes": [
         "入試"
       ]
@@ -719,12 +728,13 @@
       "sector": "私立",
       "aliases": [],
       "domain": "sapporo-hokeniryou-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の1,244頁とPDF379件を検索し直した。",
       "scopes": [
-        "学内"
+        "学内",
+        "授業限定"
       ]
     },
     {
@@ -3697,7 +3707,7 @@
       "year": 2023,
       "academicYear": null,
       "summary": "文章や画像をそのまま成果物にしない。出力の正確さを自分で確かめる。",
-      "note": "未発表の論文や研究成果などを入力しない。",
+      "note": "未発表の論文や研究成果などを入力しない。2026年度の学生生活のしおり（PDFの29頁）にも、同じ文が載っている。",
       "tags": [
         "個人情報",
         "研究",
@@ -3753,8 +3763,8 @@
       "documentDate": null,
       "year": null,
       "academicYear": null,
-      "summary": "教育・研究を含む業務には大学が安全性を確認した契約サービスを使う。",
-      "note": "無料版の業務利用は原則不可。学生向けの制約と混同しない。",
+      "summary": "教育・研究を含む業務には大学が安全性を確認した契約サービスを使う。出力は自分の目で確かめ、最終的な判断と責任は利用者が持つ。",
+      "note": "入力できる情報は、機密性の区分とツールごとに決まっている。マイナンバーは、どのAIにも入力できない。同じページに、AIの使い方を説明できるようにしておくことなど5つの原則をまとめた「DXの掟」がある。学生向けの制約と混同しない。",
       "tags": [
         "業務",
         "研究",
@@ -3763,7 +3773,7 @@
       "sourceIds": [
         "HK-D07-S1"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "readScope": "記録なし"
     },
@@ -3781,7 +3791,7 @@
       "year": 2024,
       "academicYear": null,
       "summary": "担当教員に相談のうえで利用できる。許可された場合でも論文構成や出力結果の丸写しは不可。",
-      "note": "DeepLなど翻訳AIも対象。",
+      "note": "DeepLなど翻訳AIも対象。2026年度の学生便覧（PDFの118頁）にも、同じ文が載っている。",
       "tags": [
         "翻訳",
         "教員の指示",
@@ -3791,7 +3801,7 @@
       "sourceIds": [
         "HK-D08-S1"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "readScope": "記録なし"
     },
@@ -4427,24 +4437,25 @@
       "documentDate": "2023-09-28",
       "year": 2023,
       "academicYear": null,
-      "summary": "生成した回答をそのまま提出することを禁止。レポート等での使用は禁止または担当教員の許可が必要。",
-      "note": "掲載画像を確認。翻訳、校正、要約などを便利な利用例に挙げる。",
+      "summary": "試験の解答やレポートなどの課題で使うことを禁じる。担当教員が認めた場合は例外とし、指示に従う。剽窃に当たる場合は、その学期の全科目が失格になり、懲戒処分もありうる。",
+      "note": "掲載画像の全文を確認。翻訳、校正、要約などを便利な利用例に挙げる。実習で得た情報や未発表の論文は入力しない。栄養学科と看護学科の履修要項にも、同じ文が載っている。",
       "tags": [
-        "授業",
+        "試験",
         "レポート",
         "翻訳",
         "校正",
         "要約",
         "教員の指示",
-        "丸写し"
+        "不正行為",
+        "個人情報"
       ],
       "sourceIds": [
         "HK-D31-S1",
         "HK-D31-S2"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
-      "readScope": "記録なし"
+      "readScope": "全文"
     },
     {
       "id": "TN-D01",
@@ -13590,6 +13601,1012 @@
       "checkedOn": "2026-12-24",
       "batch": "06",
       "readScope": "全文"
+    },
+    {
+      "id": "HK-D35",
+      "universityIds": [
+        "HK-U07"
+      ],
+      "scope": "入試",
+      "kind": "一般選抜",
+      "audience": "志願者",
+      "title": "令和9年度 一般選抜（前期日程・後期日程）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "自己評価書を書くときに、ChatGPTなどの言語モデルAIを使うことを認めない。",
+      "note": "記載はPDFの8頁と13頁。関連ページは、全選抜をまとめた入学者選抜要項（9頁と15頁に同じ記載）。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "自己アピール書"
+      ],
+      "sourceIds": [
+        "HK-D35-S1",
+        "HK-D35-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D36",
+      "universityIds": [
+        "HK-U07"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "志願者",
+      "title": "令和9年度 特別選抜（総合型選抜・学校推薦型選抜）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "自己推薦書や志望理由書を書くときに、ChatGPTなどの言語モデルAIを使うことを認めない。",
+      "note": "医学科の総合型選抜は自己推薦書（PDFの9頁）、学校推薦型選抜は志望理由書（13頁）、看護学科は志望理由書（16頁）が対象。関連ページは、全選抜をまとめた入学者選抜要項。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書",
+        "自己アピール書"
+      ],
+      "sourceIds": [
+        "HK-D36-S1",
+        "HK-D36-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D37",
+      "universityIds": [
+        "HK-U07"
+      ],
+      "scope": "入試",
+      "kind": "編入学",
+      "audience": "編入学の志願者",
+      "title": "令和9年度 医学部医学科 第2年次編入学 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "自己推薦書を書くときに、ChatGPTなどの言語モデルAIを使うことを認めない。",
+      "note": "記載はPDFの7頁。自己推薦書は、面接の参考資料になる。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "自己アピール書"
+      ],
+      "sourceIds": [
+        "HK-D37-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D38",
+      "universityIds": [
+        "HK-U07"
+      ],
+      "scope": "公募限定",
+      "kind": "コンテスト応募要項",
+      "audience": "一般の応募者",
+      "title": "旭川医科大学病院ドクターカー デザイン募集要項",
+      "dateLabel": "2026年募集",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": null,
+      "summary": "画像生成AIを使うことを禁じる。応募用紙で、生成AIを用いた作品ではないことに同意する。",
+      "note": "募集期間は2026年9月25日から11月10日まで。要項に違反した場合は、採用を取り消すことがある。記載はPDFの3頁と5頁。",
+      "tags": [
+        "コンテスト",
+        "作品",
+        "著作権"
+      ],
+      "sourceIds": [
+        "HK-D38-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D39",
+      "universityIds": [
+        "HK-U11"
+      ],
+      "scope": "入試",
+      "kind": "入試での取扱い",
+      "audience": "志願者",
+      "title": "生成系AIの利用について（受験生の皆さんへ）",
+      "dateLabel": "2024-09-06",
+      "documentDate": "2024-09-06",
+      "year": 2024,
+      "academicYear": null,
+      "summary": "出願書類は、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。不正を疑われたり、入学後の学びと合わなかったりしないように求める。",
+      "note": "入試センター長の通知。入力した情報の流出や、出力の誤り、偏りにも注意する。使用の可否は示していない。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "個人情報",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "HK-D39-S1",
+        "HK-D39-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D40",
+      "universityIds": [
+        "HK-U11"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "2年の履修者",
+      "title": "2026年度 教養教育科目シラバス「英語II」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "AIを使った文章作成の支援ツールを、倫理的に、学びに役立つように使う方法を学ぶ。受け取った助言は、批判的に評価する。丸写しなどの剽窃は一切認めない。",
+      "note": "時間を決めた作文では、スマートフォンやインターネットを制限して、元の力を確かめる。記載はPDFの16頁。",
+      "tags": [
+        "授業",
+        "英語",
+        "丸写し",
+        "情報検証",
+        "学習過程"
+      ],
+      "sourceIds": [
+        "HK-D40-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D41",
+      "universityIds": [
+        "HK-U13"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "令和9（2027）年度 総合型選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "志望理由書と小論文で、生成AIを使うことを禁じる。小論文でネット検索を使ったときは、引用元を書き、検索した内容をそのまま写さない。",
+      "note": "記載はPDFの10頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書",
+        "引用・出典明示",
+        "丸写し"
+      ],
+      "sourceIds": [
+        "HK-D41-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D42",
+      "universityIds": [
+        "HK-U13"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜",
+      "audience": "志願者",
+      "title": "令和9（2027）年度 学校推薦型選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "志望理由書で、生成AIを使うことを禁じる。",
+      "note": "千歳地区の枠はPDFの9頁、全国の枠は11頁。志望理由書は自筆で書く。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書"
+      ],
+      "sourceIds": [
+        "HK-D42-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D43",
+      "universityIds": [
+        "HK-U13"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "教養英語I・IIの履修者",
+      "title": "2026年度 シラバス「教養英語I」「教養英語II」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "AIや翻訳ツールを使った課題は、評価の対象にしない。科目が不合格になることもある。予習や復習、課題で使った疑いがある場合や、授業中の力と差が大きい場合は、持ち込みなしの試験を行う。",
+      "note": "記載はPDFの4頁と10頁。試験を行うときは、成績評価の割合も変えることがある。",
+      "tags": [
+        "授業",
+        "英語",
+        "翻訳",
+        "評価",
+        "試験"
+      ],
+      "sourceIds": [
+        "HK-D43-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D44",
+      "universityIds": [
+        "HK-U13"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "教職課程の履修者",
+      "title": "2026年度 教職課程シラバス「教育心理学」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "すべての課題で、AIを使うことと剽窃を禁じる。資料を写しただけでは、理解や考えの深さを評価できないと説明する。",
+      "note": "記載はPDFの9頁。",
+      "tags": [
+        "授業",
+        "レポート",
+        "不正行為",
+        "丸写し",
+        "引用・出典明示"
+      ],
+      "sourceIds": [
+        "HK-D44-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D45",
+      "universityIds": [
+        "HK-U13"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "微分積分学Iの履修者",
+      "title": "2026年度 シラバス「微分積分学I」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "生成AIに答えを書かせた疑いがあるレポートを出した学生には、担当教員の研究室で内容を発表させる。発表するまで採点しない。",
+      "note": "ほかの人とほぼ同じ内容のレポートも、同じ扱いになる。記載はPDFの3頁。",
+      "tags": [
+        "授業",
+        "レポート",
+        "口頭試問",
+        "評価"
+      ],
+      "sourceIds": [
+        "HK-D45-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D46",
+      "universityIds": [
+        "HK-U13"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "平井研究室の輪講の履修者",
+      "title": "2026年度 応用化学生物学科シラバス「輪講（平井）」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "学生の基礎的な力を伸ばすことも目的とするため、生成系AIを使うことを禁じる。",
+      "note": "記載はPDFの47頁。情報システム工学科の「輪講（小林）」は、英語の文献を読むときの正しい使い方を学ぶとしている。",
+      "tags": [
+        "授業",
+        "研究"
+      ],
+      "sourceIds": [
+        "HK-D46-S1",
+        "HK-D46-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D47",
+      "universityIds": [
+        "HK-U26"
+      ],
+      "scope": "学内",
+      "kind": "学生便覧",
+      "audience": "通信教育部の学生",
+      "title": "通信教育部 学生便覧 2026年度「課題作成上の注意」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "レポートで、教科書やウェブページ、生成AIの文章を丸写しすることを禁じる。引用する場合は、引用した部分と出典を示す。",
+      "note": "記載はPDFの33頁。2024年度の便覧にも、同じ内容がある。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "引用・出典明示"
+      ],
+      "sourceIds": [
+        "HK-D47-S1",
+        "HK-D47-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D48",
+      "universityIds": [
+        "HK-U26"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "通信教育部の履修者",
+      "title": "2026年度 通信教育部シラバス 科目試験で参照できるもの",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "多くの科目のインターネット試験で、参照するものは自由だが、ウェブページと生成系AIは使えない。学習用サイト（POLITE）は、ウェブページでも使える。",
+      "note": "専門教育科目で81頁、教職関係科目で23頁、教養教育科目で13頁に同じ文がある。「英語III」は、教科書の内容と英語表現に基づく解答を求める。通学課程の科目の条件ではない。",
+      "tags": [
+        "授業",
+        "試験"
+      ],
+      "sourceIds": [
+        "HK-D48-S1",
+        "HK-D48-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D49",
+      "universityIds": [
+        "HK-U26"
+      ],
+      "scope": "授業限定",
+      "kind": "レポート課題",
+      "audience": "通信教育部の履修者",
+      "title": "通信教育部 レポート課題（英語III、教育原理、代数学など10科目）",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "科目によって条件が違う。英語IIIは使用を禁じ、教育原理と教育制度論は、自分で教科書を読んで考えた内容を求める。代数学など数学4科目は、使ったと判断した場合に平常点を与えないことがある。",
+      "note": "多変数関数の解析と情報職業論は、AIの文章と判断すれば不合格。経営戦略と企業経営は、丸写しを不可とする。課題のPDFは、科目ごとに一覧から開く。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "評価",
+        "英語"
+      ],
+      "sourceIds": [
+        "HK-D49-S1",
+        "HK-D49-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D50",
+      "universityIds": [
+        "HK-U26"
+      ],
+      "scope": "授業限定",
+      "kind": "入学前課題",
+      "audience": "経営情報学科の入学予定者",
+      "title": "2027年度 経営情報学科 入学前教育「選択課題一覧」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "課題ごとに条件が違う。身近なお店の課題は使用を禁じる。ニュース調査などは、調べる段階での使用を認め、使い方を明記して、最後の文章は自分の言葉で書く。",
+      "note": "提出期限は2027年3月5日。7つの課題から1つを選ぶ。生成AIを題材にする課題では、使用を認め、回答をそのまま出すことを禁じる。",
+      "tags": [
+        "レポート",
+        "利用申告",
+        "情報検証",
+        "丸写し"
+      ],
+      "sourceIds": [
+        "HK-D50-S1",
+        "HK-D50-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D51",
+      "universityIds": [
+        "HK-U26"
+      ],
+      "scope": "授業限定",
+      "kind": "入学前課題",
+      "audience": "システム情報学科の入学予定者",
+      "title": "2027年度 システム情報学科 入学前教育「選択課題について」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "ChatGPTの使い方を学ぶ課題3だけは使用が必要で、ほかの課題では禁じる。課題3でも、自分の意見は、回答を写さずに自分の言葉で書く。",
+      "note": "提出期限は2027年3月5日。情報メディア学科と情報理工学科の課題には、条件の記載がない。",
+      "tags": [
+        "レポート",
+        "丸写し"
+      ],
+      "sourceIds": [
+        "HK-D51-S1",
+        "HK-D51-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D52",
+      "universityIds": [
+        "HK-U27"
+      ],
+      "scope": "学内",
+      "kind": "学生便覧",
+      "audience": "学生",
+      "title": "STUDENT HANDBOOK 大学 2026「学生受講心得」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "課題での不正行為の例に、許可されていないAIの使用を挙げる。学修での活用は、大学のガイドラインと担当教員の指示に従う。",
+      "note": "札幌国際大学学生受講心得2026の第3条。悪質な場合は、受講の停止を含む厳しい措置をとる。記載はPDFの60頁。",
+      "tags": [
+        "授業",
+        "レポート",
+        "不正行為",
+        "教員の指示"
+      ],
+      "sourceIds": [
+        "HK-D52-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D53",
+      "universityIds": [
+        "HK-U35"
+      ],
+      "scope": "学内",
+      "kind": "学習の手引き",
+      "audience": "学生",
+      "title": "学習活動の手引き 2026年度改訂版",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "試験の解答やレポートで生成AIを使うことを禁じる。担当教員が認めた授業では、教員の指示に従う。剽窃に当たる場合は、その学期の全科目が失格になり、懲戒処分もありうる。",
+      "note": "記載はPDFの18〜21頁。生成AIでレポートを書いても自分の力はつかないと説明し、自分の言葉での表現を勧める。実習で得た情報や、未発表の論文は入力しない。",
+      "tags": [
+        "試験",
+        "レポート",
+        "教員の指示",
+        "不正行為",
+        "個人情報",
+        "著作権",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "HK-D53-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D54",
+      "universityIds": [
+        "HK-U35"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "栄養学科3年の履修者",
+      "title": "2025年度 栄養学科シラバス「総合演習I」",
+      "dateLabel": "2025年度",
+      "documentDate": null,
+      "year": 2025,
+      "academicYear": 2025,
+      "summary": "生成系AIの出力をそのまま課題レポートとして出すことを禁じる。判明した場合は、単位を認めないか、取り消すことがある。",
+      "note": "必修科目。記載はPDFの272頁。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "評価"
+      ],
+      "sourceIds": [
+        "HK-D54-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D55",
+      "universityIds": [
+        "HK-U02"
+      ],
+      "scope": "入試",
+      "kind": "一般選抜",
+      "audience": "志願者",
+      "title": "令和9年度 一般選抜（前期日程・後期日程）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "志願者本人が書く書類などで、生成AIを使うことを認めない。自分自身で考えて作るように求める。",
+      "note": "本人の書類が必要な課程と専攻が対象。岩見沢校の一部の専攻では、面接の資料も同じ扱い。記載はPDFの24頁と25頁。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "HK-D55-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D56",
+      "universityIds": [
+        "HK-U02"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜",
+      "audience": "志願者",
+      "title": "令和9年度 学校推薦型選抜（一般、地域指定）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "自己推薦書で、生成AIを使うことを認めない。",
+      "note": "記載はPDFの20頁と45頁。出願書類の作り方の案内にも、同じ記載がある。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "自己アピール書"
+      ],
+      "sourceIds": [
+        "HK-D56-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D57",
+      "universityIds": [
+        "HK-U02"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "令和9年度 総合型選抜（自己推薦入試）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "本人が作る出願書類やポートフォリオで、生成AIを使うことを認めない。自分自身で考えて作るように求める。",
+      "note": "学修計画書、作品のポートフォリオ、活動の実績を書く書類が対象。記載はPDFの15頁と16頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "作品",
+        "自己アピール書"
+      ],
+      "sourceIds": [
+        "HK-D57-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D58",
+      "universityIds": [
+        "HK-U02"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "令和9年度 総合型選抜（「北海道みらいの教員」養成枠）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "志望理由書、教育活動経験報告書などで、生成AIを使うことを認めない。",
+      "note": "記載はPDFの9頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書"
+      ],
+      "sourceIds": [
+        "HK-D58-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D59",
+      "universityIds": [
+        "HK-U02"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "令和9年度 総合型選抜（教員養成特別入試）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "本人が作る出願書類で、生成AIを使うことを認めない。自分自身で考えて作るように求める。",
+      "note": "記載はPDFの10頁。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "HK-D59-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D60",
+      "universityIds": [
+        "HK-U02"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "外国人留学生の志願者",
+      "title": "令和9年度 総合型選抜（私費外国人入試）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "本人が作る出願書類で、生成AIを使うことを認めない。自分自身で考えて作るように求める。",
+      "note": "記載はPDFの12頁。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "HK-D60-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D61",
+      "universityIds": [
+        "HK-U02"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "帰国生徒・社会人の志願者",
+      "title": "令和9年度 総合型選抜（帰国子女入試・社会人入試）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "本人が作る出願書類で、生成AIを使うことを認めない。自分自身で考えて作るように求める。",
+      "note": "帰国子女入試はPDFの15頁、社会人入試は21頁。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "HK-D61-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D62",
+      "universityIds": [
+        "HK-U02"
+      ],
+      "scope": "入試",
+      "kind": "編入学",
+      "audience": "編入学の志願者",
+      "title": "令和9年度 総合型選抜（編入学入試）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "本人が作る出願書類で、生成AIを使うことを認めない。自分自身で考えて作るように求める。",
+      "note": "記載はPDFの18頁。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "HK-D62-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D63",
+      "universityIds": [
+        "HK-U02"
+      ],
+      "scope": "入試",
+      "kind": "別科の入試",
+      "audience": "養護教諭特別別科の志願者",
+      "title": "令和9年度 養護教諭特別別科 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "本人が作る出願書類で、生成AIを使うことを認めない。自分自身で考えて作るように求める。",
+      "note": "看護師の資格などを持つ人が学ぶ1年の課程。記載はPDFの7頁。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "HK-D63-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D64",
+      "universityIds": [
+        "HK-U34"
+      ],
+      "scope": "入試",
+      "kind": "編入学",
+      "audience": "編入学・転入学の志願者",
+      "title": "2027年度 札幌芸術大学 編入学・転入学選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類は、入学者受入れの方針を確かめ、自分で考えて作る。",
+      "note": "記載はPDFの3頁。美術学科は13頁も確認するよう求める。2027年4月に札幌大谷大学から改称予定。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "HK-D64-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D65",
+      "universityIds": [
+        "HK-U34"
+      ],
+      "scope": "入試",
+      "kind": "研究生の選考",
+      "audience": "研究生の志願者",
+      "title": "2027年度 札幌芸術大学 研究生入学者選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類は、入学者受入れの方針を確かめ、自分で考えて作る。",
+      "note": "記載はPDFの3頁。美術専攻は10頁も確認するよう求める。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "HK-D65-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D66",
+      "universityIds": [
+        "HK-U03"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "外国語科目の履修者",
+      "title": "2026年度 シラバス 外国語科目（英語IB、英語IC、韓国語Iなど）",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "担当教員によって条件が違う。課題での使用を禁じて零点にする科目、発想や理解の補助だけを認める科目、目的を示せば使える科目がある。",
+      "note": "零点とする条件は、英語IB（E126B）などの英文に書かれている。関連ページの英語IB（E122B）は、文章全体を書かせることを禁じる。韓国語Iは、翻訳サービスとChatGPTを厳禁とする。英語IB（E121B）は、下調べでの使用は認めるが、作文では不可。2026年度の701科目から、AIに触れた科目を拾って確認した。",
+      "tags": [
+        "授業",
+        "英語",
+        "翻訳",
+        "評価",
+        "アイデア出し",
+        "全文生成",
+        "利用申告"
+      ],
+      "sourceIds": [
+        "HK-D66-S1",
+        "HK-D66-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D67",
+      "universityIds": [
+        "HK-U03"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "専門科目・教職科目の履修者",
+      "title": "2026年度 シラバス 専門科目・教職科目（北海道経済論、経営学原理I、情報機器概論など）",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "科目によって条件が違う。北海道経済論は、資料集めや事実の確認での使用を認め、図表と文章は本人が作る。経営学原理Iは、使用可の指示がない限り認めない。",
+      "note": "情報機器概論は、使ったことの明記と、出力の確認や修正を求め、個人情報の入力を禁じる。職業指導は、使った箇所と用途を書く。計画科学IIは、一部の課題で禁じる。経営システム基礎は、オンラインの小テストでAIに尋ねることを認めない。",
+      "tags": [
+        "授業",
+        "レポート",
+        "教員の指示",
+        "利用申告",
+        "個人情報",
+        "試験",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "HK-D67-S1",
+        "HK-D67-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D68",
+      "universityIds": [
+        "HK-U22"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "社会人の志願者",
+      "title": "2027年度 社会人特別選抜 入学試験要項「入学者選抜における生成AIの使用について」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "志望理由の検討、構成の相談、キーワードの抽出での使用を認める。生成文の複製や転載は禁じ、最終的な本文は志願者本人が書く。",
+      "note": "記載はPDFの2頁。入試システムガイドと同じ条件。総合型選抜と学校推薦型選抜の個別の要項には、記載がない。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書",
+        "アイデア出し",
+        "全文生成"
+      ],
+      "sourceIds": [
+        "HK-D68-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D69",
+      "universityIds": [
+        "HK-U22"
+      ],
+      "scope": "入試",
+      "kind": "編入学",
+      "audience": "編入学の志願者",
+      "title": "2027年度 編入学試験 入学試験要項「入学者選抜における生成AIの使用について」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "志望理由の検討、構成の相談、キーワードの抽出での使用を認める。生成文の複製や転載は禁じ、最終的な本文は志願者本人が書く。",
+      "note": "記載はPDFの1頁。入試システムガイドと同じ条件。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書",
+        "アイデア出し",
+        "全文生成"
+      ],
+      "sourceIds": [
+        "HK-D69-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "HK-D70",
+      "universityIds": [
+        "HK-U25"
+      ],
+      "scope": "学内",
+      "kind": "情報セキュリティポリシー",
+      "audience": "情報システムの利用者",
+      "title": "星槎道都大学 情報セキュリティポリシー",
+      "dateLabel": "2025-02-20",
+      "documentDate": "2025-02-20",
+      "year": 2025,
+      "academicYear": null,
+      "summary": "生成AIなどのインターネット上のサービスは、事前の許可なしに使える。サービスの特性を理解し、個人情報や機密情報の取扱いに十分注意する。",
+      "note": "使用を禁じるサービスがある場合は、大学が事前に知らせる。記載はPDFの12頁。日付は最新の改訂日。レポートなどでの条件は、生成AI利用ガイドラインに示している。",
+      "tags": [
+        "個人情報",
+        "業務"
+      ],
+      "sourceIds": [
+        "HK-D70-S1",
+        "HK-D70-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -16178,6 +17195,294 @@
       "role": "関連情報",
       "url": "https://www.shukutoku.ac.jp/admission/news/nid00006609.html",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D35-S1",
+      "role": "本文掲載先",
+      "url": "https://www.asahikawa-med.ac.jp/uploads/files/admission/exam/grad_app_guidebook/appguide_2027_ippan.pdf#page=8",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D35-S2",
+      "role": "関連情報",
+      "url": "https://www.asahikawa-med.ac.jp/uploads/files/admission/bureau/nyusi/contents/pdf/selection_requirement2027.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D36-S1",
+      "role": "本文掲載先",
+      "url": "https://www.asahikawa-med.ac.jp/uploads/files/admission/exam/faculty_app_guidebook/%E7%89%B9%E5%88%A5%E9%81%B8%E6%8A%9C/appguide_2027_tokubetsu.pdf#page=9",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D36-S2",
+      "role": "関連情報",
+      "url": "https://www.asahikawa-med.ac.jp/uploads/files/admission/bureau/nyusi/contents/pdf/selection_requirement2027.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D37-S1",
+      "role": "本文掲載先",
+      "url": "https://www.asahikawa-med.ac.jp/uploads/files/admission/exam/faculty_app_guidebook/%E7%B7%A8%E5%85%A5/appguide_2027_med_hennyu.pdf#page=7",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D38-S1",
+      "role": "本文掲載先",
+      "url": "https://www.asahikawa-med.ac.jp/uploads/files/hospital/show_topic/20260918/%E3%83%89%E3%82%AF%E3%82%BF%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E5%8B%9F%E9%9B%86%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%E4%B8%80%E5%BC%8F.pdf#page=3",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D39-S1",
+      "role": "本文掲載先",
+      "url": "https://www.nayoro.ac.jp/exam/news/reiwa6/files/20240906.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D39-S2",
+      "role": "関連情報",
+      "url": "https://www.nayoro.ac.jp/exam/news/reiwa6/2024-0906.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D40-S1",
+      "role": "本文掲載先",
+      "url": "https://www.nayoro.ac.jp/guide/information/files/2026kyouyou.pdf#page=16",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D41-S1",
+      "role": "本文掲載先",
+      "url": "https://www.chitose.ac.jp/uploads/files/exam/%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C/2027sogo_youkou.pdf#page=10",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D42-S1",
+      "role": "本文掲載先",
+      "url": "https://www.chitose.ac.jp/uploads/files/exam/%E5%AD%A6%E6%A0%A1%E6%8E%A8%E8%96%A6%E5%9E%8B%E9%81%B8%E6%8A%9C/2027_recommendatiou_youkou.pdf#page=9",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D43-S1",
+      "role": "本文掲載先",
+      "url": "https://www.chitose.ac.jp/uploads/files/campus/%E6%95%99%E5%8B%99/2026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9/1-3)%202026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9%EF%BC%88%E5%AD%A6%E9%83%A8%20%E5%85%B1%E9%80%9A%E6%95%99%E8%82%B2%E7%A7%91%E7%9B%AE%20%E4%B8%80%E8%88%AC%E7%A7%91%E7%9B%AE%E3%80%80%E5%A4%96%E5%9B%BD%E8%AA%9E%E3%83%BB%E4%BD%93%E8%82%B2%E7%A7%91%E7%9B%AE%EF%BC%89.pdf#page=4",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D44-S1",
+      "role": "本文掲載先",
+      "url": "https://www.chitose.ac.jp/uploads/files/campus/%E6%95%99%E5%8B%99/2026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9/5)%202026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9%EF%BC%88%E6%95%99%E8%81%B7%E8%AA%B2%E7%A8%8B%EF%BC%89.pdf#page=9",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D45-S1",
+      "role": "本文掲載先",
+      "url": "https://www.chitose.ac.jp/uploads/files/campus/%E6%95%99%E5%8B%99/2026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9/1-1)%202026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9%EF%BC%88%E5%AD%A6%E9%83%A8%20%E5%85%B1%E9%80%9A%E6%95%99%E8%82%B2%E7%A7%91%E7%9B%AE%20%E4%B8%80%E8%88%AC%E7%A7%91%E7%9B%AE%E3%80%80%E5%BF%85%E4%BF%AE%E7%A7%91%E7%9B%AE%EF%BC%89.pdf#page=3",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D46-S1",
+      "role": "本文掲載先",
+      "url": "https://www.chitose.ac.jp/uploads/files/campus/%E6%95%99%E5%8B%99/2026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9/2-1)%202026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9%EF%BC%88%E5%AD%A6%E9%83%A8%20%E5%BF%9C%E7%94%A8%E5%8C%96%E5%AD%A6%E7%94%9F%E7%89%A9%E5%AD%A6%E7%A7%91%E3%80%80%E5%BF%85%E4%BF%AE%E7%A7%91%E7%9B%AE%EF%BC%89.pdf#page=47",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D46-S2",
+      "role": "関連情報",
+      "url": "https://www.chitose.ac.jp/uploads/files/campus/%E6%95%99%E5%8B%99/2026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9/4-1)%202026%E5%B9%B4%E5%BA%A6%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9%EF%BC%88%E5%AD%A6%E9%83%A8%20%E6%83%85%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B7%A5%E5%AD%A6%E7%A7%91%E3%80%80%E5%BF%85%E4%BF%AE%E3%83%BB%E9%81%B8%E6%8A%9E%E5%BF%85%E4%BF%AE%E7%A7%91%E7%9B%AE%EF%BC%89.pdf#page=29",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D47-S1",
+      "role": "本文掲載先",
+      "url": "https://www.do-johodai.ac.jp/_cmswp/wp-content/uploads/2026_Tsushin_Student_Handbook.pdf#page=33",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D47-S2",
+      "role": "関連情報",
+      "url": "https://www.do-johodai.ac.jp/_cmswp/wp-content/uploads/2024_Tsushin_Student_Handbook.pdf#page=33",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D48-S1",
+      "role": "本文掲載先",
+      "url": "https://www.do-johodai.ac.jp/_cmswp/wp-content/uploads/2026distancelearning_syllabus_senmon.pdf#page=3",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D48-S2",
+      "role": "関連情報",
+      "url": "https://www.do-johodai.ac.jp/_cmswp/wp-content/uploads/2026distancelearning_syllabus_kyouyou.pdf#page=2",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D49-S1",
+      "role": "本文掲載先",
+      "url": "https://tsushin.do-johodai.ac.jp/department/syllabus/syllabus-report_senmon/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D49-S2",
+      "role": "関連情報",
+      "url": "https://tsushin.do-johodai.ac.jp/department/syllabus/syllabus-report_kyousyoku/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D50-S1",
+      "role": "本文掲載先",
+      "url": "https://www.do-johodai.ac.jp/pre-education/pdf/bais-assignment-list.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D50-S2",
+      "role": "関連情報",
+      "url": "https://www.do-johodai.ac.jp/pre-education/pdf/bais-assignment-guide.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D51-S1",
+      "role": "本文掲載先",
+      "url": "https://www.do-johodai.ac.jp/pre-education/pdf/si-assignment-guide.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D51-S2",
+      "role": "関連情報",
+      "url": "https://www.do-johodai.ac.jp/pre-education/pdf/si-assignment-list.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D52-S1",
+      "role": "本文掲載先",
+      "url": "https://www.siu.ac.jp/assets/pdf/2026siu.pdf#page=60",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D53-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sapporo-hokeniryou-u.ac.jp/uploads/files/admission/%E5%AD%A6%E7%BF%92%E6%B4%BB%E5%8B%95%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D_2026%E5%B9%B4%E5%BA%A6%E6%94%B9%E8%A8%82%E7%89%88%20%EF%BC%88%E6%95%99%E5%8B%99%E5%A7%94%E5%93%A1%E4%BC%9A%E4%BD%9C%E6%88%90%EF%BC%89.pdf#page=21",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D54-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sapporo-hokeniryou-u.ac.jp/uploads/files/course/nutrition/syllabus/syllabus2025_e.pdf#page=272",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D55-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/1201_%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%20%E4%B8%80%E8%88%AC%E9%81%B8%E6%8A%9C%EF%BC%88%E5%89%8D%E6%9C%9F%E6%97%A5%E7%A8%8B%E3%83%BB%E5%BE%8C%E6%9C%9F%E6%97%A5%E7%A8%8B%EF%BC%89%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf#page=24",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D56-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E3%80%901019%E4%BF%AE%E6%AD%A3%E3%80%91%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E5%AD%A6%E6%A0%A1%E6%8E%A8%E8%96%A6%E5%9E%8B%E9%81%B8%E6%8A%9C%EF%BC%88%E4%B8%80%E8%88%AC%E3%80%81%E5%9C%B0%E5%9F%9F%E6%8C%87%E5%AE%9A%EF%BC%89%EF%BC%89.pdf#page=20",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D57-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%20%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C%EF%BC%88%E8%87%AA%E5%B7%B1%E6%8E%A8%E8%96%A6%E5%85%A5%E8%A9%A6%EF%BC%89%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf#page=15",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D58-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E3%80%8C%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%BF%E3%82%89%E3%81%84%E3%81%AE%E6%95%99%E5%93%A1%E3%80%8D%E9%A4%8A%E6%88%90%E6%9E%A0%EF%BC%89.pdf#page=9",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D59-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E6%95%99%E5%93%A1%E9%A4%8A%E6%88%90%E7%89%B9%E5%88%A5%E5%85%A5%E8%A9%A6%EF%BC%89.pdf#page=10",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D60-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%20%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C%EF%BC%88%E7%A7%81%E8%B2%BB%E5%A4%96%E5%9B%BD%E4%BA%BA%E5%85%A5%E8%A9%A6%EF%BC%89%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf#page=12",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D61-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C%EF%BC%88%E5%B8%B0%E5%9B%BD%E5%AD%90%E5%A5%B3%E3%83%BB%E7%A4%BE%E4%BC%9A%E4%BA%BA%E5%85%A5%E8%A9%A6%EF%BC%89%EF%BC%89.pdf#page=15",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D62-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C%EF%BC%88%E7%B7%A8%E5%85%A5%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%89%EF%BC%89.pdf#page=18",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D63-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hokkyodai.ac.jp/files/00012600/00012634/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E9%A4%8A%E8%AD%B7%E6%95%99%E8%AB%AD%E7%89%B9%E5%88%A5%E5%88%A5%E7%A7%91%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf#page=7",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D64-S1",
+      "role": "本文掲載先",
+      "url": "https://www.satsugei.ac.jp/wp-content/uploads/2026/07/1557b54a74e7815d4690b91d286757a8.pdf#page=3",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D65-S1",
+      "role": "本文掲載先",
+      "url": "https://www.satsugei.ac.jp/wp-content/uploads/2026/07/0935394d61e9666b1936c58546d79c25.pdf#page=3",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D66-S1",
+      "role": "本文掲載先",
+      "url": "https://www.otaru-uc.ac.jp/hkyomu1/kyomu_site/syllabus2026/01/01_1110320_ja_JP.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D66-S2",
+      "role": "関連情報",
+      "url": "https://www.otaru-uc.ac.jp/hkyomu1/kyomu_site/syllabus2026/01/01_1110280_ja_JP.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D67-S1",
+      "role": "本文掲載先",
+      "url": "https://www.otaru-uc.ac.jp/hkyomu1/kyomu_site/syllabus2026/01/01_1200300_ja_JP.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D67-S2",
+      "role": "関連情報",
+      "url": "https://www.otaru-uc.ac.jp/hkyomu1/kyomu_site/syllabus2026/01/01_1300190_ja_JP.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D68-S1",
+      "role": "本文掲載先",
+      "url": "https://nyushi.rakuno.ac.jp/wp-content/themes/tokiwa/file/guidance2027_document_26.pdf#page=2",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D69-S1",
+      "role": "本文掲載先",
+      "url": "https://nyushi.rakuno.ac.jp/wp-content/themes/tokiwa/file/guidance2027_document_33.pdf#page=1",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D70-S1",
+      "role": "本文掲載先",
+      "url": "https://www.seisadohto.ac.jp/20026/pdf/ISP_20250220.pdf#page=12",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D70-S2",
+      "role": "関連情報",
+      "url": "https://www.seisadohto.ac.jp/library/policy/",
+      "checkedOn": "2026-12-24"
     }
   ],
   "unverifiedDocuments": [
@@ -16499,6 +17804,39 @@
       "reason": "公開場所不明",
       "attempt": "サイト内の全ページと、図書館報、シラバス4種を検索したが、本文は見つからない。",
       "lastTriedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-L01",
+      "universityId": "HK-U06",
+      "title": "ChatGPT等の生成系AIに対する方針について",
+      "status": "2023年4月12日の教育研究評議会の報告事項に、題名がある。本文は未確認。",
+      "evidenceUrl": "https://www.kitami-it.ac.jp/about/disclosure/conferencing/tr05/",
+      "checkedOn": "2026-12-24",
+      "reason": "公開場所不明",
+      "attempt": "サイト内の約4,300頁と、2026年度のシラバス、AIコモンズのサイトを検索したが、本文は見つからない。",
+      "lastTriedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-L02",
+      "universityId": "HK-U30",
+      "title": "AI利用におけるガイドライン",
+      "status": "2025年度の自己点検・評価報告書（PDFの25頁）に、作成して全学の利用方針を示した旨の記載。本文は未確認。",
+      "evidenceUrl": "https://www.rchokkaido-cn.ac.jp/information/pdf/announcement/k7_1_r7.pdf#page=25",
+      "checkedOn": "2026-12-24",
+      "reason": "公開場所不明",
+      "attempt": "サイト内の全ページ（269頁）とPDFを検索したが、本文は見つからない。",
+      "lastTriedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-L03",
+      "universityId": "HK-U08",
+      "title": "生成AIツール利活用に関する方針（学生用）",
+      "status": "統合報告書2025（PDFの16頁）に、2026年3月に学生用と教職員用の2本立てで策定した旨の記載。教職員向けの要点は公開されているが、学生用の本文は未確認。",
+      "evidenceUrl": "https://web.sapmed.ac.jp/jp/section/publicity/03bqho0000000a75-att/dk8s260000000rmn.pdf#page=16",
+      "checkedOn": "2026-12-24",
+      "reason": "公開場所不明",
+      "attempt": "サイト内の約9,000頁とAI・DX推進室のページを検索し、Web検索でも探したが、本文は見つからない。",
+      "lastTriedOn": "2026-12-24"
     }
   ],
   "previousVersions": [
@@ -16815,6 +18153,20 @@
       "versionLabel": "2023年7月21日",
       "url": "https://www.toyoeiwa.ac.jp/daigaku/news/20230721-17851.html",
       "note": "学長名の指針。学生と教職員に、8つの留意点を示した。現在の版で大幅に改めた。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "HK-D39",
+      "versionLabel": "2023年10月25日",
+      "url": "https://www.nayoro.ac.jp/exam/news/catetemp3_newsyear/files/20231025.pdf",
+      "note": "ほぼ同じ文。「出願書類」の部分は「提出書類」としていた。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "HK-D41",
+      "versionLabel": "2025年度入試",
+      "url": "https://www.chitose.ac.jp/uploads/files/exam/%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C/2025sogo_youkou.pdf",
+      "note": "志望理由書と小論文の様式（PDFの23頁と25頁）に、同じ条件を印刷している。",
       "checkedOn": "2026-12-24"
     }
   ],
