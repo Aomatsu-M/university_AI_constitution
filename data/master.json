@@ -101,7 +101,7 @@
   ],
   "nextBatch": {
     "id": "08",
-    "name": "東京（1）国公立。その前に、本文確認済みの大学の検索し直しを続ける（次は東北南部）",
+    "name": "東京（1）国公立。その前に、本文確認済みの大学の検索し直しを続ける（次は北関東）",
     "prefectures": [
       "東京都"
     ]
@@ -1164,12 +1164,14 @@
       "sector": "国立",
       "aliases": [],
       "domain": "tohoku.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
-      "status": "学内",
-      "followUp": null,
+      "status": "学内・入試",
+      "followUp": "2026年12月24〜25日に、サイト内の約9,000頁とPDF約3,370件を検索し直した。全学教育、入試、文学部、教育学部、法学部、経済学部、理学部、工学部、農学部のサイト（計約13,000頁）も検索した。学生向けの一部のサイトは、証明書の警告が出るため開いていない。医・歯・薬などの学部、大学院だけの研究科、PDFの一部（読み込みを断られた約2,100件）は未確認。",
       "scopes": [
-        "学内"
+        "学内",
+        "入試",
+        "授業限定"
       ]
     },
     {
@@ -1180,10 +1182,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "miyakyo-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の850頁とPDF1,147件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -1196,10 +1198,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "myu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の5,888頁とPDF3,080件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -1212,10 +1214,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "tohoku-gakuin.ac.jp",
-      "checkedOn": "2026-12-24",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": "2026年11月20日公開の学生向け資料はBoxへのサインインが必要で、本文を確認できない。",
+      "followUp": "2026年11月20日公開の学生向け資料はBoxへのサインインが必要で、本文を確認できない。2026年12月25日に検索し直したが、約250頁で応答が止まった。間隔を空けて続きを読む。",
       "scopes": [
         "学内"
       ]
@@ -1242,10 +1244,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "tfu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の約9,000頁とPDF1,048件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -1258,12 +1260,13 @@
       "sector": "私立",
       "aliases": [],
       "domain": "tohtech.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の7,420頁とPDF1,066件を検索し直した。2026年度のシラバス18件は文字化けのため、文字認識で確認した。読み取りの誤りで、見落としている可能性がある。",
       "scopes": [
-        "学内"
+        "学内",
+        "公募限定"
       ]
     },
     {
@@ -1327,10 +1330,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "tbgu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": "大学内の掲載元ページと改訂の有無を再確認。",
+      "followUp": "2026年12月24〜25日に、サイト内の1,353頁とPDF374件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -1343,10 +1346,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "shokei.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内・入試",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の1,012頁とPDF295件を検索し直した。",
       "scopes": [
         "入試",
         "学内"
@@ -1374,10 +1377,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "senshu-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の698頁とPDF227件を検索し直した。学生便覧の画像の頁は、文字認識で確認した。",
       "scopes": [
         "学内"
       ]
@@ -1404,10 +1407,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "yamagata-u.ac.jp",
-      "checkedOn": "2026-12-24",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内・入試",
-      "followUp": "2023年11月の基本方針は本文が公開されていない。",
+      "followUp": "2026年12月24〜25日に、サイト内の約9,000頁とPDF約1,900件を検索し直した。教育学部の便覧（文字化け）は、文字認識で確認した。学部ごとのサイトと、農学研究科の便覧は未確認。",
       "scopes": [
         "学内",
         "入試"
@@ -1421,12 +1424,13 @@
       "sector": "公立",
       "aliases": [],
       "domain": "yachts.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
-      "status": "学内",
-      "followUp": null,
+      "status": "学内・入試",
+      "followUp": "2026年12月24〜25日に、サイト内の1,809頁とPDF467件を検索し直した。",
       "scopes": [
-        "学内"
+        "学内",
+        "入試"
       ]
     },
     {
@@ -1465,10 +1469,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "tuad.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内・入試",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の5,618頁とPDF1,409件を検索し直した。",
       "scopes": [
         "入試",
         "学内"
@@ -1496,10 +1500,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "t-bunkyo.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "入試のみ",
-      "followUp": "入試の条件のみ確認。入学後の学修に関する方針は未確認。",
+      "followUp": "入学後の学修に関する方針は見つからない。2026年12月24〜25日に、サイト内の7,639頁とPDF609件を検索し直した。令和8年度の学生便覧（224頁）は、文字認識で確認した。",
       "scopes": [
         "入試"
       ]
@@ -1512,10 +1516,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "fukushima-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の1,567頁とPDF2,334件を検索し直した。入試と学生生活のサイトも検索した。",
       "scopes": [
         "学内"
       ]
@@ -1528,10 +1532,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "u-aizu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の8,121頁とPDF2,237件を検索し直した。併設の短期大学部のサイトは対象外とした。",
       "scopes": [
         "学内"
       ]
@@ -1544,10 +1548,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "fmu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学習支援限定",
-      "followUp": "学部サイトに教員の助言あり。授業での許可範囲や大学全体の規定は未確認。",
+      "followUp": "学部のサイトに教員の助言がある。大学全体の規定は見つからない。2026年12月24〜25日に、サイト内の約9,000頁とPDF約2,500件を検索し直した。2027年度の要項46件も確認した。病院や広報のPDF約300件は読んでいない。",
       "scopes": [
         "学習支援限定"
       ]
@@ -1560,10 +1564,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "isu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24〜25日に、サイト内の348頁とPDF219件を検索し直した。シラバスの検索システムは未確認。",
       "scopes": [
         "学内"
       ]
@@ -1620,10 +1624,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "fukushima-college.ac.jp",
-      "checkedOn": "2026-12-24",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "status": "学内",
-      "followUp": "シラバスはWebの検索システムにあり、募集要項は公開ページが見つからない。",
+      "followUp": "2026年12月24〜25日に、サイト内の2,695頁とPDF667件を検索し直した。シラバスはWebの検索システムにあり、募集要項は公開ページが見つからない。",
       "scopes": [
         "学内"
       ]
@@ -5360,27 +5364,28 @@
       "kind": "全学ガイドライン",
       "audience": "学生・教職員",
       "title": "東北福祉大学の生成AIの利用ガイドライン",
-      "dateLabel": "2024年9月",
+      "dateLabel": "2025年7月",
       "documentDate": null,
-      "year": 2024,
+      "year": 2025,
       "academicYear": null,
-      "summary": "回答を貼り付けただけの論文・レポートの提出は禁止。教員の指導の下で発想補助や添削に使える。論文や発表資料などでは使用を明記する。",
-      "note": "第1版。",
+      "summary": "出力の貼り付けだけで学位論文やレポートを出すこと、生成物をそのまま応募や投稿に使うことを禁じる。指導教員の指導の下で、発想の補助、添削、学修の道具として使うことは認め、使用を明記させる。",
+      "note": "2025年7月公開の版で、表紙は「第1版」。個人情報や機密情報の入力も禁止。",
       "tags": [
         "丸写し",
         "アイデア出し",
         "校正",
         "利用申告",
         "卒論・学位論文",
-        "レポート"
+        "レポート",
+        "個人情報"
       ],
       "sourceIds": [
         "TS-D12-S1",
         "TS-D12-S2"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
-      "readScope": "記録なし"
+      "readScope": "全文"
     },
     {
       "id": "TS-D13",
@@ -5391,26 +5396,28 @@
       "kind": "教員向けガイドライン",
       "audience": "教員",
       "title": "生成AIの学修・教育活用ガイドライン（教員向け）",
-      "dateLabel": "2024年9月",
+      "dateLabel": "2025年7月",
       "documentDate": null,
-      "year": 2024,
+      "year": 2025,
       "academicYear": null,
-      "summary": "授業ごとに利用条件を伝える文例を掲載。AIにエッセイを作成させ、学生が批評し自分の考察を加える課題を例示する。",
-      "note": "第1版。外国語の作文にフィードバックを得る活用例もある。",
+      "summary": "教員は授業と課題ごとに、AIを使えるかどうかを明示する。課題は学生本人が作るのが前提で、出力の提出は原則として不可とし、担当教員の判断で認めることもできる。口頭試問などの評価方法の工夫も求める。",
+      "note": "2025年7月公開の版で、表紙は「第1版」。検出ツールでは正確に判定できないと説明する。",
       "tags": [
-        "授業",
-        "評価",
         "エッセイ",
+        "口頭試問",
+        "授業",
+        "教員の指示",
         "校正",
-        "教員の指示"
+        "検出ツール",
+        "評価"
       ],
       "sourceIds": [
         "TS-D13-S1",
         "TS-D13-S2"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
-      "readScope": "記録なし"
+      "readScope": "全文"
     },
     {
       "id": "TS-D14",
@@ -5708,7 +5715,7 @@
       "year": 2025,
       "academicYear": null,
       "summary": "論点の整理、情報収集や文書校正などの補助にとどめ、授業では担当教員の指示を守る。就職活動で知った事業所の情報は入力しない。",
-      "note": "教育推進委員会。学生向け資料2冊の同内容を1件に集約。",
+      "note": "教育推進委員会。学生向け資料2冊の同内容を1件に集約。令和8年度の学部便覧（PDF16頁、267〜269頁）にも載り、自分で作成したように見せかけることは不正行為になるとしている。",
       "tags": [
         "校正",
         "教員の指示",
@@ -5718,9 +5725,10 @@
       ],
       "sourceIds": [
         "TS-D24-S1",
-        "TS-D24-S2"
+        "TS-D24-S2",
+        "TS-D24-S3"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "readScope": "記録なし"
     },
@@ -5794,7 +5802,7 @@
       "year": null,
       "academicYear": null,
       "summary": "出願時などに提出する志望理由書や試験当日に持参する課題などに、AIの出力文をそのまま使うことを認めない。",
-      "note": "出願・試験に関わる成果物が対象。",
+      "note": "出願・試験に関わる成果物が対象。2027年度の学生募集要項（PDF14頁）にも同じ条件がある。",
       "tags": [
         "入試",
         "志望理由書",
@@ -5802,9 +5810,10 @@
         "出願書類"
       ],
       "sourceIds": [
-        "TS-D27-S1"
+        "TS-D27-S1",
+        "TS-D27-S2"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "readScope": "記録なし"
     },
@@ -7990,7 +7999,7 @@
       "year": 2027,
       "academicYear": 2027,
       "summary": "出願書類などは受入方針を確かめ、自分の責任で十分に検討したものを提出する。不正を疑われたり、入学後のずれが起きたりしないよう求める。",
-      "note": "AIの使用を全面的に禁じる文言はない。留学生には各国の法令なども踏まえるよう求める。要項2頁。",
+      "note": "AIの使用を全面的に禁じる文言はない。留学生には各国の法令なども踏まえるよう求める。要項2頁。社会人選抜と私費外国人留学生選抜の要項にも、同じ注意がある。",
       "tags": [
         "入試",
         "出願書類",
@@ -8000,7 +8009,7 @@
       "sourceIds": [
         "TS-D34-S1"
       ],
-      "checkedOn": "2026-12-24",
+      "checkedOn": "2026-12-25",
       "batch": "03",
       "readScope": "全文"
     },
@@ -14695,6 +14704,532 @@
       "checkedOn": "2026-12-25",
       "batch": "02",
       "readScope": "全文"
+    },
+    {
+      "id": "TS-D40",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（AO入試（総合型選抜）II期）「生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、自分で考えて作成する。AIを使ったかどうかは、出願書類の評価に影響しないようにするとしている。",
+      "note": "記載は要項のPDF25頁。一般選抜の要項には、生成AIの記載がない。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D40-S1",
+        "TS-D40-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D41",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（AO入試（総合型選抜）III期）「生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、自分で考えて作成する。AIを使ったかどうかは、出願書類の評価に影響しないようにするとしている。",
+      "note": "記載は要項のPDF26頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D41-S1",
+        "TS-D41-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D42",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（地域枠入試）「生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、自分で考えて作成する。AIを使ったかどうかは、出願書類の評価に影響しないようにするとしている。",
+      "note": "記載は要項のPDF15頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D42-S1",
+        "TS-D42-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D43",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（科学オリンピック入試）「生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、自分で考えて作成する。AIを使ったかどうかは、出願書類の評価に影響しないようにするとしている。",
+      "note": "記載は要項のPDF11頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D43-S1",
+        "TS-D43-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D44",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（国際バカロレア入試）「生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、自分で考えて作成する。AIを使ったかどうかは、出願書類の評価に影響しないようにするとしている。",
+      "note": "記載は要項のPDF24頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D44-S1",
+        "TS-D44-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D45",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（帰国生徒入試）「生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、自分で考えて作成する。AIを使ったかどうかは、出願書類の評価に影響しないようにするとしている。",
+      "note": "記載は要項のPDF20頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D45-S1",
+        "TS-D45-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D46",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（私費外国人留学生入試）「生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、自分で考えて作成する。AIを使ったかどうかは、出願書類の評価に影響しないようにするとしている。",
+      "note": "記載は要項のPDF15頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D46-S1",
+        "TS-D46-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D47",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（ゲートウェイカレッジ入学者選抜 I期）「生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、自分で考えて作成する。AIを使ったかどうかは、出願書類の評価に影響しないようにするとしている。",
+      "note": "記載は要項のPDF15頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D47-S1",
+        "TS-D47-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D48",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（ゲートウェイカレッジ 2027年秋入学（英語））「生成AIの利用に関する留意事項」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、自分で考えて作成する。AIを使ったかどうかは、出願書類の評価に影響しないようにするとしている。",
+      "note": "記載は要項のPDF14頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D48-S1",
+        "TS-D48-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D49",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "学内",
+      "kind": "注意事項",
+      "audience": "学生",
+      "title": "全学教育 試験等の注意事項及び不正行為について",
+      "dateLabel": "2024年9月改正",
+      "documentDate": null,
+      "year": 2024,
+      "academicYear": null,
+      "summary": "レポートなどでAIを使えるかどうかは、担当教員の指示に従う。学修の成果を評価する妨げになるとして教員が禁じた行為は、不正行為になる。",
+      "note": "教育・学生支援部教務課。2026年度の全学教育科目履修の手引（PDF63頁）にも同じ注がある。英語版もある。",
+      "tags": [
+        "レポート",
+        "不正行為",
+        "教員の指示",
+        "試験",
+        "引用・出典明示"
+      ],
+      "sourceIds": [
+        "TS-D49-S1",
+        "TS-D49-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D50",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "学内",
+      "kind": "注意事項",
+      "audience": "教育学部・教育学研究科の学生",
+      "title": "教育学部 試験等の注意事項及び不正行為について",
+      "dateLabel": "2025年6月",
+      "documentDate": null,
+      "year": 2025,
+      "academicYear": null,
+      "summary": "レポートなどでAIを使えるかどうかは、担当教員の指示に従う。出典を示さない引用、捏造、改ざんなどの不正行為は、懲戒処分の対象になる。",
+      "note": "教育学部・教育学研究科の専門教育科目が対象。英語版もある。",
+      "tags": [
+        "レポート",
+        "不正行為",
+        "教員の指示",
+        "試験",
+        "引用・出典明示"
+      ],
+      "sourceIds": [
+        "TS-D50-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D51",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "学内",
+      "kind": "注意事項",
+      "audience": "法学部・法学研究科の学生",
+      "title": "法学部 レポート試験に関する注意事項について",
+      "dateLabel": "2026年6月",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "レポート試験でAIを使えるかどうかは、担当教員の指示に従う。不正行為は、退学を含む厳しい処分の対象になる。",
+      "note": "2026年度前期の試験に向けた掲示。全学教育の注意事項に準じて判断する。",
+      "tags": [
+        "レポート",
+        "不正行為",
+        "教員の指示",
+        "試験"
+      ],
+      "sourceIds": [
+        "TS-D51-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D52",
+      "universityIds": [
+        "TS-U01"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "教育行政学講義Iの履修者",
+      "title": "2026年度 教育学部シラバス「教育行政学講義I」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "AIを使った課題物が、剽窃などの不正に当たる場合は厳しく対処する。東北大学と群馬大学の、AIについての注意も読むように求める。",
+      "note": "成績は期末テストで決める。シラバスのPDF41頁。",
+      "tags": [
+        "授業",
+        "不正行為",
+        "丸写し",
+        "評価"
+      ],
+      "sourceIds": [
+        "TS-D52-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D53",
+      "universityIds": [
+        "TS-U03"
+      ],
+      "scope": "学内",
+      "kind": "履修ガイド",
+      "audience": "学生",
+      "title": "履修ガイド「レポート・制作物等の提出方法」",
+      "dateLabel": "2026年4月掲載",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "レポートや制作物を提出するときのAIの利用は、科目担当教員の指示に従う。",
+      "note": "記載はPDFの15頁。日付はファイルの更新日（2026年4月2日）による。",
+      "tags": [
+        "レポート",
+        "作品",
+        "教員の指示"
+      ],
+      "sourceIds": [
+        "TS-D53-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D54",
+      "universityIds": [
+        "TS-U16"
+      ],
+      "scope": "学内",
+      "kind": "基本方針",
+      "audience": "教職員",
+      "title": "生成AIを活用するための基本方針",
+      "dateLabel": "2023-11-29",
+      "documentDate": "2023-11-29",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "教育や研究を含むすべての活動で、教職員がAIを積極的かつ適切に活用することを進める。大学は注意点を示し、必要に応じて活動ごとの指針を作る。",
+      "note": "学長名の2項目の方針。同じページに、教育のガイドラインの各版が並んでいる。",
+      "tags": [
+        "業務",
+        "研究",
+        "授業"
+      ],
+      "sourceIds": [
+        "TS-D54-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D55",
+      "universityIds": [
+        "TS-U17"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（学校推薦型選抜）「生成AIの利用について」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、入学後にずれが起きないように、自分の責任で十分に考えて作成する。",
+      "note": "記載は要項のPDF6頁。令和8年度の要項にも同じ文がある。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "TS-D55-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D56",
+      "universityIds": [
+        "TS-U17"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "令和9年度 学生募集要項（総合型選抜（山形県内定着枠））「生成AIの利用について」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願書類は、受入方針を確かめ、入学後にずれが起きないように、自分の責任で十分に考えて作成する。",
+      "note": "記載は要項のPDF6頁。令和8年度の要項にも同じ文がある。",
+      "tags": [
+        "入試",
+        "出願書類"
+      ],
+      "sourceIds": [
+        "TS-D56-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D38",
+      "universityIds": [
+        "TS-U11"
+      ],
+      "scope": "学内",
+      "kind": "よくある質問",
+      "audience": "受験生・学生",
+      "title": "工学部 知能情報システム学科 よくある質問（授業での生成AI）",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "授業でのAIの利用を一律には禁じず、責任と節度をもって使いこなす力を育てる。基礎セミナーなどで、指示文の作り方や、考えを整理する相手としての使い方を学ぶ。",
+      "note": "受験生向けの説明。科目ごとの条件は、大学の留意事項と担当教員の指針に従う。",
+      "tags": [
+        "授業",
+        "プロンプト",
+        "アイデア出し"
+      ],
+      "sourceIds": [
+        "TS-D38-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
+    },
+    {
+      "id": "TS-D39",
+      "universityIds": [
+        "TS-U07"
+      ],
+      "scope": "公募限定",
+      "kind": "コンクール実施要領",
+      "audience": "中学生・高校生",
+      "title": "中高生コンクール「未来のエスキースを描く」作品募集（第41回東北建築フォーラム2026）",
+      "dateLabel": "2026年開催",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "作品づくりに生成AIを使うことは認めない。",
+      "note": "締め切りは2026年11月30日。募集要領の2頁。",
+      "tags": [
+        "コンテスト",
+        "作品"
+      ],
+      "sourceIds": [
+        "TS-D39-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "03",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -15157,8 +15692,8 @@
     {
       "id": "TS-D12-S1",
       "role": "本文掲載先",
-      "url": "https://www.tfu.ac.jp/aboutus/s9n3gg0000000qcm-att/a1727331985492.pdf#page=1",
-      "checkedOn": "2026-12-23"
+      "url": "https://www.tfu.ac.jp/aboutus/jecl83000003dlok-att/a1756104310917.pdf",
+      "checkedOn": "2026-12-25"
     },
     {
       "id": "TS-D12-S2",
@@ -15169,8 +15704,8 @@
     {
       "id": "TS-D13-S1",
       "role": "本文掲載先",
-      "url": "https://www.tfu.ac.jp/aboutus/s9n3gg0000000qcm-att/a1727332186241.pdf#page=3",
-      "checkedOn": "2026-12-23"
+      "url": "https://www.tfu.ac.jp/aboutus/jecl83000003dlok-att/a1756104332628.pdf",
+      "checkedOn": "2026-12-25"
     },
     {
       "id": "TS-D13-S2",
@@ -15181,8 +15716,8 @@
     {
       "id": "TS-D14-S1",
       "role": "本文掲載先",
-      "url": "https://www.tfu.ac.jp/aboutus/s9n3gg0000000qcm-att/a1756104349570.pdf#page=1",
-      "checkedOn": "2026-12-23"
+      "url": "https://www.tfu.ac.jp/aboutus/jecl83000003dlok-att/a1756104349570.pdf",
+      "checkedOn": "2026-12-25"
     },
     {
       "id": "TS-D14-S2",
@@ -17595,6 +18130,192 @@
       "role": "関連情報",
       "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/11/a80adf1886ffdc6e4b97b0cb13d69818.pdf#page=104",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D40-S1",
+      "role": "本文掲載先",
+      "url": "https://admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/2026/08/r9AO2_Application-Guidelines.pdf#page=25",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D40-S2",
+      "role": "関連情報",
+      "url": "https://admissions.tohoku.ac.jp/ja/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D41-S1",
+      "role": "本文掲載先",
+      "url": "https://admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/2026/11/r9AO3_Application-Guidelines.pdf#page=26",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D41-S2",
+      "role": "関連情報",
+      "url": "https://admissions.tohoku.ac.jp/ja/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D42-S1",
+      "role": "本文掲載先",
+      "url": "https://admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/2026/12/2027_tiikiwaku.pdf#page=15",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D42-S2",
+      "role": "関連情報",
+      "url": "https://admissions.tohoku.ac.jp/ja/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D43-S1",
+      "role": "本文掲載先",
+      "url": "https://admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/2026/08/r9ScienceOlympiad_Application-Guidelines.pdf#page=11",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D43-S2",
+      "role": "関連情報",
+      "url": "https://admissions.tohoku.ac.jp/ja/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D44-S1",
+      "role": "本文掲載先",
+      "url": "https://admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/2026/08/r9IB_Application-Guidelines.pdf#page=24",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D44-S2",
+      "role": "関連情報",
+      "url": "https://admissions.tohoku.ac.jp/ja/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D45-S1",
+      "role": "本文掲載先",
+      "url": "https://admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/2026/09/r9kikoku_Application-Guidelines.pdf#page=20",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D45-S2",
+      "role": "関連情報",
+      "url": "https://admissions.tohoku.ac.jp/ja/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D46-S1",
+      "role": "本文掲載先",
+      "url": "https://admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/2026/08/r9Shihi_Application-Guidelines.pdf#page=15",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D46-S2",
+      "role": "関連情報",
+      "url": "https://admissions.tohoku.ac.jp/ja/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D47-S1",
+      "role": "本文掲載先",
+      "url": "https://admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/2026/08/r9GwC1_Application-Guidelines.pdf#page=15",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D47-S2",
+      "role": "関連情報",
+      "url": "https://admissions.tohoku.ac.jp/ja/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D48-S1",
+      "role": "本文掲載先",
+      "url": "https://admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf#page=14",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D48-S2",
+      "role": "関連情報",
+      "url": "https://admissions.tohoku.ac.jp/ja/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D49-S1",
+      "role": "本文掲載先",
+      "url": "https://www2.he.tohoku.ac.jp/center/keiji/info/250508a-1.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D49-S2",
+      "role": "関連情報",
+      "url": "https://www2.he.tohoku.ac.jp/center/keiji/info/2026_03-1.pdf#page=63",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D50-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sed.tohoku.ac.jp/media/files/_u/topic/file1/20250620jpnfuseikoui.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D51-S1",
+      "role": "本文掲載先",
+      "url": "https://www.law.tohoku.ac.jp/staging/wp-content/uploads/2026/06/%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E8%A9%A6%E9%A8%93%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85_R8%E5%89%8D%E6%9C%9F0622.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D52-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sed.tohoku.ac.jp/media/files/campus/facul/syllabus/ug-syllabus20260324.pdf#page=41",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D53-S1",
+      "role": "本文掲載先",
+      "url": "https://www.myu.ac.jp/download_file/07f2d917-465d-49a5-a7fd-b717a6df4d5f/603/#page=15",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D54-S1",
+      "role": "本文掲載先",
+      "url": "https://www.yamagata-u.ac.jp/jp/university/open/generative-ai",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D55-S1",
+      "role": "本文掲載先",
+      "url": "https://www.yachts.ac.jp/media-download/3477/bd21cc317a01d985/#page=6",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D56-S1",
+      "role": "本文掲載先",
+      "url": "https://www.yachts.ac.jp/media-download/3481/ff7e6d41ec427372/#page=6",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D24-S3",
+      "role": "関連情報",
+      "url": "https://www.yachts.ac.jp/life/media-download/3159/da7fb88d1a98cfe3/#page=267",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D38-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tbgu.ac.jp/faculty/engineering/ait/faq/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D39-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tohtech.ac.jp/topics/wp-content/uploads/2026/04/3de5b60d0ed347f00123ec4419742f8e.pdf#page=2",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-D27-S2",
+      "role": "関連情報",
+      "url": "https://www.t-bunkyo.ac.jp/wp/wp-content/uploads/2026/07/8fdd62c4316c1bc35fa7489d2931ddb3.pdf#page=14",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -17695,17 +18416,6 @@
       "checkedOn": "2026-12-23",
       "reason": "二次情報のみ",
       "attempt": "公式ドメインを検索したが、学生の利用調査の報告しか見つからない。サイト内の全ページ（198頁）も検索したが、見つからない。",
-      "lastTriedOn": "2026-12-24"
-    },
-    {
-      "id": "TS-L03",
-      "universityId": "TS-U16",
-      "title": "生成AIを活用するための基本方針",
-      "status": "2023年11月29日役員会議事録の協議4で了承を確認。",
-      "evidenceUrl": "https://www.yamagata-u.ac.jp/jp/files/1817/0226/0337/R051129yaku.pdf#page=1",
-      "checkedOn": "2026-12-23",
-      "reason": "公開場所不明",
-      "attempt": "2026年7月のガイドラインにも名前と日付だけが載る。公式ドメインの検索でも本文は見つからない。",
       "lastTriedOn": "2026-12-24"
     },
     {
@@ -17959,6 +18669,28 @@
       "checkedOn": "2026-12-25",
       "reason": "公開場所不明",
       "attempt": "大学のサイト（4,435頁とPDF2,773件）、図書館、3学部のサイトを検索したが、本文は見つからない。",
+      "lastTriedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-L06",
+      "universityId": "TS-U16",
+      "title": "国立大学法人山形大学における生成AI利用に関する共通ガイドライン",
+      "status": "2026年10月21日の役員会で、策定が了承された旨の記載（議事要録）。本文は未確認。",
+      "evidenceUrl": "https://www.yamagata-u.ac.jp/jp/files/2017/9375/8929/R081021yaku.pdf",
+      "checkedOn": "2026-12-25",
+      "reason": "公開場所不明",
+      "attempt": "大学のサイト（約9,000頁とPDF約1,900件）を検索したが、本文は見つからない。",
+      "lastTriedOn": "2026-12-25"
+    },
+    {
+      "id": "TS-L07",
+      "universityId": "TS-U16",
+      "title": "山形大学研究活動における生成AI利活用ガイドライン",
+      "status": "2026年11月11日の教育研究評議会で報告された旨の記載（議事要旨）。本文は未確認。",
+      "evidenceUrl": "https://www.yamagata-u.ac.jp/jp/files/7817/9686/1779/20261111hyo.pdf",
+      "checkedOn": "2026-12-25",
+      "reason": "公開場所不明",
+      "attempt": "大学のサイト（約9,000頁とPDF約1,900件）を検索したが、本文は見つからない。",
       "lastTriedOn": "2026-12-25"
     }
   ],
@@ -18291,6 +19023,27 @@
       "url": "https://www.chitose.ac.jp/uploads/files/exam/%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C/2025sogo_youkou.pdf",
       "note": "志望理由書と小論文の様式（PDFの23頁と25頁）に、同じ条件を印刷している。",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "TS-D12",
+      "versionLabel": "2024年9月",
+      "url": "https://www.tfu.ac.jp/aboutus/s9n3gg0000000qcm-att/a1727331985492.pdf#page=1",
+      "note": "第1版（2024年9月）。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "TS-D13",
+      "versionLabel": "2024年9月",
+      "url": "https://www.tfu.ac.jp/aboutus/s9n3gg0000000qcm-att/a1727332186241.pdf#page=3",
+      "note": "第1版（2024年9月）。授業ごとに利用条件を伝える文例や、AIの作ったエッセイを学生が批評する課題の例を載せていた。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "TS-D49",
+      "versionLabel": "2024年7月",
+      "url": "https://www2.he.tohoku.ac.jp/center/keiji/info/240716a-1.pdf#page=2",
+      "note": "不正行為の例に、教員の許可なくAIの出力を使って自分の答案として出すことを挙げていた。",
+      "checkedOn": "2026-12-25"
     }
   ],
   "resolvedLeads": [
@@ -18365,6 +19118,14 @@
       "documentId": "TS-D34",
       "cause": "検索の抜粋だけを見ていた",
       "resolvedOn": "2026-12-24"
+    },
+    {
+      "leadId": "TS-L03",
+      "universityId": "TS-U16",
+      "title": "生成AIを活用するための基本方針",
+      "documentId": "TS-D54",
+      "cause": "大学紹介の「情報公開」の中の頁にあった。以前の検索は、この頁まで進んでいなかった",
+      "resolvedOn": "2026-12-25"
     }
   ]
 }
