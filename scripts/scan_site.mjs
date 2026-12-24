@@ -75,7 +75,7 @@ export async function ocrPdf(url, { pages = null, width = 1500, workers = 2 } = 
 export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", only = null, limit = 60 } = {}) {
   const S = (window.__s = { state: "開始", html: [], outside: [], pdf: [], skip: [] });
   const host = location.hostname.replace(/^www\./, "");
-  const seen = new Set(), files = new Map();
+  const seen = new Set(), files = new Map(), labels = new Map();
   let queue = seeds.map((s) => [new URL(s, location.origin).href, 0]), n = 0, err = 0;
   while (queue.length && n < max) {
     const batch = queue.splice(0, 8).filter(([u]) => !seen.has(u) && seen.add(u));
@@ -83,7 +83,9 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
     await Promise.all(batch.map(async ([u, depth]) => {
       try {
         const r = await fetch(u, { signal: AbortSignal.timeout(12000) });
-        if (!r.ok || !/html/.test(r.headers.get("content-type") || "")) return void err++;
+        const type = r.headers.get("content-type") || "";
+        if (r.ok && /pdf/.test(type)) { files.set(u, labels.get(u) || ""); return; }
+        if (!r.ok || !/html/.test(type)) return void err++;
         const doc = new DOMParser().parseFromString(await r.text(), "text/html");
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
         for (const m of norm(doc.body.textContent).matchAll(/.{0,120}(?:生成[系型]?AI|ChatGPT).{0,200}/g)) S.html.push(`[${new URL(u).pathname}] ` + m[0]);
@@ -99,7 +101,9 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
             if (/生成|AI|ChatGPT|便覧|手引|要項/.test(label) && !S.outside.includes(line)) S.outside.push(line);
             continue;
           }
-          if (/\.pdf$/i.test(h.pathname)) { if (!files.has(h.href)) files.set(h.href, label); }
+          labels.set(h.href, label);
+          // download.php?f=xxx.pdf のように、? 以降にファイル名を持つPDFもある
+          if (/\.pdf$/i.test(h.pathname) || /\.pdf(&|$)/i.test(h.search)) { if (!files.has(h.href)) files.set(h.href, label); }
           else if (depth < 2 && LINK.test(label) && h.pathname.startsWith(under) && !/\.(jpe?g|png|zip|docx?|xlsx?)$/i.test(h.pathname) && !seen.has(h.href)) queue.push([h.href, depth + 1]);
         }
       } catch { err++; }
