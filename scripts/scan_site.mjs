@@ -16,7 +16,8 @@ const norm = (s) => fix(s.normalize("NFKC").replace(/\?[\w%.-]+=[^\s<>"]*/g, "")
 // Shift_JIS などで % 表記したURLは decodeURI で読めないので、そのまま使う
 const dec = (u) => { try { return decodeURI(u); } catch { return u; } };
 // 拡張子のないPDF（/download_file/view/7318/227 など）は、末尾だけでは区別できないので前の部分も使う
-const name = (u) => { const a = u.split("?")[0].split("/"), l = a.pop(); return dec(/\.\w{2,5}$/.test(l) ? l : a.slice(-2).concat(l).join("_")).slice(-50); };
+// abm.php?f=…pdf のようにどれも同じ名前になるものは、? のあとで区別する
+const name = (u) => { const a = u.split("?")[0].split("/"), l = a.pop(); if (/\.(php|cgi|aspx?|jsp|do)$/i.test(l) && u.includes("?")) return u.split("?")[1].replace(/%[0-9A-F]{2}/gi, "").replace(/[^\w.]+/g, "_").slice(0, 50); return dec(/\.\w{2,5}$/.test(l) ? l : a.slice(-2).concat(l).join("_")).slice(-50); };
 
 // 古いページは Shift_JIS や EUC-JP のことがある。ヘッダーに文字コードがなければ、HTMLの meta から判断する
 async function body(r) {
