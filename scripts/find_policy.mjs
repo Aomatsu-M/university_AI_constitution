@@ -124,10 +124,31 @@ export async function go({ max = 1500, minutes = 9, books = 6, workers = 6, seco
 export function tell(max = 2600) {
   const F = window.__f, short = (u) => dec(u).replace(location.origin, "").slice(-110);
   const score = ([p, t, n]) => (AI.test(t) ? 20 : 0) + (RULE.test(t) ? 6 : 0) + Math.min(n, 12) - (NOISE.test(t) ? 14 : 0);
-  const hits = [...new Map(F.hits.map((h) => [h[3].slice(40, 90), h])).values()].sort((a, b) => score(b) - score(a));
+  const hits = [...new Map(F.hits.filter(([p, t]) => AI.test(t) || !/ニュース一覧|NEWS一覧|お知らせ一覧|メディア掲載|\/page\//i.test(t + p)).map((h) => [h[3].slice(40, 90), h])).values()].sort((a, b) => score(b) - score(a));
   const out = [`${location.hostname} ${F.state} 頁${F.n} 失敗${F.bad}${F.deny >= 15 ? "（403が続き中止）" : ""} 残り${F.left ?? "?"} PDF${F.pdf.size} 便覧など${F.books ?? "?"} 該当${hits.length} 別サイト ${[...F.hosts].sort((a, b) => b[1] - a[1]).slice(0, 6).map((x) => x[0]).join(" ")}`];
-  for (const [u, l] of [...F.links].filter(([, l]) => !NOISE.test(l) && !/数理|データサイエンス/.test(l)).slice(0, 10)) out.push(`☆${l.slice(0, 50)} ${short(u)}`);
+  for (const [u, l] of [...F.links].filter(([, l]) => !NOISE.test(l) && !/数理|データサイエンス/.test(l)).filter(([u, l]) => !/yomiuri|asahi|mainichi|nikkei|nhk|news\.yahoo|prtimes|\.jpg/.test(u)).slice(0, 10)) out.push(`☆${l.slice(0, 50)} ${short(u)}`);
   for (const [p, t, n, x] of hits.slice(0, 7)) out.push(`●${score([p, t, n]).toFixed(0)} ${dec(p).slice(0, 90)} ${t.slice(0, 45)} ${x.slice(0, 170)}`);
   for (const [u, l, s, h] of F.read) out.push(`${h.length ? "■" : "－"}${l.slice(0, 26)} ${short(u).slice(-70)} ${s.replace(/^\S+ /, "").slice(0, 40)}${h.map((x) => { const i = Math.max(0, x.search(AI) - 30); return "\n   " + x.slice(2, 8) + x.slice(i, i + 190); }).join("")}`);
   return out.join("\n").replace(/[?=&]/g, "_").slice(0, max).match(/[\s\S]{1,900}/g);
+}
+
+// 資料の本文を返す。ページは見出しから、PDFは先頭から読む。from で続きの位置を指定する。
+export async function doc(url, max = 2700, from = 0) {
+  let t;
+  if (/\.pdf(?:$|&)/i.test(url)) t = (await readPdf(url, { full: true })).join("\n");
+  else {
+    const r = await fetch(url), b = await r.arrayBuffer(), cs = (new TextDecoder("latin1").decode(b.slice(0, 3000)).match(/charset=["']?\s*([\w-]+)/i) || [])[1] || "utf-8";
+    const d = new DOMParser().parseFromString(new TextDecoder(cs).decode(b), "text/html");
+    d.querySelectorAll("script,style,nav,header,footer,noscript").forEach((e) => e.remove());
+    t = flat(d.body.textContent); const h = flat(d.querySelector("h1")?.textContent || ""), i = t.search(NEAR), j = h ? t.indexOf(h) : -1;
+    t = t.slice(j >= 0 && j <= i ? j : Math.max(0, i - 250));
+  }
+  return `【${t.length}字】` + t.slice(from, from + max).replace(/[?=&]/g, "_");
+}
+
+// tell() の短い版と、いちばん方針らしいページの本文を一度に返す。
+export async function top({ list = 1500, text = 2400, url = null } = {}) {
+  const a = tell(list).join(""), best = url || (window.__f.hits.filter(([, t]) => AI.test(t) && RULE.test(t) && !NOISE.test(t)).sort((x, y) => y[2] - x[2])[0] || [])[0];
+  let b = ""; if (best && window.__f.state !== "頁") try { b = "\n▼" + best + " " + (await doc(best, text)); } catch (e) { b = "\n▼" + best + " " + e.name; }
+  return (a + b).match(/[\s\S]{1,900}/g);
 }
