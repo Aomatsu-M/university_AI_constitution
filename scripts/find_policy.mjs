@@ -114,14 +114,19 @@ export async function go({ max = 1500, minutes = 9, books = 6, workers = 6, seco
       F.state = `PDF ${F.read.length}`;
       try { const t = await readPdf(u); const h = t.slice(1).filter((x) => AI.test(x)); F.read.push([u, l, t[0], h.filter((x) => NEAR.test(x)).concat(h.filter((x) => !NEAR.test(x))).slice(0, 3)]); } catch (e) { F.read.push([u, l, "読めない " + e.name, []]); }
     }
-    F.state = "完了";
+    F.state = "完了"; save();
   })().catch((e) => { F.state = "完了 エラー" + e; });
   setInterval(() => { document.title = `${F.state} ${F.n}`; }, 2000);
   await Promise.race([F.job, sleep(seconds * 1000)]);
   return tell();
 }
 
+// タブが読み込み直されても結果を読めるように、終わったら同じタブに預ける
+function save() { const F = window.__f; try { sessionStorage.setItem("fp", JSON.stringify({ ...F, job: 0, links: [...F.links], pdf: [...F.pdf].slice(0, 3000), hosts: [...F.hosts] })); } catch { /* 大きすぎるときは預けない */ } }
+function back() { if (window.__f) return true; const d = JSON.parse(sessionStorage.getItem("fp") || "null"); if (d) window.__f = { ...d, links: new Map(d.links), pdf: new Map(d.pdf), hosts: new Map(d.hosts) }; return !!d; }
+
 export function tell(max = 2600) {
+  if (!back()) return ["結果が残っていない"];
   const F = window.__f, short = (u) => dec(u).replace(location.origin, "").slice(-110);
   const score = ([p, t, n]) => (AI.test(t) ? 20 : 0) + (RULE.test(t) ? 6 : 0) + Math.min(n, 12) - (NOISE.test(t) ? 14 : 0);
   const hits = [...new Map(F.hits.filter(([p, t]) => AI.test(t) || !/ニュース一覧|NEWS一覧|お知らせ一覧|メディア掲載|\/page\//i.test(t + p)).map((h) => [h[3].slice(40, 90), h])).values()].sort((a, b) => score(b) - score(a));
