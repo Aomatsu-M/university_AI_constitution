@@ -288,7 +288,8 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
     }
   }
   // 読めた頁（ok）と読めなかった頁（bad）を分けて数える。混雑（429・5xx・時間切れ）のときは間隔を空けて2回まで読み直す
-  P.ok ??= 0; P.bad ??= []; P.again ??= new Map(); P.width ??= 10;
+  P.ok ??= 0; P.bad ??= []; P.named ??= new Map(); P.hosts ??= new Map();
+  const base = location.hostname.split(".").slice(/\.(ac|or|ed|co|lg)\.jp$/.test(location.hostname) ? -3 : -2).join("."); P.again ??= new Map(); P.width ??= 10;
   while (P.queue.length && P.n < max && Date.now() < end) {
     let busy = 0;
     const retry = (u, why) => { const k = (P.again.get(u) || 0) + 1; P.again.set(u, k); busy++; if (k < 3) { P.n--; Array.prototype.push.call(P.queue, u); } else P.bad.push(`${why} ${u}`); };
@@ -308,6 +309,10 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
         if (h.length) P.hit.set(new URL(u).pathname, h);
         for (const a of doc.querySelectorAll("a[href]")) {
           let x; try { x = new URL(a.getAttribute("href"), u); } catch { continue; }
+          // 開いたあとに本文が出るページは検索できないので、リンクの名前に AI とあるものを控える。同じ大学の別のサイトも数える
+          const t = norm(a.textContent).slice(0, 80);
+          if (/生成|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z])/.test(t) && !P.named.has(x.href)) P.named.set(x.href, t);
+          if (/^http/.test(x.protocol) && x.hostname.replace(/^www\./, "") !== host && x.hostname.endsWith(base)) P.hosts.set(x.hostname, (P.hosts.get(x.hostname) || 0) + 1);
           if (/\.pdf$/i.test(x.pathname)) P.files.set(x.origin + x.pathname, norm(a.textContent).slice(0, 40));
           else if (/^http/.test(x.protocol)) add(x.href);
         }
@@ -455,4 +460,33 @@ export async function tell(max = 5400, per = 2) {
 export async function line(seconds = 5) {
   const o = await recheck({ seconds, partial: true });
   return [location.host, o[0], "読めない頁の例 " + (window.__p?.bad || []).slice(0, 3).join(" "), "弱い" + weak().length, ...o.slice(1).filter((x) => /^[■●]/.test(x)).map((x) => x.slice(0, 200))].join("\n").replace(/[?=&]/g, " ").slice(0, 2700).match(/[\s\S]{1,900}/g);
+}
+
+// 確認済みの大学の検索し直しで使う。data/master.json に登録済みの資料は名前だけにし、ほかの該当箇所を返す。
+// 別のサイト（入試用など）と、名前に AI とあるリンクも示す。条件らしくない箇所は more 件まで示し、残りは件数を出す。
+export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = {}) {
+  const o = await recheck({ seconds, partial: true });
+  const key = (u) => { try { const h = new URL(u, location.origin); return (h.hostname.replace(/^www\./, "") + decodeURIComponent(h.pathname)).replace(/(\/index\.\w+|\/)$/, "").normalize("NFC"); } catch { return ""; } };
+  const m = (window.__master ??= await fetch(new URL("../data/master.json", import.meta.url)).then((r) => r.json()));
+  const known = new Set([...m.sources.map((x) => x.url), ...m.previousVersions.map((x) => x.url)].map(key));
+  const S = window.__s, R = window.__r, P = window.__p, out = [], soft = [], old = new Set(), seen = new Set();
+  const at = new Map([...S.links, ...P.files].map(([u]) => [name(u), u]));
+  const cut = (x, b, n) => { const i = x.search(new RegExp(ANY)); return i < 0 ? "" : x.slice(Math.max(0, i - b), i - b + n); };
+  const put = (label, url, x) => {
+    const c = cut(x, 50, len), k = c.slice(50, 90);
+    if (!c || seen.has(k)) return;
+    seen.add(k);
+    if (known.has(key(url))) return void old.add(name(url));
+    if (RULEX.test(c) && (!NOISE.test(c) || HARD.test(c))) out.push(`${label} ${c}`); else soft.push(`${label.slice(0, 40)} ${cut(x, 20, 85)}`);
+  };
+  let head = "", url = "", bad = [];
+  for (const x of [...S.pdf, ...(R.extra || [])]) {
+    if (x.startsWith("  [")) { put(`■${head} ${x.slice(2, 8).trim()}`, url, x.slice(8)); continue; }
+    head = x.split(" 全")[0].slice(-46); url = at.get(head.split(" ").pop()) || [...at].find(([n]) => head.endsWith(n))?.[1] || "";
+    if (/読めない|文字化け|文字なし=\d+頁/.test(x) && !/受験番号|合格|結果/.test(x)) bad.push(x.replace(/ 全(\d+)頁 文字なし=(\S+).*/, " $1頁中$2").slice(0, 60));
+  }
+  for (const [p, h] of P.hit) for (const x of h) put("●" + decodeURI(p).slice(-60), p, x);
+  const named = [...P.named].filter(([u, t]) => !known.has(key(u)) && !/数理|データサイエンス|認定|講座|受賞|研究室|採択|学会/.test(t)).map(([u, t]) => `☆${t.slice(0, 50)} ${decodeURI(u.split("?")[0]).slice(-90)}`);
+  const text = [location.host, o[0], "別サイト " + [...P.hosts].sort((a, b) => b[1] - a[1]).slice(0, 14).map((x) => x.join(":")).join(" "), "登録済み " + [...old].join(" "), ...named.slice(0, 14), ...out, `--弱い${soft.length}`, ...soft.slice(0, more), "--読めない" + bad.length, ...bad.slice(0, 10)];
+  return text.join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
 }
