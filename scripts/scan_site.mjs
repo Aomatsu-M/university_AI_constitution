@@ -320,6 +320,42 @@ export async function report(seconds = 38) {
 const AI = new RegExp(ANY, "g");
 const near = (t, before = 90, after = 230) => [...t.matchAll(AI)].map((m) => t.slice(Math.max(0, m.index - before), m.index + after)).filter((x, i, a) => !i || !a[i - 1].includes(x.slice(before, before + 40)));
 
+// page.php?id=7 や ?p=123 のような、番号で頁を分けるURLかどうか
+function isNumbered(u) {
+  const q = [...u.searchParams];
+  if (!q.length || q.length > 2 || u.search.length > 45 || !q.every(([k, v]) => /^(id|p|page_id|post|content|contents?_?id|no|num|nid|cid|aid|eid|pid|tid|sid|gid|entry|entry_?id|item_?id|article|article_?id|news|news_?id|topics?|topics?_?id|detail|info|info_?id|seq|code|key|bid|did|uid|kiji|m|c|cat|type|page|act|action|mode|cmd)$/i.test(k) && /^[\w-]{1,24}$/.test(v))) return false;
+  if (!q.some(([k, v]) => /\d/.test(v) || /^(content|page|key|code|detail|p|id)$/i.test(k)) || q.some(([k, v]) => /^(m|cat|c)$/i.test(k) && q.length === 1 && /^\d{6,8}$/.test(v)) || /search|calendar|login|print|cart|rss|feed/i.test(u.href)) return false;
+  return true;
+}
+
+// 番号で頁を分けるサイトかどうかを、入口から少しだけたどって調べる。以前の版はそうした頁を読んでいなかったので、やり直しが必要かの判断に使う
+export async function numberedLinks({ max = 60, seconds = 18 } = {}) {
+  const end = Date.now() + seconds * 1000, seen = new Set(), found = new Map(), queue = [location.origin + "/", location.href.split("#")[0]];
+  let n = 0;
+  await Promise.all([0, 1, 2, 3, 4, 5].map(async (k) => {
+    if (k) await sleep(1500);
+    while (queue.length && n < max && Date.now() < end) {
+      const u = queue.shift();
+      if (seen.has(u)) continue; seen.add(u); n++;
+      try {
+        const r = await fetch(u, { signal: AbortSignal.timeout(8000) });
+        if (!r.ok || !/html/.test(r.headers.get("content-type") || "")) continue;
+        const doc = new DOMParser().parseFromString(await body(r), "text/html"), from = root(doc, r, u), next = [];
+        for (const a of doc.querySelectorAll("a[href]")) {
+          let x; try { x = new URL(a.getAttribute("href"), from); } catch { continue; }
+          if (x.hostname.replace(/^www\./, "") !== location.hostname.replace(/^www\./, "")) continue;
+          x.hash = "";
+          if (x.search) { if (isNumbered(x)) { const p = x.pathname + " " + [...x.searchParams.keys()].join("+"); if (!found.has(p)) found.set(p, new Set()); found.get(p).add(x.search); } continue; }
+          if (!/\.\w{2,4}$/.test(x.pathname) || /\.(html?|php|aspx?)$/i.test(x.pathname)) next.push([/在学|学生|知らせ|ニュース|新着|一覧|入試|受験|教育|お問|news|topics/i.test(a.textContent) ? 0 : 1, location.origin + x.pathname]);
+        }
+        next.sort((a, b) => a[0] - b[0]).slice(0, 40).forEach(([w, x]) => { if (!seen.has(x)) w ? queue.push(x) : queue.unshift(x); });
+      } catch { /* 読めない頁は飛ばす */ }
+    }
+  }));
+  const rows = [...found].map(([p, s]) => [p, s.size]).sort((a, b) => b[1] - a[1]);
+  return `${location.hostname} ${n}頁を確認 番号付き${rows.reduce((a, b) => a + b[1], 0)} ` + rows.slice(0, 5).map((x) => x.join(":")).join(" ／ ");
+}
+
 // リンクの名前で絞らず、サイト内のHTMLページをすべて読む。sitemap.xml があれば使う。
 // 生成AIに触れるページだけを、利用条件らしいものから順に返す。
 const RULEX = /(?:生成|A[Il]|GPT|人工知能)[^。]{0,110}(?:禁止|認め(?:ない|ませ|られ)|不正|剽窃|そのまま|指示に|指示を|明記|明示|対象と(?:は|し|なら)|対象外|許可|不可|控え|言葉で|自ら|責任|ルール|慎重|ガイドライン|指針|方針|取扱|取り扱|(?:利用|使用|活用)に(?:つい|関す|あた|当た)|留意|注意|依存|頼[らりっ]|ないこと|ないで|せず|避け|不適切|望ましくない|提出[しをは])|(?:禁止|不正|剽窃|代筆|許可|自身の力|自分の力)[^。]{0,60}(?:生成|A[Il]|GPT|人工知能)/;
@@ -331,12 +367,9 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
   // page.php?id=7 や ?p=123 のように、? のあとの番号で頁を分けるサイトがある。番号らしいものだけをたどり、検索や並べ替え、カレンダーのURLは除く
   P.query ??= new Map();
   const numbered = (u) => {
-    const q = [...u.searchParams];
-    if (!q.length || q.length > 2 || u.search.length > 45 || !q.every(([k, v]) => /^(id|p|page_id|post|content|contents?_?id|no|num|nid|cid|aid|eid|pid|tid|sid|gid|entry|entry_?id|item_?id|article|article_?id|news|news_?id|topics?|topics?_?id|detail|info|info_?id|seq|code|key|bid|did|uid|kiji|m|c|cat|type|page|act|action|mode|cmd)$/i.test(k) && /^[\w-]{1,24}$/.test(v))) return false;
-    if (!q.some(([k, v]) => /\d/.test(v) || /^(content|page|key|code|detail|p|id)$/i.test(k)) || q.some(([k, v]) => /^(m|cat|c)$/i.test(k) && q.length === 1 && /^\d{6,8}$/.test(v)) || /search|calendar|login|print|cart|rss|feed/i.test(u.href)) return false;
+    if (!isNumbered(u)) return false;
     const n = P.query.get(u.pathname) || 0, all = [...P.query.values()].reduce((a, b) => a + b, 0);
-    if (n >= 1500 || all >= 4000) return false;
-    return true;
+    return n < 1500 && all < 4000;
   };
   const add = (h) => { h = h.split("#")[0]; if (location.protocol === "https:") h = h.replace(/^http:/, "https:"); /* http のままだとブラウザが読み込みを断る */ const u = new URL(h); if (u.hostname !== location.hostname && u.hostname.replace(/^www\./, "") === host) { u.hostname = location.hostname; h = u.href; } /* www の有無だけが違うURLは、今のサイトにそろえないと読めない */ if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && (!u.search || (!P.seen.has(h) && numbered(u))) && !loop(u.pathname) && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { if (u.search) P.query.set(u.pathname, (P.query.get(u.pathname) || 0) + 1); P.seen.add(h); P.queue.push(h); } };
   if (!P.map) {
