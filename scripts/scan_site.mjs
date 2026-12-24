@@ -173,11 +173,13 @@ export async function audit({ seeds = ["/"], max = 90, seconds = 40 } = {}) {
   const pages = new Map();
   for (const h of S.html) {
     const m = h.match(/^\[([^\]]*)\] ([\s\S]*)/), hit = m && m[2].match(RULE);
-    if (hit && !known.has(key(m[1])) && !pages.has(m[1])) pages.set(m[1], m[2].slice(hit.index, hit.index + 130));
+    const text = hit && m[2].slice(hit.index, hit.index + 130);
+    // 共通メニューの文は、どのページにも出るので1回だけ示す
+    if (hit && !known.has(key(m[1])) && ![...pages.values()].some((t) => t.slice(0, 30) === text.slice(0, 30))) pages.set(m[1], text);
   }
   for (const [p, t] of [...pages].slice(0, 6)) out.push(`頁 ${p} ${t}`);
   for (const x of S.outside.filter((x) => (AIWORD.test(x) || /便覧|手引|履修|要項/.test(x)) && !/mext\.go|cao\.go|prtimes/.test(x)).slice(0, 6)) out.push("外 " + x.slice(0, 130));
-  for (const [u, l] of S.links) if (!known.has(key(u)) && (AIWORD.test(l) || /gpt|genai|seisei|ai[_-]?guid/i.test(decodeURI(u).split("/").pop()))) out.push(`AI文書 ${l} ${new URL(u).pathname}`);
+  for (const [u, l] of S.links) if (!known.has(key(u)) && (AIWORD.test(l) || /gpt|genai|(?<!gaku)seisei|ai[_-]?guid/i.test(decodeURI(u).split("/").pop()))) out.push(`AI文書 ${l} ${new URL(u).pathname}`);
   const want = query.filter(([u, l]) => FILE.test(l + decodeURI(new URL(u).search)) && !OLD.test(l) && !/過去問|結果|解答/.test(l));
   let k = 0;
   for (const [u, l] of want) {
