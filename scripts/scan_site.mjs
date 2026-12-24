@@ -89,6 +89,7 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
         const doc = new DOMParser().parseFromString(await r.text(), "text/html");
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
         for (const m of norm(doc.body.textContent).matchAll(/.{0,120}(?:生成[系型]?AI|ChatGPT).{0,200}/g)) S.html.push(`[${new URL(u).pathname}] ` + m[0]);
+        for (const m of norm(doc.body.textContent).matchAll(new RegExp(`.{0,60}(?:${PLAIN}).{0,150}`, "g"))) if (!/生成/.test(m[0])) S.html.push(`[${new URL(u).pathname}] ` + m[0]);
         for (const a of doc.querySelectorAll("a[href]")) {
           let h;
           try { h = new URL(a.getAttribute("href"), u); } catch { continue; }
@@ -198,6 +199,9 @@ export async function audit({ seeds = ["/"], max = 90, seconds = 40 } = {}) {
 // 学生便覧・要項・シラバスのPDFまで読み、利用条件らしい箇所だけを短く返す。
 // start() で始めて最大 seconds 秒待ち、終わらなければ report() を続けて呼ぶ。
 const STRICT = /禁止|認め|不正|剽窃|そのまま|指示|明記|明示|同様|控え|ては[ない]|ないこと|可否|留意|注意|可能性があ|慎重|ルール|守[るりっ]|責任|適切|依存|頼[らりっ]|自分の言葉|自らの言葉|許可|相談|引用|推奨/;
+// 「AI等が作成したレポート」のように、「生成」の付かない書き方も拾う
+const PLAIN = "(?<![A-Za-z])A[Il](?![A-Za-z])[^。]{0,60}(?:レポート|課題|作成し|作成さ|使用|利用|禁止|提出|許可|不正|剽窃|代筆)|(?:レポート|提出|不正|禁止|剽窃|代筆)[^。]{0,50}(?<![A-Za-z])A[Il](?![A-Za-z])|人工知能[^。]{0,40}(?:レポート|作成し|作成さ|使用|利用|禁止|提出)";
+const ANY = "生成[系型]?A[Il]|ChatGPT|チャットGPT|" + PLAIN;
 const wait = async (seconds) => { const end = Date.now() + seconds * 1000; while (Date.now() < end && !/完了/.test(window.__s.state)) await new Promise((r) => setTimeout(r, 500)); };
 export async function start(options = {}, seconds = 38) {
   scan({ max: 70, limit: 34, ...options });
@@ -207,7 +211,7 @@ export async function start(options = {}, seconds = 38) {
 export async function report(seconds = 38) {
   await wait(seconds);
   const S = window.__s, out = [S.state], unread = [], done = [], rest = [];
-  const cut = (x) => { const i = x.search(/生成[系型]?A[Il]|ChatGPT/); return i < 0 ? "" : x.slice(0, 8) + x.slice(Math.max(8, i - 70), i + 170); };
+  const cut = (x) => { const i = x.search(new RegExp(ANY)); return i < 0 ? "" : x.slice(0, 8) + x.slice(Math.max(8, i - 70), i + 170); };
   const seen = new Set();
   for (const x of S.html) { const c = cut(x); if (STRICT.test(c) && !seen.has(c.slice(-60)) && seen.add(c.slice(-60)) && seen.size < 8) out.push(`頁 ${x.slice(0, x.indexOf("]") + 1)} ${c.slice(8)}`); }
   for (const x of S.outside.filter((x) => /生成|ChatGPT|便覧|手引|要項|履修/.test(x)).slice(0, 6)) out.push("外 " + x.slice(0, 120));
@@ -229,7 +233,7 @@ export async function report(seconds = 38) {
   return [...out, `--ほかの言及 ${rest.length}件`, ...rest.slice(0, 25), "--読めない頁が多い", ...unread.slice(0, 14), "--読んだPDF " + done.join("/").slice(0, 700)];
 }
 
-const AI = /生成[系型]?A[Il]|ChatGPT|チャットGPT/g;
+const AI = new RegExp(ANY, "g");
 const near = (t, before = 90, after = 230) => [...t.matchAll(AI)].map((m) => t.slice(Math.max(0, m.index - before), m.index + after)).filter((x, i, a) => !i || !a[i - 1].includes(x.slice(before, before + 40)));
 
 // リンクの名前で絞らず、サイト内のHTMLページをすべて読む。sitemap.xml があれば使う。
