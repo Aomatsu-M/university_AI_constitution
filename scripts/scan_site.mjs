@@ -446,13 +446,16 @@ export function weak({ before = 45, after = 90 } = {}) {
 
 // 大きなサイトを最後まで検索するときに使う。複数のタブで go() を始めておき、タブの題名で進み具合を見る。
 // 題名が DONE になったら tell() で結果を読む。no に合うURL（病院や診療科など）は読まない。
-export async function go({ max = 9000, limit = 200, seconds = 15, no = null, ...rest } = {}) {
+export async function go({ max = 9000, limit = 200, seconds = 15, no = null, ...others } = {}) {
   if (no) {
-    const P = (window.__p = { seen: new Set(), queue: (rest.seeds || ["/"]).map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
+    const P = (window.__p = { seen: new Set(), queue: (others.seeds || ["/"]).map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
     P.queue.push = function (...a) { return Array.prototype.push.apply(this, a.filter((u) => !no.test(u))); };
   }
-  setInterval(() => { document.title = window.__r?.more ? `追加 残り${window.__r.more}` : (window.__r?.more === 0 ? "追加DONE " : window.__r?.done ? "DONE " : "") + (window.__p ? `${window.__p.n}/${window.__p.queue.length}` : ""); }, 3000);
-  return (await recheck({ max, limit, seconds, ...rest }))[0];
+  setInterval(() => { document.title = window.__r?.more ? `追加 残り${window.__r.more}` : (window.__r?.more === 0 ? "ALLDONE " : window.__r?.done ? "DONE " : "") + (window.__p ? `${window.__p.n}/${window.__p.queue.length}` : ""); }, 3000);
+  const first = (await recheck({ max, limit, seconds, ...others }))[0];
+  // 件数の上限や名前の判断で読まなかったPDFも、続けて読む
+  window.__r.job.then(() => { if (window.__r.more === undefined) rest(); });
+  return first;
 }
 export async function tell(max = 5400, per = 2) {
   const o = await recheck({ seconds: 25, partial: true }), n = {};
@@ -483,6 +486,29 @@ export function rest({ no = UNLIKELY, only = null, workers = 4 } = {}) {
     R.more--; 
   } })();
   return [`これから読む${n} 除いた${all.length - n}`];
+}
+
+// シラバスのように多くの科目が並ぶPDFで、AIの条件が書かれた科目名・頁・前後の文を返す。re はファイル名に合う正規表現。
+export async function courses(re, { before = 110, len = 260, mark = /科目名(.{2,40}?)配当/ } = {}) {
+  const out = [];
+  for (const u of new Map([...(window.__s?.links || []), ...(window.__p?.files || [])]).keys()) {
+    let nm; try { nm = decodeURI(u); } catch { nm = u; }
+    if (!re.test(nm)) continue;
+    let r; try { r = await readPdf(u, { full: true }); } catch (e) { out.push(nm + " " + e.name); continue; }
+    const m = {};
+    for (const x of r) { const k = /^\s*\[p(\d+)\] ([\s\S]*)/.exec(x); if (k) m[k[1]] = (m[k[1]] || "") + k[2]; }
+    out.push(`#${nm.split("/").pop()} ${Object.keys(m).length}頁`);
+    let c = "";
+    for (const p in m) {
+      const h = m[p].match(mark); if (h) c = h[1];
+      for (const q of m[p].matchAll(/生成(?:系|型)?A[Il]|(?<![A-Za-z])A[Il](?![A-Za-z])|ChatGPT|翻訳ツール|機械翻訳/g)) {
+        const a = m[p].slice(Math.max(0, q.index - before), q.index - before + len);
+        if (!/禁止|不可|対象外|不正|剽窃|疑|使用|利用し|用い|許可|正しい|明記|認め/.test(a) || out.at(-1).includes(a.slice(before + 5, before + 45))) continue;
+        out.push(`p${p}<${c}> ${a}`);
+      }
+    }
+  }
+  return out.join("\n").replace(/[?=&]/g, " ").match(/[\s\S]{1,900}/g);
 }
 
 const limitOf = (R) => R.limit || 200;
