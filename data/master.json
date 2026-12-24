@@ -341,10 +341,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "scu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "公開資料未発見",
-      "followUp": "公開講座や教育紹介は見つかった。学生向けの利用規程は未確認。",
+      "followUp": "履修の手引き（2026年度の学部・大学院）と一般・学校推薦型の募集要項を検索し、利用条件の記載はない。入学者選抜要項は開けず、手引きの画像の頁も未確認。",
       "scopes": []
     },
     {
@@ -405,10 +405,11 @@
       "domain": "sgu.ac.jp",
       "checkedOn": "2026-12-23",
       "batch": "01",
-      "status": "学内",
+      "status": "学内・入試",
       "followUp": null,
       "scopes": [
-        "学内"
+        "学内",
+        "入試"
       ]
     },
     {
@@ -594,10 +595,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hokusho-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "公開資料未発見",
-      "followUp": "教職員の研修報告は見つかった。大学の利用条件は未確認。",
+      "followUp": "2027年度の募集要項3種を検索し、利用条件の記載はない。教職員の研修報告は対象外。学生便覧を再調査。",
       "scopes": []
     },
     {
@@ -608,10 +609,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hokuyo.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "公開資料未発見",
-      "followUp": "大学公式サイトと情報公開関係の検索で該当資料を特定できず。",
+      "followUp": "大学生活ガイドブック（2025・2026）、2025年度からのシラバス、2027年度の要項を検索した。授業の題材としては出てくるが、利用条件の記載はない。画像の頁は未確認。",
       "scopes": []
     },
     {
@@ -668,10 +669,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "ikueikan.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "公開資料未発見",
-      "followUp": "公開講座やAI教育プログラムの紹介は対象外。",
+      "followUp": "2027年度の選抜要項と、2026年度の学園生活ハンドブックを検索し、利用条件の記載はない。シラバスを再調査。",
       "scopes": []
     },
     {
@@ -721,10 +722,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "jhu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "公開資料未発見",
-      "followUp": "蔵書リストや講義紹介は対象外。日本医療科学大学は別大学。",
+      "followUp": "2026年度の履修の手引き（2学部）、学修ハンドブック、キャンパスガイド、修士論文の手引きを検索し、利用条件の記載はない。画像の頁は未確認。",
       "scopes": []
     },
     {
@@ -735,10 +736,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "chitose-reha.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "公開資料未発見",
-      "followUp": "履修の手引きの一般的な端末利用規定は対象外。公立千歳科学技術大学は別大学。",
+      "followUp": "2027年度の募集要項と、2026年度の履修の手引きを検索し、利用条件の記載はない。画像の頁は未確認。",
       "scopes": []
     },
     {
@@ -749,10 +750,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hmu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "公開資料未発見",
-      "followUp": "授業やワークショップの活用事例は対象外。",
+      "followUp": "2027年度の大学の要項を検索し、利用条件の記載はない。短期大学の小論文課題には自分の言葉でまとめるよう求める記載があるが、短期大学単独の資料のため収録していない。",
       "scopes": []
     },
     {
@@ -843,11 +844,13 @@
       "sector": "私立",
       "aliases": [],
       "domain": "shibata.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "02",
-      "status": "公開資料未発見",
-      "followUp": "授業内容や研修の紹介は見つかった。提出物への利用を定める公開資料は未確認。",
-      "scopes": []
+      "status": "授業限定",
+      "followUp": "令和8年度の学生便覧と募集要項、1〜4年次のシラバスを検索し、倫理学のほかに利用条件の記載はない。全学の方針を再調査。",
+      "scopes": [
+        "授業限定"
+      ]
     },
     {
       "id": "TN-U07",
@@ -857,10 +860,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hachinohe-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "02",
       "status": "公開資料未発見",
-      "followUp": "生成AIを題材にした入試問題や授業紹介は確認。受験生や学生本人の利用規定は未確認。",
+      "followUp": "2027年度の入試要項と特別入学者選抜要項、学則を検索し、利用条件の記載はない。学生便覧とシラバスを再調査。",
       "scopes": []
     },
     {
@@ -964,10 +967,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "iwate-uhms.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "02",
       "status": "公開資料未発見",
-      "followUp": "大学の公式ドメインと大学名の両方で検索。学生・志願者向けの規定は未確認。",
+      "followUp": "2026年度の学生便覧とシラバス、2027年度の要項を検索し、利用条件の記載はない。便覧の画像の頁（32頁）は未確認。",
       "scopes": []
     },
     {
@@ -985,10 +988,10 @@
         }
       ],
       "domain": "fuji-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "02",
       "status": "公開資料未発見",
-      "followUp": "2027年度からの新名称「いわて富士大学」も照合。就職活動の体験談は利用方針に含めない。",
+      "followUp": "留学生の入試要項などを検索し、利用条件の記載はない。学生便覧と一般の要項は公開ページが見つからない。就職活動の体験談は対象外。",
       "scopes": []
     },
     {
@@ -1081,10 +1084,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "well.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "02",
       "status": "公開資料未発見",
-      "followUp": "学生生活・提出物・入試を含めて検索。大学が発出した利用条件は未確認。",
+      "followUp": "履修資料、2027年度の編入学要項などを検索し、利用条件の記載はない。一部の要項は開くためのパスワードがある。",
       "scopes": []
     },
     {
@@ -1102,10 +1105,10 @@
         }
       ],
       "domain": "rctohoku.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "02",
       "status": "公開資料未発見",
-      "followUp": "旧称の日本赤十字秋田看護大学も調査。大学院の入試問題に引用された文科省の通知は除外。",
+      "followUp": "2027年度の募集要項と、大学院の履修ガイド（2025年度）を検索し、利用条件の記載はない。学部の学生便覧とシラバスを再調査。",
       "scopes": []
     },
     {
@@ -1116,10 +1119,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "nau.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "02",
       "status": "公開資料未発見",
-      "followUp": "AI教育プログラムや授業内容の紹介は確認。大学の利用条件を記した文書は未確認。",
+      "followUp": "2027年度の各要項を検索し、利用条件の記載はない。学生便覧とシラバスは公開ページが見つからない。",
       "scopes": []
     },
     {
@@ -1240,10 +1243,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "mgu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "03",
       "status": "公開資料未発見",
-      "followUp": "研修の記録や教育実践とは分け、大学の学生向け通知と課題提出の規定を再調査。",
+      "followUp": "2026年度の履修登録、授業・試験・成績評価の案内、大学院要覧、編入学と大学院の要項を検索し、利用条件の記載はない。学則・諸規定のPDF（23頁）は画像のため未確認。",
       "scopes": []
     },
     {
@@ -1254,10 +1257,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "mishima.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "03",
       "status": "公開資料未発見",
-      "followUp": "授業での取り上げ方に関する記録あり。利用条件を示す学生向け資料を再調査。",
+      "followUp": "2026年度の大学のシラバス（家政学部492頁、美術学部332頁）と、2027年度の入学試験要項を検索し、利用条件の記載はない。学生便覧を再調査。",
       "scopes": []
     },
     {
@@ -1415,10 +1418,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "tpuaf.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "03",
       "status": "公開資料未発見",
-      "followUp": "学長メッセージとは分け、専門職大学の学生便覧・履修案内を再調査。",
+      "followUp": "各要項を検索し、利用条件の記載はない。令和9年度の募集要項（12頁）は画像の頁が多く、文字認識で確認する。",
       "scopes": []
     },
     {
@@ -2007,12 +2010,14 @@
       "aliases": [
         "桐生大学"
       ],
-      "domain": "kiryu-u.ac.jp",
+      "domain": "gmu.ac.jp",
       "checkedOn": "2026-12-24",
       "batch": "04",
-      "status": "公開資料未発見",
-      "followUp": "2026年4月に桐生大学から改称。旧ドメインの検索では募集要項が2024年度までしか見つからない。改称後のサイトで2027年度の要項と学生便覧を再調査。",
-      "scopes": []
+      "status": "学内",
+      "followUp": "改称後のサイト（gmu.ac.jp）で学生向けの方針を確認した。2027年度の要項と学生便覧、シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
     },
     {
       "id": "KK-U28",
@@ -2035,12 +2040,14 @@
       "region": "関東",
       "sector": "私立",
       "aliases": [],
-      "domain": "shoken-gakuen.ac.jp",
+      "domain": "shoken-gakuen.jp",
       "checkedOn": "2026-12-24",
       "batch": "04",
-      "status": "公開資料未発見",
-      "followUp": "検索では古いシラバスが中心で、生成AIの記載は確認できていない。最新の学生便覧と募集要項を再調査。",
-      "scopes": []
+      "status": "学内",
+      "followUp": "大学のサイト（shoken-gakuen.jp）で規程とガイドラインを確認した。2027年度の要項と学生便覧、シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
     },
     {
       "id": "KK-U30",
@@ -3149,11 +3156,12 @@
         "丸写し"
       ],
       "sourceIds": [
-        "HK-D05-S1"
+        "HK-D05-S1",
+        "HK-D05-S2"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
-      "readScope": "記録なし"
+      "readScope": "全文"
     },
     {
       "id": "HK-D06",
@@ -4893,9 +4901,9 @@
         "TS-D15-S1",
         "TS-D15-S2"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "03",
-      "readScope": "記録なし"
+      "readScope": "全文"
     },
     {
       "id": "TS-D16",
@@ -10157,6 +10165,212 @@
       "checkedOn": "2026-12-24",
       "batch": "06",
       "readScope": "全文"
+    },
+    {
+      "id": "HK-D32",
+      "universityIds": [
+        "HK-U16"
+      ],
+      "scope": "入試",
+      "kind": "入試での取扱い",
+      "audience": "志願者",
+      "title": "本学の入試における生成AIの取扱いについて",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "志望理由書、活動報告書、学修計画書、課題レポートなど、自分で考えて作ることを前提とする書類に、生成AIで作った文書をそのまま使った場合は、本人の成果物とみなさない。",
+      "note": "入試での不正行為の取扱いと同じページにある。日付は確認できていない。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書",
+        "レポート",
+        "丸写し"
+      ],
+      "sourceIds": [
+        "HK-D32-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "01",
+      "readScope": "全文"
+    },
+    {
+      "id": "TN-D20",
+      "universityIds": [
+        "TN-U06"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "1年次の履修者（3学科）",
+      "title": "令和8年度 シラバス「倫理学」履修上の注意等",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "生成AIを利用・参考にしてレポートを提出した場合は、成績評価での不正と同じ扱いとし、単位を認めない。",
+      "note": "健康栄養、こども発達、フードマネジメントの3学科で同じ記載。記載は各PDFの1頁。この科目だけの条件で、全学の方針ではない。",
+      "tags": [
+        "授業",
+        "レポート",
+        "不正行為",
+        "評価"
+      ],
+      "sourceIds": [
+        "TN-D20-S1",
+        "TN-D20-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "02",
+      "readScope": "全文"
+    },
+    {
+      "id": "KK-D46",
+      "universityIds": [
+        "KK-U27"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生",
+      "title": "生成AI活用に関するガイドライン【学生向け】",
+      "dateLabel": "2026-04-01",
+      "documentDate": "2026-04-01",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "出力に手を加えずレポートや課題として提出すること、使ったのにその旨を提出物に書かないこと、担当教員が禁じた場面で使うことを禁じる。使った場合は、使用箇所と用途を明記する。",
+      "note": "Ver.1.0。短期大学部と共通。構成案づくり、英語学習、国家試験の勉強、制作の補助などの活用例と、使用時の書き方の例を示す。実習での患者への対応の判断には使わない。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "利用申告",
+        "教員の指示",
+        "学習支援",
+        "文法確認",
+        "翻訳",
+        "作品",
+        "アイデア出し",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D46-S1",
+        "KK-D46-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "readScope": "全文"
+    },
+    {
+      "id": "KK-D47",
+      "universityIds": [
+        "KK-U29"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生",
+      "title": "生成AI利用ガイドライン（学生用）",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "利用は禁じない。出力をそのまま提出すると剽窃に当たる。レポートの構成やアイデアは、まず自分で考え、AIは見直しに使う。授業ごとの指示に従い、課題で使ったら範囲を明示する。",
+      "note": "短期大学部と共通。自分のものを含む個人情報、匿名にした患者情報、実習先の名称や指導者の情報は入力しない。実習記録の文章案をAIに作らせない。資格取得の課程では、本人が作っていない課題は単位や受験資格を失うおそれがあると注意する。日付の記載はない。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "不正行為",
+        "アイデア出し",
+        "校正",
+        "学習支援",
+        "学習過程",
+        "教員の指示",
+        "利用申告",
+        "評価",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D47-S1",
+        "KK-D47-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "readScope": "全文"
+    },
+    {
+      "id": "KK-D48",
+      "universityIds": [
+        "KK-U29"
+      ],
+      "scope": "学内",
+      "kind": "学内規程",
+      "audience": "学生・教職員",
+      "title": "生成AIの利用に関する規程",
+      "dateLabel": "2027-04-01施行",
+      "documentDate": "2027-04-01",
+      "year": 2027,
+      "academicYear": null,
+      "summary": "学生は補助として使えるが、出力をそのまま成果物として提出すれば、不正行為として処分の対象になる。授業での可否と範囲は担当教員が定め、課題で使った場合は、指示に従って範囲を明示する。",
+      "note": "全20条。調査した時点では施行前。個人の端末での利用も対象とする。患者情報は、匿名化しても入力を禁じる。研究では、使ったサービス名、日付、目的、範囲を記録して開示し、AIを著者としない。少なくとも年1回見直す。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "不正行為",
+        "教員の指示",
+        "利用申告",
+        "校正",
+        "評価",
+        "研究",
+        "業務",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D48-S1",
+        "KK-D48-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "readScope": "全文"
+    },
+    {
+      "id": "KK-D49",
+      "universityIds": [
+        "KK-U29"
+      ],
+      "scope": "学内",
+      "kind": "教職員向けガイドライン",
+      "audience": "教職員",
+      "title": "生成AI利用ガイドライン（教職員用）",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "授業での可否と範囲は、シラバスや授業で学生に示すよう努める。採点の補助に使う場合は、氏名などを外し、学習に使われない設定で入力し、患者情報を含むおそれのある課題は対象にしない。成績は教員が最終判断する。",
+      "note": "入力してよい情報を3つに分けた早見表と、端末内のファイルを読むAIを使うときの注意がある。日付の記載はなく、本文に2026年9月時点の情報を含む。",
+      "tags": [
+        "授業",
+        "教員の指示",
+        "評価",
+        "業務",
+        "研究",
+        "翻訳",
+        "校正",
+        "利用申告",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KK-D49-S1",
+        "KK-D49-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "04",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -11977,6 +12191,78 @@
       "role": "本文掲載先",
       "url": "https://www.wayo.ac.jp/application/files/8717/8157/3840/2027_daigakuin_kango_all.pdf",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D05-S2",
+      "role": "関連情報",
+      "url": "https://www.asahikawa-med.ac.jp/guide/action/generative_ai/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "HK-D32-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sgu.ac.jp/entrance/exam/cheating.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "TN-D20-S1",
+      "role": "本文掲載先",
+      "url": "https://univ.shibata.ac.jp/wp-content/uploads/2026/03/R8_syllabus_N1.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "TN-D20-S2",
+      "role": "関連情報",
+      "url": "https://univ.shibata.ac.jp/wp-content/uploads/2026/03/R8_syllabus_C1.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D46-S1",
+      "role": "本文掲載先",
+      "url": "https://www.gmu.ac.jp/wp2024/wp-content/uploads/2026/04/34043f66b5d94372de66857abc670765.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D46-S2",
+      "role": "関連情報",
+      "url": "https://www.gmu.ac.jp/campuslife/aiguideline/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D47-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shoken-gakuen.jp/pdf/ai-guidelines/ai-guidelines-gakusei.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D47-S2",
+      "role": "関連情報",
+      "url": "https://www.shoken-gakuen.jp/university/about/disclosure/ai-guidelines.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D48-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shoken-gakuen.jp/pdf/ai-guidelines/ai-guidelines.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D48-S2",
+      "role": "関連情報",
+      "url": "https://www.shoken-gakuen.jp/university/about/disclosure/ai-guidelines.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D49-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shoken-gakuen.jp/pdf/ai-guidelines/ai-guidelines-kyosyokuin.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KK-D49-S2",
+      "role": "関連情報",
+      "url": "https://www.shoken-gakuen.jp/university/about/disclosure/ai-guidelines.html",
+      "checkedOn": "2026-12-24"
     }
   ],
   "unverifiedDocuments": [
@@ -12503,6 +12789,13 @@
       "versionLabel": "2023年5月23日",
       "url": "https://www.wayo.ac.jp/students/news/2023/students_0523",
       "note": "2024年の通知と同じ趣旨。安易に利用しないよう求めていた。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "TS-D15",
+      "versionLabel": "2023年9月20日",
+      "url": "https://www.tohtech.ac.jp/topics/important/36611.html",
+      "note": "前の学長名の通知。注意点は現行版とほぼ同じ。",
       "checkedOn": "2026-12-24"
     }
   ],
