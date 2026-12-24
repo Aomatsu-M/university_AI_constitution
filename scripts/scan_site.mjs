@@ -34,6 +34,9 @@ async function pdfjs() {
 }
 
 export async function readPdf(url, { full = false, pages = null } = {}) {
+  // https のページから http のPDFは読めないので、https に直す。別のサイトのPDFは、許可がなければ読めないので待たずにあきらめる
+  if (location.protocol === "https:") url = url.replace(/^http:/, "https:");
+  const same = new URL(url, location.href).origin === location.origin;
   const L = await pdfjs();
   // 混雑すると、PDFの代わりに短いエラーページを返すサイトがある。間隔を空けて取り直す。
   let data;
@@ -42,7 +45,7 @@ export async function readPdf(url, { full = false, pages = null } = {}) {
       const r = await fetch(url, { signal: AbortSignal.timeout(90000) });
       data = await r.arrayBuffer();
       if (r.status === 404 || r.status === 403 || new TextDecoder("latin1").decode(data.slice(0, 1024)).includes("%PDF")) break;
-    } catch (e) { if (k >= 3) throw e; }
+    } catch (e) { if (k >= 3 || !same) throw e; }
     if (k >= 3) break;
     await new Promise((w) => setTimeout(w, 4000 * 2 ** k));
   }
@@ -558,6 +561,23 @@ export async function strict({ max = 9000, no = /tsecchi|nsecchi|設置の趣旨
   for (const [p, a] of P.hit) if (!no.test(p)) for (const x of a) put("●" + dec(p).slice(-60), p, x);
   const top = `${R.done ? "" : "★まだ途中 "}${location.host} 全頁${P.n}（読めた${P.ok}） PDF${R.tried.size + S.pdf.filter((x) => !x.startsWith("  [")).length} 残りPDF${R.more ?? "未"} 条件${out.length}${R.error || ""}`;
   return [top, ...out].join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
+}
+
+// 検索の途中でスクリプトを新しくしたいとき、読んだ結果を同じタブに預けて（save）、開き直したあとに引き継ぐ（load）。
+// load のあとは、読めなかったPDFと残りのPDFを rest() で読む。
+export function save() {
+  const S = window.__s, P = window.__p, R = window.__r, bad = new Set([...S.pdf, ...R.extra].filter((x) => /読めない/.test(x) && !x.startsWith("  [")).map((x) => x.split(" 読めない")[0].split(" ").pop()));
+  const keep = (L) => L.filter((x) => x.startsWith("  [") ? /生成|A[Il]|GPT|翻訳/.test(x) : !/読めない/.test(x));
+  sessionStorage.setItem("scan", JSON.stringify({ state: S.state, links: S.links, pdf: keep(S.pdf), extra: keep(R.extra), tried: [...R.tried].filter((u) => !bad.has(name(u))), files: [...P.files], hit: [...P.hit], named: [...P.named], hosts: [...P.hosts], n: P.n, ok: P.ok }));
+  return `${R.tried.size}件を預けた（読めなかった${bad.size}件は読み直す）`;
+}
+export function load() {
+  const d = JSON.parse(sessionStorage.getItem("scan"));
+  window.__s = { state: d.state, html: [], outside: [], skip: [], links: d.links, pdf: d.pdf };
+  window.__p = { seen: new Set(), queue: [], map: true, n: d.n, ok: d.ok, bad: [], files: new Map(d.files), hit: new Map(d.hit), named: new Map(d.named), hosts: new Map(d.hosts) };
+  window.__r = { done: true, wp: [], extra: d.extra, tried: new Set(d.tried), limit: 1e9, job: Promise.resolve() };
+  setInterval(() => { document.title = window.__r.more ? `追加 残り${window.__r.more}` : `ALLDONE ${d.n}`; }, 3000);
+  return rest();
 }
 
 const limitOf = (R) => R.limit || 200;
