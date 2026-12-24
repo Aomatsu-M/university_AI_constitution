@@ -72,6 +72,31 @@ export async function ocrPdf(url, { pages = null, width = 1500, workers = 2 } = 
   S.state += " 完了";
 }
 
+// サイト内のPDFのうち、名前が re に合うものの画像だけのページをまとめて文字認識で検索する。
+// urls を渡せば、そのPDFだけを読む。待たずに呼び、経過と結果は window.__oi を見る。
+export async function ocrImages({ re = null, urls = [], seeds = ["/"], under = "/", max = 80, limit = 400, workers = 4 } = {}) {
+  const S = (window.__oi = { state: "巡回", done: [], hits: [] });
+  if (re) {
+    await scan({ seeds, under, max, limit: 0 });
+    for (const [u, l] of window.__s.links) if (re.test(l + " " + decodeURI(u)) && !urls.includes(u)) urls.push(u);
+  }
+  let used = 0;
+  for (const u of urls) {
+    try {
+      const r = await readPdf(u, { full: true });
+      const n = +r[0].match(/全(\d+)頁/)[1], len = {};
+      for (const x of r.slice(1)) { const m = x.match(/\[p(\d+)\] ([\s\S]*)/); len[m[1]] = (len[m[1]] || 0) + m[2].length; }
+      const all = Array.from({ length: n }, (_, i) => i + 1);
+      const pages = (/文字化け/.test(r[0]) ? all : all.filter((i) => !(len[i] >= 40))).slice(0, limit - used);
+      S.state = `${S.done.length + 1}/${urls.length}件目 ${name(u)} 画像${pages.length}/${n}頁`;
+      if (pages.length) { await ocrPdf(u, { pages, workers }); S.hits.push(...window.__ocr.hits.map((h) => name(u) + " " + h)); }
+      used += pages.length;
+      S.done.push(`${name(u)} 画像${pages.length}/${n}頁`);
+    } catch (e) { S.done.push(`${name(u)} 読めない ${e.message}`.slice(0, 90)); }
+  }
+  S.state = `完了 ${urls.length}件 画像${used}頁`;
+}
+
 export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", only = null, limit = 60, until = Infinity } = {}) {
   const S = (window.__s = { state: "開始", html: [], outside: [], pdf: [], skip: [] });
   const host = location.hostname.replace(/^www\./, "");
