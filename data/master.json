@@ -97,11 +97,22 @@
         "https://www.mext.go.jp/b_menu/link/1401818.htm",
         "https://search.keinet.ne.jp/search/pref_search?pref=14"
       ]
+    },
+    {
+      "id": "08",
+      "name": "東京（1）国公立",
+      "prefectures": [
+        "東京都"
+      ],
+      "rosterUrls": [
+        "https://www.mext.go.jp/b_menu/link/daigaku1.htm",
+        "https://search.keinet.ne.jp/search/pref_search?pref=13"
+      ]
     }
   ],
   "nextBatch": {
     "id": "08",
-    "name": "東京（1）国公立",
+    "name": "東京（1）国公立の残りのPDFなど。その後、東京の私立",
     "prefectures": [
       "東京都"
     ]
@@ -2103,7 +2114,7 @@
       "checkedOn": "2026-12-25",
       "batch": "04",
       "status": "学内・入試",
-      "followUp": "2026年12月24〜25日に、サイト内の930頁とPDF約380件を検索し直した。大学の頁は shoken-gakuen.jp の /university/ 以下にある。",
+      "followUp": "2026年12月24〜25日に、サイト内の930頁とPDF約380件を検索し直した。大学の頁は shoken-gakuen.jp の /university/ 以下にある。2026年12月25日に、移転先のサイトの733頁とPDF147件も検索した。新しい資料は見つからない。",
       "scopes": [
         "学内",
         "入試",
@@ -2551,10 +2562,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "nichiyaku.ac.jp",
-      "checkedOn": "2026-12-24",
+      "checkedOn": "2026-12-25",
       "batch": "05",
       "status": "公募限定",
-      "followUp": "学生便覧（令和8年度の薬学科、令和7年度の2種）と2027年度の要項の全ページに、利用条件の記載がない。総合型選抜の「AI学習プログラム型」はAI教材で学ぶ入試方式で、利用条件を示すものではない。シラバスを再調査。サイト内の約2,200頁も検索した。",
+      "followUp": "学生便覧（令和8年度の薬学科、令和7年度の2種）と2027年度の要項の全ページに、利用条件の記載がない。総合型選抜の「AI学習プログラム型」はAI教材で学ぶ入試方式で、利用条件を示すものではない。シラバスを再調査。サイト内の約2,200頁も検索した。2026年12月25日に、サイト内の2,188頁とPDF299件を検索し直した。新しい資料は見つからない。",
       "scopes": [
         "公募限定"
       ]
@@ -2731,10 +2742,10 @@
         "了徳寺大学"
       ],
       "domain": "sbctmu.ac.jp",
-      "checkedOn": "2026-12-24",
+      "checkedOn": "2026-12-25",
       "batch": "06",
       "status": "学内",
-      "followUp": "2024年4月に了德寺大学から改称。2027年度の学生募集要項（21頁）は、文字認識で全ページを確認し、生成AIの記載がない。図書館報の第35〜44号と、2026年度のシラバス4種も検索した。学生便覧は公開ページが見つからない。",
+      "followUp": "2024年4月に了德寺大学から改称。2027年度の学生募集要項（21頁）は、文字認識で全ページを確認し、生成AIの記載がない。図書館報の第35〜44号と、2026年度のシラバス4種も検索した。学生便覧は公開ページが見つからない。2026年12月25日に、サイト内の2,315頁とPDF255件を検索し直した。新しい資料は見つからない。",
       "scopes": [
         "学内",
         "授業限定"
@@ -2871,10 +2882,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "shumei-u.ac.jp",
-      "checkedOn": "2026-12-24",
+      "checkedOn": "2026-12-25",
       "batch": "06",
       "status": "公開資料未発見",
-      "followUp": "2027年度の要項と学則に生成AIの記載がない。留学生用の要項は画像のため、文字認識で確認した。図書館は生成AIに関する外部サイトを紹介しているが、利用条件ではない。学生便覧とシラバスを再調査。サイト内の全ページ（2,737頁）も検索した。",
+      "followUp": "2027年度の要項と学則に生成AIの記載がない。留学生用の要項は画像のため、文字認識で確認した。図書館は生成AIに関する外部サイトを紹介しているが、利用条件ではない。学生便覧とシラバスを再調査。サイト内の全ページ（2,737頁）も検索した。2026年12月25日に、サイト内の2,781頁とPDF333件を検索し直した。新しい資料は見つからない。",
       "scopes": []
     },
     {
@@ -3457,7 +3468,7 @@
       "checkedOn": "2026-12-25",
       "batch": "07",
       "status": "入試のみ",
-      "followUp": "2026年度の履修要項、学生生活ガイド、2027年度の各要項に、利用条件の記載がない。大学院のシラバスは文字認識で確認した。指定校推薦の要項はパスワードがあり、確認していない。学部のシラバスを再調査。2026年12月25日に、サイト内の358頁とPDF239件を検索し直した。",
+      "followUp": "2026年度の履修要項、学生生活ガイド、2027年度の各要項に、利用条件の記載がない。大学院のシラバスは文字認識で確認した。指定校推薦の要項はパスワードがあり、確認していない。学部のシラバスを再調査。2026年12月25日に、サイト内の358頁とPDF239件を検索し直した。2026年12月25日に、サイト内の514頁とPDF276件を検索し直した。新しい資料は見つからない。大学院のシラバス（108頁）は文字認識で確認し、記載がない。",
       "scopes": [
         "入試"
       ]
@@ -3616,6 +3627,199 @@
       "scopes": [
         "学内",
         "入試"
+      ]
+    },
+    {
+      "id": "TK-U01",
+      "name": "東京大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [
+        "東大"
+      ],
+      "domain": "u-tokyo.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "学内",
+      "followUp": "教養学部前期課程、大学院総合文化研究科は、授業を受けるときの注意で、学生向けの方針（TK-D02）に従うよう案内している。情報システムのサイト（2,005頁とPDF180件）は検索し終えた。本サイト（約9,000頁まで）と教養学部（2,956頁）のPDFを検索中。ほかの学部・研究科のサイト、シラバス、大学院の要項は未確認。",
+      "scopes": [
+        "学内",
+        "授業限定"
+      ]
+    },
+    {
+      "id": "TK-U02",
+      "name": "東京科学大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [
+        "Science Tokyo",
+        "東京工業大学",
+        "東工大",
+        "東京医科歯科大学"
+      ],
+      "domain": "isct.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "学内",
+      "followUp": "2024年10月に東京工業大学と東京医科歯科大学が統合。在学生向けのサイト（330頁）に、別の方針は見つからない。一般選抜の要項には、利用条件の記載がない。本サイトと受験生向けのサイト、統合前の2校のサイトを検索中。受験生向けのサイトのPDFは、サイトの設定で検索できない。シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "TK-U03",
+      "name": "東京外国語大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [
+        "東京外大"
+      ],
+      "domain": "tufs.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "学内",
+      "followUp": "本サイト（約12,900頁）を検索し、ほかの方針は見つからない。PDF約4,500件のうち、残りを検索中。シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "TK-U04",
+      "name": "東京学芸大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "u-gakugei.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "入試のみ",
+      "followUp": "本サイトの2,468頁に、授業やレポートについての方針は見つからない。大学院の第2次募集の要項には、課題文のほかに記載がない。残りのPDFを検索中。学生便覧とシラバスを再調査。",
+      "scopes": [
+        "入試"
+      ]
+    },
+    {
+      "id": "TK-U05",
+      "name": "東京農工大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "tuat.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "学内・入試",
+      "followUp": "2026年度の学生便覧は、ガイドラインを紹介している。本サイトの約10,000頁を検索した。残りのPDFを検索中。シラバスを再調査。",
+      "scopes": [
+        "学内",
+        "入試"
+      ]
+    },
+    {
+      "id": "TK-U06",
+      "name": "東京芸術大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [
+        "東京藝術大学",
+        "藝大"
+      ],
+      "domain": "geidai.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの約5,600頁を検索し、方針は見つからない。非常勤講師の授業のサイトには、全学のガイドラインは公開されていない旨の説明がある。PDFと2027年度の要項を検索中。",
+      "scopes": []
+    },
+    {
+      "id": "TK-U07",
+      "name": "東京海洋大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "kaiyodai.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの約5,300頁を検索し、方針は見つからない。学長が2023年の式辞で対話型AIに触れているが、利用条件ではない。残りの頁とPDF、2027年度の要項を検索中。",
+      "scopes": []
+    },
+    {
+      "id": "TK-U08",
+      "name": "お茶の水女子大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [
+        "お茶大"
+      ],
+      "domain": "ocha.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "学内",
+      "followUp": "本サイトの1,386頁とPDF1,609件、入試のサイトの935頁を検索し、ほかの条件は見つからない。読み込みを断られるようになり、本サイトの約2,860頁が残った。シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "TK-U09",
+      "name": "電気通信大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [
+        "電通大"
+      ],
+      "domain": "uec.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "学内",
+      "followUp": "本サイトの約9,000頁に、ほかの方針は見つからない。PDFを検索中。シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "TK-U10",
+      "name": "一橋大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "hit-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "学内",
+      "followUp": "本サイトの2,414頁に、ほかの方針は見つからない。残りのPDFを検索中。入試のサイトとシラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "TK-U11",
+      "name": "東京都立大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [
+        "都立大",
+        "首都大学東京"
+      ],
+      "domain": "tmu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "status": "学内",
+      "followUp": "本サイトは、サイトの設定で通常の検索ができず、頁だけを少しずつ読んでいる。2027年度の要項とシラバスを再調査。大学教育センターは、教員向けの研修の報告を公開している。",
+      "scopes": [
+        "学内"
       ]
     }
   ],
@@ -17162,6 +17366,557 @@
       "checkedOn": "2026-12-25",
       "batch": "01",
       "readScope": "全文"
+    },
+    {
+      "id": "TK-D01",
+      "universityIds": [
+        "TK-U01"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "教員・学生",
+      "title": "授業課題・取り組みにおけるAI利用範囲の類型と表示",
+      "dateLabel": "2026年度Aセメスターから",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "どこまで使ってよいかを、教員が課題ごとに必ず示す。「使わない」から、質問・調査、議論・壁打ち、フィードバック、草稿の作成、創造的な利用まで、T0〜T5の6段階のラベルで表す。許されていない使い方は、ほかの不正行為と同じ扱いになる。",
+      "note": "2026年9月29日から、学習管理システムで課題を作るときに設定が必須。数字の大きさは、良し悪しを表すものではない。教員には、口頭での質疑などを組み合わせることと、検出ツールには誤りがあることを説明する。執行役・副学長（教育・AI連携担当）名。",
+      "tags": [
+        "授業",
+        "レポート",
+        "教員の指示",
+        "不正行為",
+        "評価",
+        "検出ツール",
+        "口頭試問",
+        "アイデア出し",
+        "校正"
+      ],
+      "sourceIds": [
+        "TK-D01-S1",
+        "TK-D01-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D02",
+      "universityIds": [
+        "TK-U01"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの考え方",
+      "audience": "学生",
+      "title": "東京大学の学生の皆さんへ：AIツールの授業における利用について（ver. 1.0）",
+      "dateLabel": "2023-05-26",
+      "documentDate": "2023-05-26",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "一律には禁止しない。使えるかどうかと条件は、授業ごとに担当教員が決める。AIが作った文章を、そのまま自分の文章として課題に使うことは認めない。",
+      "note": "機密情報、個人情報、未発表の研究成果は、絶対に入力しないよう求める。使ったツール名の記載を求められる場合がある。教養学部の授業の注意も、この文書を案内している。",
+      "tags": [
+        "授業",
+        "レポート",
+        "教員の指示",
+        "丸写し",
+        "不正行為",
+        "利用申告",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "TK-D02-S1",
+        "TK-D02-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D03",
+      "universityIds": [
+        "TK-U01"
+      ],
+      "scope": "学内",
+      "kind": "教員向けガイドライン",
+      "audience": "教員",
+      "title": "AIツールの授業における利用について（ver. 1.0）",
+      "dateLabel": "2023-04-28",
+      "documentDate": "2023-04-28",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "課題でAIを使えるかどうかを教員が決め、受講生にはっきり伝える。使ってよい場合でも、作られた解答の丸ごとのコピーは、基本的に認めるべきでないとする。",
+      "note": "試験問題を入力しない。どのAIを使ったかをレポートに書かせることを勧める。検出ツールの結果は、不正の証拠として不十分とする。AIでは簡単に答えられない課題の工夫も示す。",
+      "tags": [
+        "授業",
+        "教員の指示",
+        "レポート",
+        "丸写し",
+        "利用申告",
+        "検出ツール",
+        "試験",
+        "評価"
+      ],
+      "sourceIds": [
+        "TK-D03-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D04",
+      "universityIds": [
+        "TK-U01"
+      ],
+      "scope": "学内",
+      "kind": "全学の考え方",
+      "audience": "学生・教職員",
+      "title": "生成系AI（ChatGPT, BingAI, Bard, Midjourney, Stable Diffusion等）について",
+      "dateLabel": "2023-04-03",
+      "documentDate": "2023-04-03",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "学位論文やレポートは本人が作ることを前提とし、AIだけで作ることはできない。書面だけでなく、対面の審査や筆記試験を組み合わせて、本人が作ったかを確かめる必要があるとする。",
+      "note": "理事・副学長名。業務で知った機密情報、未公開の発明、研究費の申請内容、入試問題の原稿、個人情報を質問に含めないよう求める。",
+      "tags": [
+        "卒論・学位論文",
+        "レポート",
+        "評価",
+        "口頭試問",
+        "個人情報",
+        "業務",
+        "研究"
+      ],
+      "sourceIds": [
+        "TK-D04-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D05",
+      "universityIds": [
+        "TK-U01"
+      ],
+      "scope": "学内",
+      "kind": "ガイドライン",
+      "audience": "学生・教職員",
+      "title": "情報セキュリティと情報漏洩リスク",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "入力してよい情報を、機密度と契約で分ける。無料のサービスには、公開済みの情報だけを送る。大学が契約するサービスには、学内向けの会議資料や研究メモなど、中程度までの情報を送ってよい。",
+      "note": "作成中の入試問題や特許出願前の発明などは、情報の責任者を決め、その責任のもとで扱う。日付の記載はない。",
+      "tags": [
+        "業務",
+        "研究",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "TK-D05-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D06",
+      "universityIds": [
+        "TK-U01"
+      ],
+      "scope": "授業限定",
+      "kind": "注意事項",
+      "audience": "理学部情報科学科の教員の授業の履修者",
+      "title": "レポートについての注意",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "AIでレポートの文章を作ることを禁じる。考察のために使うことは認めるが、ツール、使い方、AIとのやりとりの記録をレポートに書く。守らないと、盗作と判断される。",
+      "note": "教員個人のページ。授業名と日付の記載はない。大学全体の条件ではない。",
+      "tags": [
+        "レポート",
+        "利用申告",
+        "履歴保存",
+        "不正行為",
+        "全文生成"
+      ],
+      "sourceIds": [
+        "TK-D06-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D07",
+      "universityIds": [
+        "TK-U02"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教職員",
+      "title": "東京科学大学 生成AI利用ガイドライン",
+      "dateLabel": "2025-09-05",
+      "documentDate": "2025-09-05",
+      "year": 2025,
+      "academicYear": null,
+      "summary": "出力をほぼそのまま出すレポートは不適切とする。使えるかどうかは、授業の目標や教員の方針で決まり、担当教員の指示に従う。機密情報と個人情報は、有料か無料かを問わず、原則として入力しない。",
+      "note": "全8頁と別紙。2025年9月5日に改定。診療の最終的な判断には使わない。未公開の発明を入力しない。論文は、学術誌ごとの方針に従う。教員には、授業内の小テストや対面の筆記試験などの評価の例を示す。サイトの設定で本文を機械的に取り出せず、要約で確認した。",
+      "tags": [
+        "授業",
+        "レポート",
+        "教員の指示",
+        "丸写し",
+        "個人情報",
+        "研究",
+        "論文",
+        "評価",
+        "業務"
+      ],
+      "sourceIds": [
+        "TK-D07-S1",
+        "TK-D07-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "一部"
+    },
+    {
+      "id": "TK-D08",
+      "universityIds": [
+        "TK-U03"
+      ],
+      "scope": "学内",
+      "kind": "教員向けガイドライン",
+      "audience": "教員",
+      "title": "大学教育におけるAIについて東京外国語大学としての教員向けガイドライン",
+      "dateLabel": "2023-03-22",
+      "documentDate": "2023-03-22",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "使えるかどうかは、担当教員の判断に任せる。学期の初めに教員の考えを伝え、はっきりしたルールを示し、課題を出すときにも学生と確認する。",
+      "note": "総合戦略会議が承認。全3頁。機械翻訳も念頭に置く。障害などでパソコンが欠かせない学生もいるため、公平性に配慮する。検知サービスには誤りがあると注意する。",
+      "tags": [
+        "授業",
+        "教員の指示",
+        "翻訳",
+        "検出ツール",
+        "個人情報",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "TK-D08-S1",
+        "TK-D08-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D09",
+      "universityIds": [
+        "TK-U03"
+      ],
+      "scope": "学内",
+      "kind": "学長メッセージ",
+      "audience": "学生",
+      "title": "学長からのメッセージ（話題のChatGPT等について）",
+      "dateLabel": "2023-04-03",
+      "documentDate": "2023-04-03",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "レポートをChatGPTに書かせることは許されないとする。使えるかどうかは授業ごとに違うため、担当教員の指示をよく理解し、それに従う。",
+      "note": "2023年度の春学期の説明。教員向けのガイドラインも案内している。",
+      "tags": [
+        "授業",
+        "レポート",
+        "教員の指示",
+        "全文生成"
+      ],
+      "sourceIds": [
+        "TK-D09-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D10",
+      "universityIds": [
+        "TK-U04"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "総合型選抜の志願者",
+      "title": "令和9年度 学生募集要項 総合型選抜",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "入学希望理由書などの出願書類を作るときに、AIを使わない。自分の言葉で志望理由や目標を書く。",
+      "note": "記載は4頁。中等教育専攻の情報コースでは、面接で使うスライドを試験時間内に作るとき、ウェブ検索とAIの使用も禁じる（16頁）。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書",
+        "試験"
+      ],
+      "sourceIds": [
+        "TK-D10-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D11",
+      "universityIds": [
+        "TK-U04"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜",
+      "audience": "学校推薦型選抜の志願者",
+      "title": "令和9年度 学生募集要項 学校推薦型選抜",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "志願理由及び活動報告書などの出願書類を作るときに、AIを使わない。",
+      "note": "記載はPDFの6頁。総合型選抜を除くすべての選抜の書類に当てはまる。2025年9月の令和8年度の選抜要項にも、同じ注意がある。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書"
+      ],
+      "sourceIds": [
+        "TK-D11-S1",
+        "TK-D11-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D12",
+      "universityIds": [
+        "TK-U04"
+      ],
+      "scope": "入試",
+      "kind": "大学院入試",
+      "audience": "教職大学院の志願者",
+      "title": "令和9年度 教職大学院 教職に関する課題文（第2次募集）",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "出願時に出す1,000字以内の課題文で、AIを使った場合は、使った箇所を示す。",
+      "note": "学部の入試は使用を禁じるが、この課題文は、示せば使える書き方になっている。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "利用申告"
+      ],
+      "sourceIds": [
+        "TK-D12-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D13",
+      "universityIds": [
+        "TK-U05"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教職員",
+      "title": "国立大学法人東京農工大学における生成AI利活用ガイドライン",
+      "dateLabel": "2026-02-02",
+      "documentDate": "2026-02-02",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "課題で使いたいときは、まず担当教員に可否を確かめる。使った場合は、AIの名称、バージョン、入力した指示文、出力された応答などを示す。AIそのものを出典として引用しない。",
+      "note": "全4頁。教員は、どう使うべきか、使うべきでないかを前もって示す。大学のIDで使うAIでは、入力が学習に使われない。2023年4月25日の「利用に関する注意事項」を参考に挙げる。",
+      "tags": [
+        "授業",
+        "レポート",
+        "事前確認",
+        "利用申告",
+        "プロンプト",
+        "引用・出典明示",
+        "研究",
+        "業務",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "TK-D13-S1",
+        "TK-D13-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D14",
+      "universityIds": [
+        "TK-U05"
+      ],
+      "scope": "入試",
+      "kind": "入試での取扱い",
+      "audience": "学部の志願者",
+      "title": "出願書類等における生成AIの取扱いについて",
+      "dateLabel": "2024-12-18",
+      "documentDate": "2024-12-18",
+      "year": 2024,
+      "academicYear": null,
+      "summary": "志望理由書、活動報告書、発表資料などにAIを使うことができ、使ったかどうかは問わない。内容の責任は、すべて出願者が負う。使っても評価には影響しない。",
+      "note": "副学長（入試及びダイバーシティ担当）名。書類には、出願者自身の考えと経験を反映するよう求める。学力検査や口頭試問と組み合わせて評価する。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書",
+        "情報検証",
+        "著作権"
+      ],
+      "sourceIds": [
+        "TK-D14-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D15",
+      "universityIds": [
+        "TK-U08"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生",
+      "title": "生成AIの利用に関する本学のガイドラインについて",
+      "dateLabel": "2026-05-12",
+      "documentDate": "2026-05-12",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "情報収集、議論の相手、レポートの書式の点検などに使える。出力をそのまま載せると、程度や内容によっては剽窃と判定される。使えるかどうかは、科目の担当教員の指示に従う。",
+      "note": "機密情報や個人情報は入力しない。未発表の研究成果も当てはまる場合がある。翻訳や添削のAIにも、同じ注意が必要とする。相談用のメールアドレスがある。日付は更新日。",
+      "tags": [
+        "授業",
+        "レポート",
+        "アイデア出し",
+        "校正",
+        "丸写し",
+        "教員の指示",
+        "翻訳",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "TK-D15-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D16",
+      "universityIds": [
+        "TK-U09"
+      ],
+      "scope": "学内",
+      "kind": "学生向け注意事項",
+      "audience": "学生",
+      "title": "学修におけるAI利用に関する注意事項",
+      "dateLabel": "2023-07-25",
+      "documentDate": "2023-07-25",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "出力をそのままレポートなどの解答として出さない。教員から、使ったツール名や範囲を書くよう指示された場合は、漏れなく書く。",
+      "note": "2023年4月に公開し、7月25日に更新。個人情報や機密情報を外部に送らないよう求める。翻訳のAIも対象。提出物の責任は、すべて学生が負う。理事と副学長の連名。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "利用申告",
+        "翻訳",
+        "プログラミング",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "TK-D16-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D17",
+      "universityIds": [
+        "TK-U10"
+      ],
+      "scope": "学内",
+      "kind": "全学の考え方",
+      "audience": "学生・教職員",
+      "title": "一橋大学における生成AIの学修・教学面での取扱いについて",
+      "dateLabel": "2023-09-20",
+      "documentDate": "2023-09-20",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "一律には禁止しない。出力をそのまま使ってレポートを作ることは、一般に不適切とする。教員は、使用の許可や制限を前もって説明し、成績評価の公平性に配慮する。",
+      "note": "全2頁。2023年10月18日に掲載。教員には、使った旨、AIの種類、箇所を書かせることと、小テストや口述試験の併用を勧める。機密情報や個人情報は、安易に入力しない。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "評価",
+        "利用申告",
+        "口頭試問",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "TK-D17-S1",
+        "TK-D17-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D18",
+      "universityIds": [
+        "TK-U11"
+      ],
+      "scope": "学内",
+      "kind": "全学方針",
+      "audience": "学生・教職員",
+      "title": "東京都立大学AI利活用ポリシー",
+      "dateLabel": "2024-04-24",
+      "documentDate": "2024-04-24",
+      "year": 2024,
+      "academicYear": null,
+      "summary": "AIで作ったレポートは、盗用や剽窃に当たる可能性がある。文章だけでなく、アイデアや意見を自分のもののように示すことも含む。授業では、必ず担当教員の指示に従う。",
+      "note": "学長名。個人情報や部外秘の情報を入力しない。授業の範囲を越えて公開するときは、著作権に注意する。全学の情報教育の教材も、課題での使用はこのポリシーに従うとする。",
+      "tags": [
+        "授業",
+        "レポート",
+        "不正行為",
+        "教員の指示",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "TK-D18-S1",
+        "TK-D18-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -20806,6 +21561,162 @@
       "role": "本文掲載先",
       "url": "https://www.seisadohto.ac.jp/correspondence/blog?detail_no=6863",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://utelecon.adm.u-tokyo.ac.jp/gen-ai/education/ai-use-policy-levels/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D01-S2",
+      "role": "関連情報",
+      "url": "https://utelecon.adm.u-tokyo.ac.jp/notice/2026/0928-utol-ai/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://utelecon.adm.u-tokyo.ac.jp/docs/ai-tools-in-classes-students/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D02-S2",
+      "role": "関連情報",
+      "url": "https://www.c.u-tokyo.ac.jp/zenki/2026S_jugyoujissi_CautionaryNotes.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://utelecon.adm.u-tokyo.ac.jp/docs/ai-tools-in-classes/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://utelecon.adm.u-tokyo.ac.jp/docs/20230403-generative-ai/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D05-S1",
+      "role": "本文掲載先",
+      "url": "https://utelecon.adm.u-tokyo.ac.jp/gen-ai/security/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D06-S1",
+      "role": "本文掲載先",
+      "url": "https://www-kb.is.s.u-tokyo.ac.jp/~koba/report.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D07-S1",
+      "role": "本文掲載先",
+      "url": "https://www.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=2886&contentsId=&contentsDataId=&prevId=&key=2dc55df027ea5c06e52ffe366e7dfb92.pdf&fileName=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6+%E7%94%9F%E6%88%90AI%E5%88%A9%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D07-S2",
+      "role": "関連情報",
+      "url": "https://www.isct.ac.jp/ja/001/about/policies",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D08-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tufs.ac.jp/documents/education/guideline/ai_guideline.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D08-S2",
+      "role": "関連情報",
+      "url": "https://www.tufs.ac.jp/education/guideline/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D09-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tufs.ac.jp/NEWS/2023/230403_1.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D10-S1",
+      "role": "本文掲載先",
+      "url": "https://www.u-gakugei.ac.jp/nyushi/upload/2027_tgu_sougou_appguide.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D11-S1",
+      "role": "本文掲載先",
+      "url": "https://www.u-gakugei.ac.jp/nyushi/upload/2027_tgu_suisen_appguide.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D11-S2",
+      "role": "関連情報",
+      "url": "https://www.u-gakugei.ac.jp/nyushi/upload/2026_tgu_nyusen_colored_20250903.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D12-S1",
+      "role": "本文掲載先",
+      "url": "https://www.u-gakugei.ac.jp/nyushi/upload/8r9kyoushokunijikyoushokunikansurukadaibun.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D13-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tuat.ac.jp/documents/tuat/NEWS/info/AIGuideline_20260202.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D13-S2",
+      "role": "関連情報",
+      "url": "https://www.tuat.ac.jp/NEWS/info/20260205_01.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D14-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tuat.ac.jp/admission/nyushi_gakubu/info/20241218_AI.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D15-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ocha.ac.jp/campuslife/menu/002/001/d017883.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D16-S1",
+      "role": "本文掲載先",
+      "url": "https://www.uec.ac.jp/news/announcement/2023/20230725_5328.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D17-S1",
+      "role": "本文掲載先",
+      "url": "http://www.hit-u.ac.jp/1284wp/wp-content/uploads/2023/10/89a662cd6ce7d39f0d62a3727d1977c7-1.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D17-S2",
+      "role": "関連情報",
+      "url": "https://www.hit-u.ac.jp/students_info/12206",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D18-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tmu.ac.jp/news/topics/36660.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D18-S2",
+      "role": "関連情報",
+      "url": "https://lit.fpark.tmu.ac.jp/lit/contents/ai/index.html",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -21281,6 +22192,17 @@
       "reason": "公開場所不明",
       "attempt": "サイト内の805頁とPDF577件を検索したが、本文は見つからない。",
       "lastTriedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-L01",
+      "universityId": "TK-U01",
+      "title": "東京大学における生成AI利用に係るセキュリティガイドライン",
+      "status": "2024年3月12日付。情報システムのサイトの一覧で、題名と日付だけを確認した。",
+      "evidenceUrl": "https://utelecon.adm.u-tokyo.ac.jp/online/topics/generative-ai/",
+      "checkedOn": "2026-12-25",
+      "reason": "学内限定",
+      "attempt": "閲覧には、大学のアカウントでのサインインが必要。",
+      "lastTriedOn": "2026-12-25"
     }
   ],
   "previousVersions": [
@@ -21653,6 +22575,20 @@
       "versionLabel": "2024年開催",
       "url": "https://www.wayo.ac.jp/application/files/6217/1895/4179/eigocom_0621_pdf01.pdf",
       "note": "機械翻訳やAIなどの使用を禁じていた。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "TK-D07",
+      "versionLabel": "2023年4月20日 東京工業大学",
+      "url": "https://www.titech.ac.jp/student/students/news/2024/069373",
+      "note": "統合前の東京工業大学の学生向けの指針。2024年5月31日に再掲。出力をほぼそのまま使ったレポートは不適切、可否は担当教員の指示に従うという点は、今のガイドラインに引き継がれている。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "TK-D07",
+      "versionLabel": "2023年9月13日 東京医科歯科大学 1.0版",
+      "url": "https://www.tmd.ac.jp/cmn/rules/houki/7hen/4shou/2setsu/74208aiguideline.pdf",
+      "note": "統合前の東京医科歯科大学のガイドライン。教育、研究、診療、特許の節に分かれ、今のガイドラインと構成が近い。",
       "checkedOn": "2026-12-25"
     }
   ],
