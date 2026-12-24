@@ -471,7 +471,7 @@ export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = 
   const key = (u) => { try { const h = new URL(u, location.origin); return (h.hostname.replace(/^www\./, "") + decodeURIComponent(h.pathname)).replace(/(\/index\.\w+|\/)$/, "").normalize("NFC"); } catch { return ""; } };
   const m = (window.__master ??= await fetch(new URL("../data/master.json", import.meta.url)).then((r) => r.json()));
   const known = new Set([...m.sources.map((x) => x.url), ...m.previousVersions.map((x) => x.url)].map(key));
-  const S = window.__s, R = window.__r, P = window.__p, out = [], soft = [], old = new Set(), seen = new Set();
+  const S = window.__s, R = window.__r, P = window.__p, out = [], soft = [], old = new Set(), seen = new Set(), per = new Map();
   const at = new Map([...S.links, ...P.files].map(([u]) => [name(u), u]));
   const cut = (x, b, n) => { const i = x.search(new RegExp(ANY)); return i < 0 ? "" : x.slice(Math.max(0, i - b), i - b + n); };
   const put = (label, url, x) => {
@@ -479,7 +479,8 @@ export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = 
     if (!c || seen.has(k)) return;
     seen.add(k);
     if (known.has(key(url))) return void old.add(name(url));
-    if (RULEX.test(c) && (!NOISE.test(c) || HARD.test(c))) out.push(`${label} ${c}`); else soft.push(`${label.slice(0, 40)} ${cut(x, 20, 85)}`);
+    const f = label.replace(/ \[p\d+\]$/, "");
+    if (RULEX.test(c) && (!NOISE.test(c) || HARD.test(c))) { const n = (per.get(f) || 0) + 1; per.set(f, n); if (n <= 4) out.push(`${label} ${c}`); } else soft.push(`${label.slice(0, 40)} ${cut(x, 20, 85)}`);
   };
   let head = "", url = "", bad = [];
   for (const x of [...S.pdf, ...(R.extra || [])]) {
@@ -489,6 +490,6 @@ export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = 
   }
   for (const [p, h] of P.hit) for (const x of h) put("●" + decodeURI(p).slice(-60), p, x);
   const named = [...P.named].filter(([u, t]) => !known.has(key(u)) && !/数理|データサイエンス|認定|講座|受賞|研究室|採択|学会/.test(t)).map(([u, t]) => `☆${t.slice(0, 50)} ${decodeURI(u.split("?")[0]).slice(-90)}`);
-  const text = [location.host, o[0], "別サイト " + [...P.hosts].sort((a, b) => b[1] - a[1]).slice(0, 14).map((x) => x.join(":")).join(" "), "登録済み " + [...old].join(" "), ...named.slice(0, 14), ...out, `--弱い${soft.length}`, ...soft.slice(0, more), "--読めない" + bad.length, ...bad.slice(0, 10)];
+  const text = [location.host, o[0], "別サイト " + [...P.hosts].sort((a, b) => b[1] - a[1]).slice(0, 14).map((x) => x.join(":")).join(" "), "登録済み " + [...old].join(" "), "5箇所以上 " + [...per].filter((x) => x[1] > 4).map((x) => `${x[0].slice(-40)}:${x[1]}`).join(" "), ...named.slice(0, 14), ...out, `--弱い${soft.length}`, ...soft.slice(0, more), "--読めない" + bad.length, ...bad.slice(0, 10)];
   return text.join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
 }
