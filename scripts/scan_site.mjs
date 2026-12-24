@@ -7,8 +7,9 @@ const LINK = /便覧|履修|要項|要覧|ハンドブック|ガイド|手引|�
 const FILE = /便覧|履修|要項|要覧|ハンドブック|ガイド|手引|しおり|AI|ChatGPT|シラバス|学則|懲戒|レポート|選抜|入試|試験|課題|risyu|rishu|youkou|yoko|binran|guide|syllabus|handbook|gpt|boshu|bosyu|genai/i;
 const OLD = /20(1\d|2[0-4])年|令和[元1-6]年|平成|評価書|報告書|決算/;
 const HIT = "(?:生成[系型]?A[Il]|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z]))";
-const norm = (s) => s.normalize("NFKC").replace(/\s+/g, "").replace(/[?&=]/g, "_");
-const name = (u) => decodeURI(u.split("/").pop()).slice(-50);
+// URLの ? 以降には利用者ごとの情報が入りうるので、結果に出さない
+const norm = (s) => s.normalize("NFKC").replace(/\?[\w%.-]+=[^\s<>"]*/g, "").replace(/\s+/g, "");
+const name = (u) => decodeURI(u.split("?")[0].split("/").pop()).slice(-50);
 
 let lib;
 async function pdfjs() {
@@ -94,7 +95,7 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
           const label = norm(a.textContent).slice(0, 40);
           if (!h.hostname.endsWith(host)) {
             // 指針をGoogleドライブなど外部に置く大学がある
-            const line = `${label} ${norm(h.href)}`;
+            const line = `${label} ${h.origin}${h.pathname}`;
             if (/生成|AI|ChatGPT|便覧|手引|要項/.test(label) && !S.outside.includes(line)) S.outside.push(line);
             continue;
           }
