@@ -634,3 +634,13 @@ export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = 
   const text = [(R.done ? "" : "★まだ途中。DONEになってから読み直す ") + location.host, o[0] + (R.left || S.skip.length > 0 && S.pdf.length && /対象(\d+)/.exec(S.state)?.[1] > limitOf(R) ? ` ★件数の上限で読んでいないPDF${R.left || ""}` : ""), "別サイト " + [...P.hosts].sort((a, b) => b[1] - a[1]).slice(0, 14).map((x) => x.join(":")).join(" "), "登録済み " + [...old].join(" "), "5箇所以上 " + [...per].filter((x) => x[1] > 4).map((x) => `${x[0].slice(-40)}:${x[1]}`).join(" "), ...named.slice(0, 14), ...out, `--弱い${soft.length}`, ...soft.slice(0, more), "--読めない" + bad.length, ...bad.slice(0, 10)];
   return text.join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
 }
+
+// 多くの大学を続けて調べるときの短い報告。1つの資料につき2箇所まで示し、件数、別サイト、読めなかった便覧・要項なども添える。
+export async function digest({ max = 2800, per = 2, no = /設置の趣旨|認定制度|認定プログラム|研究紀要|科研費|科学研究費|業績|自己点検|事業報告|事業計画|中期計画|中期目標|議事|数理・データ|データサイエンス|opt-?out|MDASH/i, before = 45, len = 180 } = {}) {
+  const S = window.__s, R = window.__r, P = window.__p, rows = (await strict({ max: 200000, before, len, no })).join("").split("\n"), top = rows.shift(), count = new Map();
+  const keep = rows.filter((x) => { const k = x.split(" [p")[0].split(" | ")[0], n = (count.get(k) || 0) + 1; count.set(k, n); return n <= per; });
+  const gap = [...new Set([...S.pdf, ...R.extra].filter((x) => !x.startsWith("  ") && /読めない|文字化け|文字なし=\d+頁/.test(x) && /便覧|要項|手引|シラバス|ガイドブック|ハンドブック|binran|youk|yoko|syllab|handbook/i.test(x) && !UNLIKELY.test(x)).map((x) => x.slice(0, 90)))].slice(0, 10);
+  const bad = new Map(); for (const b of P.bad) { const k = b.split(" ")[0]; bad.set(k, (bad.get(k) || 0) + 1); }
+  const text = [`${document.title} ${top}`, `読めない頁 ${[...bad].map((x) => x.join(":")).join(" ") || 0} ／ 別サイト ${[...P.hosts].sort((a, b) => b[1] - a[1]).slice(0, 7).map((x) => x.join(":")).join(" ")}`, ...keep, gap.length ? "読めないPDF" : "", ...gap].join("\n");
+  return text.replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
+}
