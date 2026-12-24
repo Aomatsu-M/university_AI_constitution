@@ -15,7 +15,8 @@ const fix = (s) => s.replace(/&?KDW\*37/g, "ChatGPT").replace(/(生成(?:系|型
 const norm = (s) => fix(s.normalize("NFKC").replace(/\?[\w%.-]+=[^\s<>"]*/g, "").replace(/\s+/g, ""));
 // Shift_JIS などで % 表記したURLは decodeURI で読めないので、そのまま使う
 const dec = (u) => { try { return decodeURI(u); } catch { return u; } };
-const name = (u) => dec(u.split("?")[0].split("/").pop()).slice(-50);
+// 拡張子のないPDF（/download_file/view/7318/227 など）は、末尾だけでは区別できないので前の部分も使う
+const name = (u) => { const a = u.split("?")[0].split("/"), l = a.pop(); return dec(/\.\w{2,5}$/.test(l) ? l : a.slice(-2).concat(l).join("_")).slice(-50); };
 
 // 古いページは Shift_JIS や EUC-JP のことがある。ヘッダーに文字コードがなければ、HTMLの meta から判断する
 async function body(r) {
@@ -339,6 +340,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
         if (r.status === 403) { P.bad.push(`403 ${u}`); if ((P.deny = (P.deny || 0) + 1) >= 20 && !P.refused) { P.refused = P.queue.length + 1; P.queue.length = 0; } return; }
         if (!r.ok) return void P.bad.push(`${r.status} ${u}`);
         P.ok++; P.deny = 0;
+        if (/pdf/.test(r.headers.get("content-type") || "")) return void P.files.set(u, P.label?.get(u) || "");
         if (!/html/.test(r.headers.get("content-type") || "")) return;
         const doc = new DOMParser().parseFromString(await body(r), "text/html");
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
@@ -351,7 +353,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
           if (/生成|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z])/.test(t) && !P.named.has(x.href)) P.named.set(x.href, t);
           if (/^http/.test(x.protocol) && x.hostname.replace(/^www\./, "") !== host && x.hostname.endsWith(base)) P.hosts.set(x.hostname, (P.hosts.get(x.hostname) || 0) + 1);
           if (/\.pdf$/i.test(x.pathname)) P.files.set(x.origin + x.pathname, norm(a.textContent).slice(0, 40));
-          else if (/^http/.test(x.protocol)) add(x.href);
+          else if (/^http/.test(x.protocol)) { if (/download|file|attach/i.test(x.pathname)) (P.label ??= new Map()).set(x.href, t.slice(0, 40)); add(x.href); }
         }
       } catch (e) { retry(u, e.name); }
     }));
