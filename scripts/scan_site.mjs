@@ -389,6 +389,7 @@ export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 
   const end = Date.now() + seconds * 1000;
   const R = (window.__r = window.__r || { done: false, extra: [], tried: new Set() });
   if (!R.job) {
+    R.limit = limit;
     R.job = (async () => {
       const a = scan({ seeds, max: 90, limit, under });
       while (Date.now() < R.stop || !R.stop) { await pages({ seeds, under, max, seconds: 8, ...(skip ? { skip } : {}) }); if (!window.__p.queue.length || window.__p.n >= max) break; }
@@ -403,6 +404,7 @@ export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 
         R.tried.add(u);
         try { R.extra.push(...(await readPdf(u)).map((t, i) => (i ? t : l + " " + t))); } catch (e) { R.extra.push(`${name(u)} 読めない ${e.name}`); }
       } }));
+      R.left = rest.filter(([u, l]) => !read.has(u) && !R.tried.has(u) && FILE.test(l + name(u)) && !OLD.test(l)).length;
       R.wp = await wp();
       R.done = true;
     })().catch((e) => { R.done = true; R.error = String(e); });
@@ -466,6 +468,7 @@ export async function line(seconds = 5) {
 
 // 確認済みの大学の検索し直しで使う。data/master.json に登録済みの資料は名前だけにし、ほかの該当箇所を返す。
 // 別のサイト（入試用など）と、名前に AI とあるリンクも示す。条件らしくない箇所は more 件まで示し、残りは件数を出す。
+const limitOf = (R) => R.limit || 200;
 export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = {}) {
   const o = await recheck({ seconds, partial: true });
   const key = (u) => { try { const h = new URL(u, location.origin); return (h.hostname.replace(/^www\./, "") + decodeURIComponent(h.pathname)).replace(/(\/index\.\w+|\/)$/, "").normalize("NFC"); } catch { return ""; } };
@@ -490,6 +493,6 @@ export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = 
   }
   for (const [p, h] of P.hit) for (const x of h) put("●" + decodeURI(p).slice(-60), p, x);
   const named = [...P.named].filter(([u, t]) => !known.has(key(u)) && !/数理|データサイエンス|認定|講座|受賞|研究室|採択|学会/.test(t)).map(([u, t]) => `☆${t.slice(0, 50)} ${decodeURI(u.split("?")[0]).slice(-90)}`);
-  const text = [location.host, o[0], "別サイト " + [...P.hosts].sort((a, b) => b[1] - a[1]).slice(0, 14).map((x) => x.join(":")).join(" "), "登録済み " + [...old].join(" "), "5箇所以上 " + [...per].filter((x) => x[1] > 4).map((x) => `${x[0].slice(-40)}:${x[1]}`).join(" "), ...named.slice(0, 14), ...out, `--弱い${soft.length}`, ...soft.slice(0, more), "--読めない" + bad.length, ...bad.slice(0, 10)];
+  const text = [(R.done ? "" : "★まだ途中。DONEになってから読み直す ") + location.host, o[0] + (R.left || S.skip.length > 0 && S.pdf.length && /対象(\d+)/.exec(S.state)?.[1] > limitOf(R) ? ` ★件数の上限で読んでいないPDF${R.left || ""}` : ""), "別サイト " + [...P.hosts].sort((a, b) => b[1] - a[1]).slice(0, 14).map((x) => x.join(":")).join(" "), "登録済み " + [...old].join(" "), "5箇所以上 " + [...per].filter((x) => x[1] > 4).map((x) => `${x[0].slice(-40)}:${x[1]}`).join(" "), ...named.slice(0, 14), ...out, `--弱い${soft.length}`, ...soft.slice(0, more), "--読めない" + bad.length, ...bad.slice(0, 10)];
   return text.join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
 }
