@@ -61,6 +61,7 @@ export async function readPdf(url, { full = false, pages = null } = {}) {
     try {
       const r = await fetch(url, { signal: AbortSignal.timeout(90000) });
       data = await r.arrayBuffer();
+      if (same) window.__deny = r.status === 403 ? (window.__deny || 0) + 1 : 0; // 403 が続いたら rest() を止める
       if (r.status === 404 || r.status === 403 || new TextDecoder("latin1").decode(data.slice(0, 1024)).includes("%PDF")) break;
     } catch (e) { if (k >= 3 || !same) throw e; }
     if (k >= 3) break;
@@ -325,7 +326,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
   }
   // 読めた頁（ok）と読めなかった頁（bad）を分けて数える。混雑（429・5xx・時間切れ）のときは間隔を空けて2回まで読み直す
   P.ok ??= 0; P.bad ??= []; P.named ??= new Map(); P.hosts ??= new Map();
-  const base = location.hostname.split(".").slice(/\.(ac|or|ed|co|lg)\.jp$/.test(location.hostname) ? -3 : -2).join("."); P.again ??= new Map(); P.width ??= 10;
+  const base = location.hostname.split(".").slice(/\.(ac|or|ed|co|lg)\.jp$/.test(location.hostname) ? -3 : -2).join("."); P.again ??= new Map(); P.width ??= 6;
   while (P.queue.length && P.n < max && Date.now() < end) {
     let busy = 0;
     const retry = (u, why) => { const k = (P.again.get(u) || 0) + 1; P.again.set(u, k); busy++; if (k < (P.ok ? 3 : 6)) { P.n--; Array.prototype.push.call(P.queue, u); } else P.bad.push(`${why} ${u}`); };
@@ -358,7 +359,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
       } catch (e) { retry(u, e.name); }
     }));
     if (busy) { P.width = Math.max(2, Math.floor(P.width / 2)); await sleep(Math.min(15000, 1500 * busy)); }
-    else if (P.width < 10) P.width++;
+    else if (P.width < 6) P.width++;
   }
   const out = [`${P.n}頁を読んだ 残り${P.queue.length} 該当${P.hit.size} PDF${P.files.size}`];
   let weak = 0;
@@ -511,12 +512,13 @@ export async function line(seconds = 5) {
 // go() が名前から便覧・要項などと判断できずに読まなかったPDFを、続けて読む。古い年度のものと、申請書や広報などは除く。
 // 裏で動くので、題名の「追加」の残りが0になってから fresh() で読む。戻り値は、これから読む件数と、除いた件数。
 const UNLIKELY = /サークル|履歴書|申請書|申込|届|様式|アンケート|過去問|問題|解答|合格|受験番号|入札|調達|財務|決算|貸借|損益|チラシ|ポスター|時間割|日程|地図|紀要|論文集|就任|人事|名簿|一覧表|シフト|クリニック|外来|診療|circle|rireki|form\d|shinsei|moushikomi|question|poster|flyer|kakomon|gokaku|(?<!\d)(?:20(?:0\d|1\d|2[0-2])|[HhSs]\d{1,2}(?!\d)|[Rr][1-4](?!\d))|平成|昭和|令和(?:元|[1-4１-４])/;
-export function rest({ no = UNLIKELY, only = null, workers = 4 } = {}) {
+export function rest({ no = UNLIKELY, only = null, workers = 3 } = {}) {
   const R = window.__r, done = new Set(window.__s.pdf.concat(R.extra).filter((x) => !x.startsWith("  [")).map((x) => x.split(" 全")[0].split(" ").pop()));
   const all = [...new Map([...window.__s.links, ...window.__p.files]).entries()].filter(([u]) => !R.tried.has(u) && !done.has(name(u)));
   const list = all.filter(([u, l]) => { const t = l + " " + dec(u.replace(/%(?![0-9A-F]{2})/gi, "%25")).split("/").slice(-2).join("/"); return only ? only.test(t) : !no.test(t); }), n = list.length;
   R.more = n;
   for (let i = 0; i < workers; i++) (async () => { while (list.length) {
+    if (window.__deny >= 10) { R.refused ??= list.length; list.length = 0; R.more = 0; break; }
     const [u, l] = list.shift();
     R.tried.add(u);
     try { R.extra.push(...(await readPdf(u)).map((t, i) => (i ? t : l + " " + t))); } catch (e) { R.extra.push(`${name(u)} 読めない ${e.name}`); }
@@ -581,7 +583,7 @@ export async function strict({ max = 9000, no = /tsecchi|nsecchi|設置の趣旨
     if (!no.test(h)) put("■" + h + " " + x.slice(2, 8).trim(), u, x.replace(/^\s*\[p\d+\] /, ""));
   }
   for (const [p, a] of P.hit) if (!no.test(p)) for (const x of a) put("●" + dec(p).slice(-60), p, x);
-  const top = `${P.refused ? `★403が続き、残り約${P.refused}頁を読まずに中止 ` : ""}${R.done ? "" : "★まだ途中 "}${location.host} 全頁${P.n}（読めた${P.ok}） PDF${R.tried.size + S.pdf.filter((x) => !x.startsWith("  [")).length} 残りPDF${R.more ?? "未"} 条件${out.length}${R.error || ""}`;
+  const top = `${R.refused ? `★PDFの403が続き、残り約${R.refused}件を読まずに中止 ` : ""}${P.refused ? `★403が続き、残り約${P.refused}頁を読まずに中止 ` : ""}${R.done ? "" : "★まだ途中 "}${location.host} 全頁${P.n}（読めた${P.ok}） PDF${R.tried.size + S.pdf.filter((x) => !x.startsWith("  [")).length} 残りPDF${R.more ?? "未"} 条件${out.length}${R.error || ""}`;
   return [top, ...out].join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
 }
 
