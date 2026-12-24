@@ -267,12 +267,12 @@ const RULEX = /(?:生成|A[Il]|GPT|人工知能)[^。]{0,110}(?:禁止|認め(?:
 export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 40, skip = /\/(tag|category|author|page)\// } = {}) {
   const P = (window.__p = window.__p || { seen: new Set(), queue: seeds.map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
   const end = Date.now() + seconds * 1000, host = location.hostname.replace(/^www\./, "");
-  const add = (h) => { h = h.split("#")[0]; const u = new URL(h); if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && !u.search && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { P.seen.add(h); P.queue.push(h); } };
+  const add = (h) => { h = h.split("#")[0]; if (location.protocol === "https:") h = h.replace(/^http:/, "https:"); /* http のままだとブラウザが読み込みを断る */ const u = new URL(h); if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && !u.search && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { P.seen.add(h); P.queue.push(h); } };
   if (!P.map) {
     P.map = true;
     const maps = ["/sitemap.xml", "/sitemap_index.xml", "/wp-sitemap.xml"].map((x) => location.origin + x), read = new Set();
     while (maps.length && read.size < 25) {
-      const m = maps.shift();
+      const m = location.protocol === "https:" ? maps.shift().replace(/^http:/, "https:") : maps.shift();
       if (read.has(m)) continue;
       read.add(m);
       try { const r = await fetch(m); if (r.ok) for (const [, l] of (await r.text()).matchAll(/<loc>\s*(?:<!\[CDATA\[)?([^<\]]+)/g)) /\.xml$/.test(l.trim()) ? maps.push(l.trim()) : add(l.trim()); } catch { /* なければリンクをたどる */ }
@@ -440,4 +440,10 @@ export async function tell(max = 5400, per = 2) {
   const o = await recheck({ seconds: 25, partial: true }), n = {};
   const w = weak({ before: 25, after: 65 }).filter((x) => { const k = x.split("[")[0].slice(0, 40); n[k] = (n[k] || 0) + 1; return n[k] <= per && !/申請書|shinsei/.test(x); });
   return [location.host, ...[o[0], ...o.slice(1).filter((x) => /^[■●]/.test(x)).map((x) => x.slice(0, 260)), o.at(-1).slice(0, 420), `--条件らしくない箇所 ${w.length}`, ...w].join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g)];
+}
+
+// 状態と、利用条件らしい箇所だけを短く返す。読み直しで、前回と違う点だけを確かめるときに使う。
+export async function line(seconds = 5) {
+  const o = await recheck({ seconds, partial: true });
+  return [location.host, o[0], "読めない頁の例 " + (window.__p?.bad || []).slice(0, 3).join(" "), "弱い" + weak().length, ...o.slice(1).filter((x) => /^[■●]/.test(x)).map((x) => x.slice(0, 200))].join("\n").replace(/[?=&]/g, " ").slice(0, 2700).match(/[\s\S]{1,900}/g);
 }
