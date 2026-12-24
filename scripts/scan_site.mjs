@@ -6,7 +6,9 @@ const CDN = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/";
 const LINK = /便覧|履修|要項|要覧|ハンドブック|ガイド|手引|在学|在校|学生の|生成|AI|ChatGPT|シラバス|入試|選抜|入学|規程|規則|レポート|図書館|授業|受験|教育情報|情報公開|情報の公/;
 const FILE = /便覧|履修|要項|要覧|ハンドブック|ガイド|手引|しおり|AI|ChatGPT|シラバス|学則|懲戒|レポート|選抜|入試|試験|課題|risyu|rishu|youkou|yoko|binran|guide|syllabus|handbook|gpt|boshu|bosyu|genai/i;
 const OLD = /20(1\d|2[0-4])年|令和[元1-6]年|平成|評価書|報告書|決算/;
-const HIT = "(?:生成[系型]?A[Il]|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z]))";
+// 検索の前に空白を除くので、英文の「use of AI tools」は「useofAItools」になる。前後が小文字や記号の AI も拾う（OpenAI は除く）
+const EN = "(?<=[a-z.,:;()])(?<![Oo]pen)AI(?=[a-z.,:;()-]|$)";
+const HIT = "(?:生成[系型]?A[Il]|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z])|" + EN + ")";
 // URLの ? 以降には利用者ごとの情報が入りうるので、結果に出さない
 // 英数字だけが29文字ずれて化けるPDFがある（AI が「$,」、ChatGPT が「&KDW*37」になる）ので、元に戻して検索する
 const fix = (s) => s.replace(/&?KDW\*37/g, "ChatGPT").replace(/(生成(?:系|型)?|人工知能\(?|等の|各種)\$,/g, "$1AI").replace(/\$,(?=[をがはにのでも、。やによ技ツ利活])/g, "AI");
@@ -251,7 +253,7 @@ export async function audit({ seeds = ["/"], max = 90, seconds = 40 } = {}) {
 // start() で始めて最大 seconds 秒待ち、終わらなければ report() を続けて呼ぶ。
 const STRICT = /禁止|認め|不正|剽窃|そのまま|指示|明記|明示|同様|控え|ては[ない]|ないこと|可否|留意|注意|可能性があ|慎重|ルール|守[るりっ]|責任|適切|依存|頼[らりっ]|自分の言葉|自らの言葉|許可|相談|引用|推奨|対象と|対象外|使用した|利用した|用いた/;
 // 「AI等が作成したレポート」のように、「生成」の付かない書き方も拾う
-const PLAIN = "(?<![A-Za-z])A[Il](?![A-Za-z])[^。]{0,60}(?:レポート|課題|作成し|作成さ|使用|利用|禁止|提出|許可|不正|剽窃|代筆)|(?:レポート|提出|不正|禁止|剽窃|代筆)[^。]{0,50}(?<![A-Za-z])A[Il](?![A-Za-z])|人工知能[^。]{0,40}(?:レポート|作成し|作成さ|使用|利用|禁止|提出)";
+const PLAIN = "(?<![A-Za-z])A[Il](?![A-Za-z])[^。]{0,60}(?:レポート|課題|作成し|作成さ|使用|利用|禁止|提出|許可|不正|剽窃|代筆|頼)|(?:レポート|提出|不正|禁止|剽窃|代筆)[^。]{0,50}(?<![A-Za-z])A[Il](?![A-Za-z])|" + EN + "|人工知能[^。]{0,40}(?:レポート|作成し|作成さ|使用|利用|禁止|提出)";
 const ANY = "生成[系型]?A[Il]|ChatGPT|チャットGPT|" + PLAIN;
 const wait = async (seconds) => { const end = Date.now() + seconds * 1000; while (Date.now() < end && !/完了/.test(window.__s.state)) await new Promise((r) => setTimeout(r, 500)); };
 export async function start(options = {}, seconds = 38) {
@@ -516,7 +518,7 @@ export async function courses(re, { before = 110, len = 260, mark = /科目名(.
     let c = "";
     for (const p in m) {
       const h = m[p].match(mark); if (h) c = h[1];
-      for (const q of m[p].matchAll(/生成(?:系|型)?A[Il]|(?<![A-Za-z])A[Il](?![A-Za-z])|ChatGPT|翻訳ツール|機械翻訳/g)) {
+      for (const q of m[p].matchAll(new RegExp("生成(?:系|型)?A[Il]|(?<![A-Za-z])A[Il](?![A-Za-z])|ChatGPT|翻訳ツール|機械翻訳|" + EN, "g"))) {
         const a = m[p].slice(Math.max(0, q.index - before), q.index - before + len);
         if (!/禁止|不可|対象外|不正|剽窃|疑|使用|利用し|用い|許可|正しい|明記|認め/.test(a) || out.at(-1).includes(a.slice(before + 5, before + 45))) continue;
         out.push(`p${p}<${c}> ${a}`);
@@ -542,7 +544,7 @@ export async function retry({ seconds = 35 } = {}) {
 }
 
 // 該当箇所が多すぎるときに、利用条件を述べた文だけを返す。まずこれを読み、必要なら fresh() で周りも見る。
-const RULE = new RegExp("(?:" + ANY + "|A[Il]ツール|言語モデル|翻訳ツール|機械翻訳|翻訳アプリ)[^。]{0,90}(?:禁止|禁じ|不可|認め(?:ない|ませ)|不正|剽窃|そのまま|丸写し|明記|明示|ないこと|ないで|せず|許可|頼ら|鵜呑|避け|不合格|減点|失格|対象外|自分の言葉|自ら|指示に|取扱|取り扱|ガイドライン|指針|方針)|(?:禁止|不正|剽窃|丸写し)[^。]{0,60}(?:" + ANY + ")", "g");
+const RULE = new RegExp("(?:" + ANY + "|A[Il]ツール|言語モデル|翻訳ツール|機械翻訳|翻訳アプリ)[^。]{0,90}(?:禁止|禁じ|不可|認め(?:ない|ませ)|不正|剽窃|そのまま|丸写し|明記|明示|ないこと|ないで|せず|許可|頼ら|鵜呑|避け|不合格|減点|失格|対象外|自分の言葉|自ら|指示に|取扱|取り扱|ガイドライン|指針|方針)|(?:禁止|不正|剽窃|丸写し)[^。]{0,60}(?:" + ANY + ")|" + EN + "[^。]{0,140}(?:[Nn]ot|NOT|[Pp]rohibit|[Ff]orbid|[Pp]lagiari|[Pp]ermi|[Aa]llowed|[Cc]heat|[Aa]cknowledg|[Dd]isclos)|(?:[Nn]ot|NOT|[Pp]rohibit|[Ff]orbid|[Pp]lagiari)[^。]{0,80}" + EN, "g");
 export async function strict({ max = 9000, no = /tsecchi|nsecchi|設置の趣旨|認定制度/, before = 90, len = 330 } = {}) {
   const m = (window.__master ??= await fetch(new URL("../data/master.json", import.meta.url)).then((r) => r.json()));
   const key = (u) => { try { const h = new URL(u, location.origin); return h.hostname.replace(/^www\./, "") + decodeURIComponent(h.pathname); } catch { return ""; } };
