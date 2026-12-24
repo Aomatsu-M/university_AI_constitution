@@ -314,7 +314,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
   const end = Date.now() + seconds * 1000, host = location.hostname.replace(/^www\./, "");
   // about/about/about のように、相対リンクの誤りで無限に増えるURLをたどらない
   const loop = (p) => { const a = p.split("/").filter(Boolean); return a.length - new Set(a).size > 1; };
-  const add = (h) => { h = h.split("#")[0]; if (location.protocol === "https:") h = h.replace(/^http:/, "https:"); /* http のままだとブラウザが読み込みを断る */ const u = new URL(h); if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && !u.search && !loop(u.pathname) && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { P.seen.add(h); P.queue.push(h); } };
+  const add = (h) => { h = h.split("#")[0]; if (location.protocol === "https:") h = h.replace(/^http:/, "https:"); /* http のままだとブラウザが読み込みを断る */ const u = new URL(h); if (u.hostname !== location.hostname && u.hostname.replace(/^www\./, "") === host) { u.hostname = location.hostname; h = u.href; } /* www の有無だけが違うURLは、今のサイトにそろえないと読めない */ if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && !u.search && !loop(u.pathname) && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { P.seen.add(h); P.queue.push(h); } };
   if (!P.map) {
     P.map = true;
     const maps = ["/sitemap.xml", "/sitemap_index.xml", "/wp-sitemap.xml"].map((x) => location.origin + x), read = new Set();
