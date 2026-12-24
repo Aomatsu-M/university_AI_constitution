@@ -33,7 +33,17 @@ async function pdfjs() {
 
 export async function readPdf(url, { full = false, pages = null } = {}) {
   const L = await pdfjs();
-  const data = await (await fetch(url)).arrayBuffer();
+  // 混雑すると、PDFの代わりに短いエラーページを返すサイトがある。間隔を空けて取り直す。
+  let data;
+  for (let k = 0; ; k++) {
+    try {
+      const r = await fetch(url, { signal: AbortSignal.timeout(90000) });
+      data = await r.arrayBuffer();
+      if (r.status === 404 || r.status === 403 || new TextDecoder("latin1").decode(data.slice(0, 1024)).includes("%PDF")) break;
+    } catch (e) { if (k >= 3) throw e; }
+    if (k >= 3) break;
+    await new Promise((w) => setTimeout(w, 4000 * 2 ** k));
+  }
   const pdf = await L.getDocument({ data, cMapUrl: CDN + "cmaps/", cMapPacked: true }).promise;
   const short = [], out = [];
   let head = "", all = 0, odd = 0;
