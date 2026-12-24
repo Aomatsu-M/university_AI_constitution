@@ -458,7 +458,7 @@ export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 
         try { R.extra.push(...(await readPdf(u)).map((t, i) => (i ? t : l + " " + t))); } catch (e) { R.extra.push(`${name(u)} 読めない ${e.name}`); }
       } }));
       R.left = rest.filter(([u, l]) => !read.has(u) && !R.tried.has(u) && FILE.test(l + name(u)) && !OLD.test(l)).length;
-      R.wp = await wp();
+      R.wp = await Promise.race([wp(), sleep(40000).then(() => [])]); // 応答のないサイトで止まらないようにする
       R.done = true;
     })().catch((e) => { R.done = true; R.error = String(e); });
   }
