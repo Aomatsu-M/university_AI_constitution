@@ -451,7 +451,7 @@ export async function go({ max = 9000, limit = 200, seconds = 15, no = null, ...
     const P = (window.__p = { seen: new Set(), queue: (rest.seeds || ["/"]).map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
     P.queue.push = function (...a) { return Array.prototype.push.apply(this, a.filter((u) => !no.test(u))); };
   }
-  setInterval(() => { document.title = (window.__r?.done ? "DONE " : "") + (window.__p ? `${window.__p.n}/${window.__p.queue.length}` : ""); }, 3000);
+  setInterval(() => { document.title = window.__r?.more ? `追加 残り${window.__r.more}` : (window.__r?.more === 0 ? "追加DONE " : window.__r?.done ? "DONE " : "") + (window.__p ? `${window.__p.n}/${window.__p.queue.length}` : ""); }, 3000);
   return (await recheck({ max, limit, seconds, ...rest }))[0];
 }
 export async function tell(max = 5400, per = 2) {
@@ -468,6 +468,23 @@ export async function line(seconds = 5) {
 
 // 確認済みの大学の検索し直しで使う。data/master.json に登録済みの資料は名前だけにし、ほかの該当箇所を返す。
 // 別のサイト（入試用など）と、名前に AI とあるリンクも示す。条件らしくない箇所は more 件まで示し、残りは件数を出す。
+// go() が名前から便覧・要項などと判断できずに読まなかったPDFを、続けて読む。古い年度のものと、申請書や広報などは除く。
+// 裏で動くので、題名の「追加」の残りが0になってから fresh() で読む。戻り値は、これから読む件数と、除いた件数。
+const UNLIKELY = /サークル|履歴書|申請書|申込|届|様式|アンケート|過去問|問題|解答|合格|受験番号|入札|調達|財務|決算|貸借|損益|チラシ|ポスター|時間割|日程|地図|紀要|論文集|就任|人事|名簿|一覧表|シフト|クリニック|外来|診療|circle|rireki|form\d|shinsei|moushikomi|question|poster|flyer|kakomon|gokaku|(?<!\d)(?:20(?:0\d|1\d|2[0-2])|[HhSs]\d{1,2}(?!\d)|[Rr][1-4](?!\d))|平成|昭和|令和(?:元|[1-4１-４])/;
+export function rest({ no = UNLIKELY, only = null, workers = 4 } = {}) {
+  const R = window.__r, done = new Set(window.__s.pdf.concat(R.extra).filter((x) => !x.startsWith("  [")).map((x) => x.split(" 全")[0].split(" ").pop()));
+  const all = [...new Map([...window.__s.links, ...window.__p.files]).entries()].filter(([u]) => !R.tried.has(u) && !done.has(name(u)));
+  const list = all.filter(([u, l]) => { const t = l + " " + decodeURI(u.replace(/%(?![0-9A-F]{2})/gi, "%25")).split("/").slice(-2).join("/"); return only ? only.test(t) : !no.test(t); }), n = list.length;
+  R.more = n;
+  for (let i = 0; i < workers; i++) (async () => { while (list.length) {
+    const [u, l] = list.shift();
+    R.tried.add(u);
+    try { R.extra.push(...(await readPdf(u)).map((t, i) => (i ? t : l + " " + t))); } catch (e) { R.extra.push(`${name(u)} 読めない ${e.name}`); }
+    R.more--; 
+  } })();
+  return [`これから読む${n} 除いた${all.length - n}`];
+}
+
 const limitOf = (R) => R.limit || 200;
 export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = {}) {
   const o = await recheck({ seconds, partial: true });
