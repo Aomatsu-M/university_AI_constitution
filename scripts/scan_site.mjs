@@ -197,7 +197,7 @@ export async function audit({ seeds = ["/"], max = 90, seconds = 40 } = {}) {
 
 // 学生便覧・要項・シラバスのPDFまで読み、利用条件らしい箇所だけを短く返す。
 // start() で始めて最大 seconds 秒待ち、終わらなければ report() を続けて呼ぶ。
-const STRICT = /禁止|認め|不正|剽窃|そのまま|指示|明記|同様|控え|ては[ない]|ないこと|可否|留意|注意|可能性があ/;
+const STRICT = /禁止|認め|不正|剽窃|そのまま|指示|明記|明示|同様|控え|ては[ない]|ないこと|可否|留意|注意|可能性があ|慎重|ルール|守[るりっ]|責任|適切|依存|頼[らりっ]|自分の言葉|自らの言葉|許可|相談|引用|推奨/;
 const wait = async (seconds) => { const end = Date.now() + seconds * 1000; while (Date.now() < end && !/完了/.test(window.__s.state)) await new Promise((r) => setTimeout(r, 500)); };
 export async function start(options = {}, seconds = 38) {
   scan({ max: 70, limit: 34, ...options });
@@ -206,7 +206,7 @@ export async function start(options = {}, seconds = 38) {
 }
 export async function report(seconds = 38) {
   await wait(seconds);
-  const S = window.__s, out = [S.state], unread = [], done = [];
+  const S = window.__s, out = [S.state], unread = [], done = [], rest = [];
   const cut = (x) => { const i = x.search(/生成[系型]?A[Il]|ChatGPT/); return i < 0 ? "" : x.slice(0, 8) + x.slice(Math.max(8, i - 70), i + 170); };
   const seen = new Set();
   for (const x of S.html) { const c = cut(x); if (STRICT.test(c) && !seen.has(c.slice(-60)) && seen.add(c.slice(-60)) && seen.size < 8) out.push(`頁 ${x.slice(0, x.indexOf("]") + 1)} ${c.slice(8)}`); }
@@ -221,9 +221,12 @@ export async function report(seconds = 38) {
       continue;
     }
     const c = cut(x);
-    if (c && STRICT.test(c) && k < 8) { if (!k++) out.push("■" + head.slice(0, 90)); out.push(c); }
+    if (!c) continue;
+    // 上限を超えた分と、条件に合わなかった言及も、件数か短い抜粋で必ず知らせる
+    if (STRICT.test(c) && k < 8) { if (!k++) out.push("■" + head.slice(0, 90)); out.push(c); }
+    else rest.push(`${head.slice(0, 14)}${c.slice(0, 8).trim()} ${c.slice(58, 118)}`);
   }
-  return [...out, "--読めない頁が多い", ...unread.slice(0, 14), "--読んだPDF " + done.join("/").slice(0, 700)];
+  return [...out, `--ほかの言及 ${rest.length}件`, ...rest.slice(0, 25), "--読めない頁が多い", ...unread.slice(0, 14), "--読んだPDF " + done.join("/").slice(0, 700)];
 }
 
 const AI = /生成[系型]?A[Il]|ChatGPT|チャットGPT/g;
