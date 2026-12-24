@@ -213,7 +213,7 @@ export async function report(seconds = 38) {
   const S = window.__s, out = [S.state], unread = [], done = [], rest = [];
   const cut = (x) => { const i = x.search(new RegExp(ANY)); return i < 0 ? "" : x.slice(0, 8) + x.slice(Math.max(8, i - 70), i + 170); };
   const seen = new Set();
-  for (const x of S.html) { const c = cut(x); if (STRICT.test(c) && !seen.has(c.slice(-60)) && seen.add(c.slice(-60)) && seen.size < 8) out.push(`頁 ${x.slice(0, x.indexOf("]") + 1)} ${c.slice(8)}`); }
+  for (const x of S.html) { const c = cut(x); if (RULEX.test(c) && !seen.has(c.slice(-60)) && seen.add(c.slice(-60)) && seen.size < 8) out.push(`頁 ${x.slice(0, x.indexOf("]") + 1)} ${c.slice(8)}`); }
   for (const x of S.outside.filter((x) => /生成|ChatGPT|便覧|手引|要項|履修/.test(x)).slice(0, 6)) out.push("外 " + x.slice(0, 120));
   let head = "", k = 0;
   for (const x of S.pdf) {
@@ -227,10 +227,10 @@ export async function report(seconds = 38) {
     const c = cut(x);
     if (!c) continue;
     // 上限を超えた分と、条件に合わなかった言及も、件数か短い抜粋で必ず知らせる
-    if (STRICT.test(c) && k < 8) { if (!k++) out.push("■" + head.slice(0, 90)); out.push(c); }
+    if (RULEX.test(c) && k < 8) { if (!k++) out.push("■" + head.slice(0, 90)); out.push(c); }
     else rest.push(`${head.slice(0, 14)}${c.slice(0, 8).trim()} ${c.slice(58, 118)}`);
   }
-  return [...out, `--ほかの言及 ${rest.length}件`, ...rest.slice(0, 25), "--読めない頁が多い", ...unread.slice(0, 14), "--読んだPDF " + done.join("/").slice(0, 700)];
+  return [...out, `--ほかの言及 ${rest.length}件`, ...rest.slice(0, 14), "--読めない頁が多い", ...unread.slice(0, 14), "--読んだPDF " + done.join("/").slice(0, 700)];
 }
 
 const AI = new RegExp(ANY, "g");
@@ -238,6 +238,7 @@ const near = (t, before = 90, after = 230) => [...t.matchAll(AI)].map((m) => t.s
 
 // リンクの名前で絞らず、サイト内のHTMLページをすべて読む。sitemap.xml があれば使う。
 // 生成AIに触れるページだけを、利用条件らしいものから順に返す。
+const RULEX = /(?:生成|A[Il]|GPT|人工知能)[^。]{0,110}(?:禁止|認め(?:ない|ませ|られ)|不正|剽窃|そのまま|指示に|指示を|明記|明示|対象と(?:は|し|なら)|対象外|許可|不可|控え|言葉で|自ら|責任|ルール|慎重|ガイドライン|指針|方針|取扱|取り扱|(?:利用|使用|活用)に(?:つい|関す|あた|当た)|留意|注意|依存|頼[らりっ])|(?:禁止|不正|剽窃|代筆|許可)[^。]{0,60}(?:生成|A[Il]|GPT|人工知能)/;
 export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 40, skip = /\/(tag|category|author|page)\// } = {}) {
   const P = (window.__p = window.__p || { seen: new Set(), queue: seeds.map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
   const end = Date.now() + seconds * 1000, host = location.hostname.replace(/^www\./, "");
@@ -272,9 +273,10 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
     }));
   }
   const out = [`${P.n}頁を読んだ 残り${P.queue.length} 該当${P.hit.size} PDF${P.files.size}`];
+  let weak = 0;
   const used = new Set();
-  const rows = [...P.hit].map(([p, h]) => { const best = h.find((x) => STRICT.test(x)) || h[0]; return [STRICT.test(best) ? 0 : 1, p, best]; }).sort((a, b) => a[0] - b[0]);
-  for (const [k, p, t] of rows) { if (used.has(t.slice(60, 120))) continue; used.add(t.slice(60, 120)); if (out.length < 16) out.push(`${k ? "・" : "■"}${decodeURI(p)} ${k ? t.slice(50, 170) : t}`); }
+  const rows = [...P.hit].map(([p, h]) => { const best = h.find((x) => RULEX.test(x)) || h[0]; return [RULEX.test(best) ? 0 : 1, p, best]; }).sort((a, b) => a[0] - b[0]);
+  for (const [k, p, t] of rows) { if (used.has(t.slice(60, 120))) continue; used.add(t.slice(60, 120)); if (k ? weak++ < 6 : out.length < 22) out.push(`${k ? "・" : "■"}${decodeURI(p)} ${k ? t.slice(70, 140) : t.slice(40, 270)}`); }
   for (const [u, l] of P.files) if (/生成|(?<![A-Za-z])AI|GPT/i.test(l + decodeURI(u).split("/").pop())) out.push(`AI文書 ${l} ${decodeURI(u)}`);
   return out;
 }
