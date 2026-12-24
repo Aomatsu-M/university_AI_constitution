@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "batches": [
     {
       "id": "01",
@@ -101,7 +101,7 @@
   ],
   "nextBatch": {
     "id": "08",
-    "name": "東京（1）国公立。その前に、本文確認済みの大学の検索し直しを続ける（次は東北北部）",
+    "name": "東京（1）国公立。その前に、本文確認済みの大学の検索し直しを続ける（次は東北南部）",
     "prefectures": [
       "東京都"
     ]
@@ -787,10 +787,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "hirosaki-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": "2026年7月23日に案内された学生用・教職員用は学内限定。公開された2023年方針とは分ける。",
+      "followUp": "2026年7月23日に案内された学生用・教職員用は学内限定。公開された2023年方針とは分ける。2026年12月24日に、サイト内の9,001頁とPDF2,434件を検索し直した。入試（739頁）と教育学部（330頁）のサイトも検索した。ほかの学部のサイトは未確認。",
       "scopes": [
         "学内"
       ]
@@ -803,12 +803,14 @@
       "sector": "公立",
       "aliases": [],
       "domain": "nebuta.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の1,425頁とPDF3,475件を検索し直した。",
       "scopes": [
-        "学内"
+        "学内",
+        "授業限定",
+        "公募限定"
       ]
     },
     {
@@ -819,10 +821,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "auhw.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "入試のみ",
-      "followUp": "学内向け資料は未確認。",
+      "followUp": "学内向け資料は見つからない。2026年12月24日に、サイト内の3,850頁とPDF2,433件を検索し直した。",
       "scopes": [
         "入試"
       ]
@@ -835,10 +837,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "aomori-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の2,931頁とPDF981件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -851,10 +853,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "aomoricgu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の約525頁と主なPDFを検索し直した。応答が遅いため、教員紹介と古いお知らせが中心の約500頁は残した。",
       "scopes": [
         "学内"
       ]
@@ -867,10 +869,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "shibata.ac.jp",
-      "checkedOn": "2026-12-24",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "授業限定",
-      "followUp": "令和8年度の学生便覧と募集要項、1〜4年次のシラバスを検索し、倫理学のほかに利用条件の記載はない。全学の方針を再調査。",
+      "followUp": "全学の方針は見つからない。2026年12月24日に、サイト内の374頁とPDF215件を検索し直した。令和8年度の学生便覧と募集要項、1〜4年次のシラバスを含み、倫理学のほかに利用条件の記載はない。",
       "scopes": [
         "授業限定"
       ]
@@ -897,10 +899,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hi-tech.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の1,589頁とPDF692件を検索し直した。要項の一部は、開くためのパスワードがある。",
       "scopes": [
         "学内"
       ]
@@ -929,10 +931,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "hirosakiuhw.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の827頁とPDF339件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -945,10 +947,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "iwate-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の4,435頁とPDF2,773件を検索し直した。理工、教育、農の各学部と図書館のサイト（計約3,350頁）も検索した。",
       "scopes": [
         "学内"
       ]
@@ -961,10 +963,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "iwate-pu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の1,557頁を検索し直した。2027年度の推薦、社会人、総合政策学部の編入の要項は、個別に確認した。サイトの設定で検索スクリプトを使えないため、ほかのPDF約2,170件は未確認。",
       "scopes": [
         "学内",
         "授業限定",
@@ -979,10 +981,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "iwate-med.ac.jp",
-      "checkedOn": "2026-12-24",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": "2027年度の募集要項は別のサイト（imu-admission.jp）にある。キャンパスライフガイド2026は画像の頁が多い。どちらも未確認。",
+      "followUp": "2026年12月24日に、サイト内の1,016頁とPDF2,503件を検索し直した。入試のサイト（405頁とPDF310件）も検索した。附属病院のサイトは対象外とした。",
       "scopes": [
         "学内",
         "授業限定"
@@ -1031,10 +1033,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "morioka-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の1,278頁とPDF379件を検索し直した。図書館のサイトは、設定で検索スクリプトを使えないため未確認。",
       "scopes": [
         "学内"
       ]
@@ -1047,10 +1049,10 @@
       "sector": "国立",
       "aliases": [],
       "domain": "akita-u.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の約6,100頁とPDF約2,200件を検索し直した。医学、理工、情報データ科学の各学部のサイト（計約3,770頁）も検索した。教育文化学部の令和9年度の要項2件は画像の頁で、サイトに接続できなくなったため未確認。",
       "scopes": [
         "学内"
       ]
@@ -1063,10 +1065,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "akita-pu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "授業・公募限定",
-      "followUp": "全学に共通する方針は未確認。科目や公募の条件を全学に適用しない。",
+      "followUp": "全学に共通する方針は見つからない。2026年12月24日に、サイト内の9,003頁とPDF1,569件を検索し直した。検索システムの中のシラバスは未確認。科目や公募の条件を全学に適用しない。",
       "scopes": [
         "公募限定",
         "授業限定"
@@ -1080,10 +1082,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "akibi.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "学内",
-      "followUp": null,
+      "followUp": "2026年12月24日に、サイト内の762頁とPDF350件を検索し直した。",
       "scopes": [
         "学内"
       ]
@@ -1096,10 +1098,10 @@
       "sector": "公立",
       "aliases": [],
       "domain": "web.aiu.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "status": "入試・投稿限定",
-      "followUp": "授業・学修全般に適用される指針は未確認。入試と学術誌の規定を分ける。",
+      "followUp": "授業・学修全般に適用される指針は見つからない。2026年12月24日に、大学のサイトの主な205頁と、入試のサイトの104頁、2027年度の要項3件（文字認識）を検索し直した。続けて読むと拒否されるため、残りの頁（英語のお知らせなど）は未確認。",
       "scopes": [
         "入試",
         "投稿限定"
@@ -4496,12 +4498,12 @@
       "kind": "学生向け指針",
       "audience": "学生",
       "title": "青森公立大学における生成AIの利用に関する基本的な考え方と指針",
-      "dateLabel": null,
-      "documentDate": null,
-      "year": null,
+      "dateLabel": "2026-04-01",
+      "documentDate": "2026-04-01",
+      "year": 2026,
       "academicYear": null,
       "summary": "使用場面、AIの種類や版、得られた内容を報告する。独力で取り組む指定のある試験・最終レポート・卒論では使えない。",
-      "note": "利用を許された場合も、生成物を自作と偽ると不正行為になる。2026年度学生便覧にも収録。",
+      "note": "利用を許された場合も、生成物を自作と偽ると不正行為になる。2026年度学生便覧にも収録。日付は、教育研究審議会などに出された学長名の案による。",
       "tags": [
         "授業",
         "教員の指示",
@@ -4516,7 +4518,7 @@
         "TN-D02-S1",
         "TN-D02-S2"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
       "readScope": "記録なし"
     },
@@ -4678,12 +4680,12 @@
       "kind": "ガイドライン",
       "audience": "学生",
       "title": "在学生の皆様へ「生成AI利用ガイドライン」",
-      "dateLabel": null,
-      "documentDate": null,
-      "year": null,
+      "dateLabel": "2026-07-27",
+      "documentDate": "2026-07-27",
+      "year": 2026,
       "academicYear": null,
-      "summary": "使う前に担当・指導教員へ確認する。発表資料や卒論などに出力をそのまま使うことは不可。",
-      "note": "「学修における留意事項」第3・4・8項。利用した事実や該当箇所の明記が必要な場合がある。",
+      "summary": "使う前に、授業ごとの可否を担当・指導教員へ確認する。発表資料、レポート、卒論などに出力をそのまま使うことは不可。",
+      "note": "一律の禁止や許可ではなく、場面に応じて判断する。使った事実と箇所の明記を求められる場合がある。日付は大学のお知らせによる。",
       "tags": [
         "授業",
         "事前確認",
@@ -4696,9 +4698,9 @@
       "sourceIds": [
         "TN-D08-S1"
       ],
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-25",
       "batch": "02",
-      "readScope": "記録なし"
+      "readScope": "全文"
     },
     {
       "id": "TN-D09",
@@ -14607,6 +14609,92 @@
       "checkedOn": "2026-12-24",
       "batch": "01",
       "readScope": "全文"
+    },
+    {
+      "id": "TN-D25",
+      "universityIds": [
+        "TN-U02"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "経営戦略論IIの履修者",
+      "title": "2026年度 2年次春学期シラバス「経営戦略論II」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "課題レポートの大半がウェブサイトや生成AIの内容の写しになっている場合は、大幅に減点する。",
+      "note": "授業時間内に書く小テスト形式のレポートが対象。引用の出典がない場合や、ほかの学生と同じ記述が目立つ場合も減点する。記載はPDFの80頁。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "評価",
+        "引用・出典明示"
+      ],
+      "sourceIds": [
+        "TN-D25-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "02",
+      "readScope": "全文"
+    },
+    {
+      "id": "TN-D26",
+      "universityIds": [
+        "TN-U02"
+      ],
+      "scope": "公募限定",
+      "kind": "コンテスト応募要項",
+      "audience": "学部生・大学院生",
+      "title": "第8回 青森公立大学図書館ポップコンテスト 応募要項",
+      "dateLabel": "2026年開催",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "文章生成AIと画像生成AIのどちらも使えない。応募用紙で、使っていないことを確認する。",
+      "note": "募集期間は2026年7月14日から9月30日まで。パソコンやアプリで作る場合は、使ったソフト名を申告する。",
+      "tags": [
+        "コンテスト",
+        "作品",
+        "著作権",
+        "利用申告"
+      ],
+      "sourceIds": [
+        "TN-D26-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "02",
+      "readScope": "全文"
+    },
+    {
+      "id": "TN-D27",
+      "universityIds": [
+        "TN-U13"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "歯学部1・2年次の履修者",
+      "title": "2026年度 教育要項 歯学部「生理学I」「生理学II」事前学修",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "学習の補助として使うことは構わない。回答を鵜呑みにせず、教科書や信頼できる学術的な根拠と照らし合わせ、依存しすぎないように求める。",
+      "note": "第1学年ではPDFの76頁、第2学年では104頁。",
+      "tags": [
+        "授業",
+        "学習支援",
+        "情報検証",
+        "出典確認"
+      ],
+      "sourceIds": [
+        "TN-D27-S1",
+        "TN-D27-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "02",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -17483,6 +17571,30 @@
       "role": "関連情報",
       "url": "https://www.seisadohto.ac.jp/library/policy/",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "TN-D25-S1",
+      "role": "本文掲載先",
+      "url": "https://www.nebuta.ac.jp/wp-content/uploads/2026/03/3dd9b7075690a437ec1b4198890868f1.pdf#page=80",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TN-D26-S1",
+      "role": "本文掲載先",
+      "url": "https://www.nebuta.ac.jp/wp-content/uploads/2026/07/19.pdf#page=1",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TN-D27-S1",
+      "role": "本文掲載先",
+      "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/11/ea62d4d3376997a092fd06cabed2a40a.pdf#page=76",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TN-D27-S2",
+      "role": "関連情報",
+      "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/11/a80adf1886ffdc6e4b97b0cb13d69818.pdf#page=104",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -17837,6 +17949,17 @@
       "reason": "公開場所不明",
       "attempt": "サイト内の約9,000頁とAI・DX推進室のページを検索し、Web検索でも探したが、本文は見つからない。",
       "lastTriedOn": "2026-12-24"
+    },
+    {
+      "id": "TN-L08",
+      "universityId": "TN-U11",
+      "title": "岩手大学業務に係る生成AIシステム利活用要項",
+      "status": "令和7年度の事業報告書（PDFの16頁）に、業務に係る部分を定めて学内に周知した旨の記載。本文は未確認。",
+      "evidenceUrl": "https://www.iwate-u.ac.jp/upload/R7jigyou.pdf#page=16",
+      "checkedOn": "2026-12-25",
+      "reason": "公開場所不明",
+      "attempt": "大学のサイト（4,435頁とPDF2,773件）、図書館、3学部のサイトを検索したが、本文は見つからない。",
+      "lastTriedOn": "2026-12-25"
     }
   ],
   "previousVersions": [

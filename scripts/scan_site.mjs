@@ -42,6 +42,16 @@ export function sleep(ms) {
   } catch { return new Promise((r) => setTimeout(r, ms)); }
 }
 
+// 応答が止まりやすいサイトでは、go({ pace: 1500 }) のようにして、読み込みの間隔を空ける
+let gap = 0, next = 0;
+async function get(u, ms) {
+  if (gap) { const now = Date.now(); next = Math.max(now, next) + gap; await sleep(next - now); }
+  return fetch(u, { signal: AbortSignal.timeout(ms) });
+}
+
+// リンクの基準になるURL。転送された先のURLと、<base href> の指定に合わせる
+const root = (doc, r, u) => { const at = r.url || u; try { return new URL(doc.querySelector("base[href]")?.getAttribute("href") || at, at).href; } catch { return at; } };
+
 let lib;
 async function pdfjs() {
   if (lib) return lib;
@@ -60,7 +70,7 @@ export async function readPdf(url, { full = false, pages = null } = {}) {
   let data;
   for (let k = 0; ; k++) {
     try {
-      const r = await fetch(url, { signal: AbortSignal.timeout(same ? 90000 : 10000) });
+      const r = same ? await get(url, 90000) : await fetch(url, { signal: AbortSignal.timeout(10000) });
       data = await r.arrayBuffer();
       if (same) window.__deny = r.status === 403 ? (window.__deny || 0) + 1 : 0; // 403 が続いたら rest() を止める
       if (r.status === 404 || r.status === 403 || new TextDecoder("latin1").decode(data.slice(0, 1024)).includes("%PDF")) break;
@@ -152,7 +162,7 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
     n += batch.length;
     await Promise.all(batch.map(async ([u, depth]) => {
       try {
-        const r = await fetch(u, { signal: AbortSignal.timeout(12000) });
+        const r = await get(u, 12000);
         const type = r.headers.get("content-type") || "";
         if (r.ok && /pdf/.test(type)) { files.set(u, labels.get(u) || ""); return; }
         if (!r.ok || !/html/.test(type)) return void err++;
@@ -160,9 +170,10 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
         for (const m of norm(doc.body.textContent).matchAll(/.{0,120}(?:生成[系型]?AI|ChatGPT).{0,200}/g)) S.html.push(`[${new URL(u).pathname}] ` + m[0]);
         for (const m of norm(doc.body.textContent).matchAll(new RegExp(`.{0,60}(?:${PLAIN}).{0,150}`, "g"))) if (!/生成/.test(m[0])) S.html.push(`[${new URL(u).pathname}] ` + m[0]);
+        const from = root(doc, r, u);
         for (const a of doc.querySelectorAll("a[href]")) {
           let h;
-          try { h = new URL(a.getAttribute("href"), u); } catch { continue; }
+          try { h = new URL(a.getAttribute("href"), from); } catch { continue; }
           h.hash = "";
           if (!/^http/.test(h.protocol)) continue;
           const label = norm(a.textContent).slice(0, 40);
@@ -337,7 +348,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
       P.n++;
       try {
         if (/\.pdf$/i.test(u)) { P.files.set(u, P.files.get(u) || ""); P.ok++; return; }
-        const r = await fetch(u, { signal: AbortSignal.timeout(20000) });
+        const r = await get(u, 20000);
         if (r.status === 429 || r.status >= 500) return void retry(u, r.status);
         // 403 が20回続いたら、サイトが自動の読み込みを断っているとみて止める
         if (r.status === 403) { P.bad.push(`403 ${u}`); if ((P.deny = (P.deny || 0) + 1) >= 20 && !P.refused) { P.refused = P.queue.length + 1; P.queue.length = 0; } return; }
@@ -349,13 +360,15 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
         const h = near(norm(doc.body.textContent));
         if (h.length) P.hit.set(new URL(u).pathname, h);
+        const from = root(doc, r, u);
         for (const a of doc.querySelectorAll("a[href]")) {
-          let x; try { x = new URL(a.getAttribute("href"), u); } catch { continue; }
+          let x; try { x = new URL(a.getAttribute("href"), from); } catch { continue; }
           // 開いたあとに本文が出るページは検索できないので、リンクの名前に AI とあるものを控える。同じ大学の別のサイトも数える
           const t = norm(a.textContent).slice(0, 80);
           if (/生成|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z])/.test(t) && !P.named.has(x.href)) P.named.set(x.href, t);
           if (/^http/.test(x.protocol) && x.hostname.replace(/^www\./, "") !== host && x.hostname.endsWith(base)) P.hosts.set(x.hostname, (P.hosts.get(x.hostname) || 0) + 1);
           if (/\.pdf$/i.test(x.pathname)) P.files.set(x.origin + x.pathname, norm(a.textContent).slice(0, 40));
+          else if (/^http/.test(x.protocol) && /\.pdf(&|$)/i.test(x.search)) P.files.set(x.href.split("#")[0], norm(a.textContent).slice(0, 40)); // download.php?f=xxx.pdf の形
           else if (/^http/.test(x.protocol)) { if (/download|file|attach/i.test(x.pathname)) (P.label ??= new Map()).set(x.href, t.slice(0, 40)); add(x.href); }
         }
       } catch (e) { retry(u, e.name); }
@@ -484,9 +497,16 @@ export function weak({ before = 45, after = 90 } = {}) {
   return out;
 }
 
+// 裏のタブは、しばらくすると Chrome に止められる。使っている印（Web Locks）を付けて、止まりにくくする
+export const awake = () => { if (!window.__awake && navigator.locks) { window.__awake = true; navigator.locks.request("scan", () => new Promise(() => {})); } };
+
 // 大きなサイトを最後まで検索するときに使う。複数のタブで go() を始めておき、タブの題名で進み具合を見る。
 // 題名が DONE になったら tell() で結果を読む。no に合うURL（病院や診療科など）は読まない。
-export async function go({ max = 9000, limit = 200, seconds = 15, no = null, ...others } = {}) {
+export async function go({ max = 9000, limit = 200, seconds = 15, no = null, pace = 0, ...others } = {}) {
+  awake();
+  gap = pace;
+  // タブが勝手に再読み込みされることがあるので、2分ごとに途中の結果を預ける。消えたときは load() で続きから読む
+  setInterval(() => { try { if (window.__s?.links && window.__p) save(); } catch { /* 大きすぎて預けられないときは、そのまま続ける */ } }, 120000);
   if (no) {
     const P = (window.__p = { seen: new Set(), queue: (others.seeds || ["/"]).map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
     P.queue.push = function (...a) { return Array.prototype.push.apply(this, a.filter((u) => !no.test(u))); };
@@ -594,16 +614,18 @@ export async function strict({ max = 9000, no = /tsecchi|nsecchi|設置の趣旨
 export function save() {
   const S = window.__s, P = window.__p, R = window.__r, bad = new Set([...S.pdf, ...R.extra].filter((x) => /読めない/.test(x) && !x.startsWith("  [")).map((x) => x.split(" 読めない")[0].split(" ").pop()));
   const keep = (L) => L.filter((x) => x.startsWith("  [") ? /生成|A[Il]|GPT|翻訳/.test(x) : !/読めない/.test(x));
-  sessionStorage.setItem("scan", JSON.stringify({ state: S.state, links: S.links, pdf: keep(S.pdf), extra: keep(R.extra), tried: [...R.tried].filter((u) => !bad.has(name(u))), files: [...P.files], hit: [...P.hit], named: [...P.named], hosts: [...P.hosts], n: P.n, ok: P.ok }));
+  sessionStorage.setItem("scan", JSON.stringify({ state: S.state, links: S.links, pdf: keep(S.pdf), extra: keep(R.extra), tried: [...R.tried].filter((u) => !bad.has(name(u))), files: [...P.files], hit: [...P.hit], named: [...P.named], hosts: [...P.hosts], n: P.n, ok: P.ok, queue: P.queue.slice(0, 20000), seen: [...P.seen] }));
   return `${R.tried.size}件を預けた（読めなかった${bad.size}件は読み直す）`;
 }
-export function load() {
+export function load({ max = 9000, pace = 0, ...others } = {}) {
+  gap = pace; awake();
   const d = JSON.parse(sessionStorage.getItem("scan"));
   window.__s = { state: d.state, html: [], outside: [], skip: [], links: d.links, pdf: d.pdf };
-  window.__p = { seen: new Set(), queue: [], map: true, n: d.n, ok: d.ok, bad: [], files: new Map(d.files), hit: new Map(d.hit), named: new Map(d.named), hosts: new Map(d.hosts) };
-  window.__r = { done: true, wp: [], extra: d.extra, tried: new Set(d.tried), limit: 1e9, job: Promise.resolve() };
-  setInterval(() => { document.title = window.__r.more ? `追加 残り${window.__r.more}` : `ALLDONE ${d.n}`; }, 3000);
-  return rest();
+  window.__p = { seen: new Set(d.seen || []), queue: d.queue || [], map: true, n: d.n, ok: d.ok, bad: [], files: new Map(d.files), hit: new Map(d.hit), named: new Map(d.named), hosts: new Map(d.hosts) };
+  const R = (window.__r = { done: !d.queue?.length, wp: [], extra: d.extra, tried: new Set(d.tried), limit: 1e9, job: null }), P = window.__p;
+  setInterval(() => { document.title = R.more ? `追加 残り${R.more}` : `${R.more === 0 ? "ALLDONE " : ""}${P.n}/${P.queue.length}`; }, 3000);
+  R.job = (async () => { while (P.queue.length && P.n < max) await pages({ max, seconds: 8, ...others }); R.done = true; rest(); })();
+  return [`${d.n}頁から続ける 残り${P.queue.length} 読んだPDF${R.tried.size}`];
 }
 
 const limitOf = (R) => R.limit || 200;
