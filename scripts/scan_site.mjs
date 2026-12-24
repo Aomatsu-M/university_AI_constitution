@@ -108,6 +108,7 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
   const want = (u, l) => (only ? only.test(l + name(u)) : FILE.test(l + name(u)) && !OLD.test(l));
   const list = [...new Set([...extra.map((e) => new URL(e, location.origin).href), ...[...files].filter(([u, l]) => want(u, l)).map(([u]) => u)])];
   const run = list.slice(0, limit);
+  S.links = [...files];
   S.skip = [...files].filter(([u]) => !run.includes(u)).map(([u, l]) => `${l} ${name(u)}`);
   const top = `ページ${n} 未巡回${queue.length} 失敗${err} PDF${files.size} 対象${list.length}`;
   let k = 0;
@@ -121,3 +122,33 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
 }
 
 export const show = (skip = 0) => [window.__s.state, ...window.__s.html.slice(0, 25), "--外部", ...window.__s.outside.slice(0, 25), "--PDF", ...window.__s.pdf, "--未読のPDF", ...window.__s.skip.slice(0, skip)];
+
+// 利用条件らしい箇所だけを短く返す。該当のないPDFは名前だけを並べる。検索できなかった頁も示す。
+export function brief(len = 330) {
+  const S = window.__s, out = [S.state], none = [], check = [];
+  const RULE = /利用|使用|活用|認め|禁止|不正|剽窃|転記|作成|指示/;
+  const cut = (x) => {
+    const m = x.match(/^\s*(\[[^\]]*\])?\s*([\s\S]*)$/), t = m[2];
+    const at = Math.max(0, t.search(new RegExp(HIT)) - 40);
+    return `  ${m[1] || ""} ` + t.slice(at, at + len);
+  };
+  const seen = new Set();
+  for (const h of S.html) { const c = cut(h); if (RULE.test(c) && !seen.has(c) && seen.add(c) && seen.size < 14) out.push(c); }
+  out.push("--外部", ...S.outside.filter((x) => /生成|AI|ChatGPT|便覧|手引|要項|履修/.test(x)).slice(0, 12).map((x) => x.slice(0, 150)), "--PDF");
+  let head = "", hits = [];
+  const flush = () => {
+    if (!head) return;
+    const m = head.match(/全\d+頁 文字なし=(\S+)( 【文字化け】)?/);
+    if (!m || m[1] !== "0" || m[2]) check.push(head.slice(0, 90));
+    if (hits.length) out.push(head.slice(0, 110), ...hits.slice(0, 4)); else none.push(head.split(" 全")[0].slice(-60));
+  };
+  for (const x of S.pdf) {
+    if (x.startsWith("  [")) { const c = cut(x); if (/生成|ChatGPT/.test(c) && RULE.test(c) && !/\.{8}|·{8}/.test(c)) hits.push(c); }
+    else { flush(); head = x; hits = []; }
+  }
+  flush();
+  return [...out, "--該当なし " + none.join(" / "), "--文字を読めない頁あり", ...check];
+}
+
+// 名前に word を含むPDFのURLを返す。
+export const urls = (word) => (window.__s.links || []).filter(([u, l]) => (l + decodeURI(u)).includes(word)).map(([u, l]) => `${l} ${new URL(u).pathname}`);
