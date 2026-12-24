@@ -225,3 +225,79 @@ export async function report(seconds = 38) {
   }
   return [...out, "--読めない頁が多い", ...unread.slice(0, 14), "--読んだPDF " + done.join("/").slice(0, 700)];
 }
+
+const AI = /生成[系型]?A[Il]|ChatGPT|チャットGPT/g;
+const near = (t, before = 90, after = 230) => [...t.matchAll(AI)].map((m) => t.slice(Math.max(0, m.index - before), m.index + after)).filter((x, i, a) => !i || !a[i - 1].includes(x.slice(before, before + 40)));
+
+// リンクの名前で絞らず、サイト内のHTMLページをすべて読む。sitemap.xml があれば使う。
+// 生成AIに触れるページだけを、利用条件らしいものから順に返す。
+export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 40, skip = /\/(tag|category|author|page)\// } = {}) {
+  const P = (window.__p = window.__p || { seen: new Set(), queue: seeds.map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
+  const end = Date.now() + seconds * 1000, host = location.hostname.replace(/^www\./, "");
+  const add = (h) => { h = h.split("#")[0]; const u = new URL(h); if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && !u.search && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { P.seen.add(h); P.queue.push(h); } };
+  if (!P.map) {
+    P.map = true;
+    const maps = ["/sitemap.xml", "/sitemap_index.xml", "/wp-sitemap.xml"].map((x) => location.origin + x), read = new Set();
+    while (maps.length && read.size < 25) {
+      const m = maps.shift();
+      if (read.has(m)) continue;
+      read.add(m);
+      try { const r = await fetch(m); if (r.ok) for (const [, l] of (await r.text()).matchAll(/<loc>\s*(?:<!\[CDATA\[)?([^<\]]+)/g)) /\.xml$/.test(l.trim()) ? maps.push(l.trim()) : add(l.trim()); } catch { /* なければリンクをたどる */ }
+    }
+  }
+  while (P.queue.length && P.n < max && Date.now() < end) {
+    await Promise.all(P.queue.splice(0, 10).map(async (u) => {
+      P.n++;
+      try {
+        if (/\.pdf$/i.test(u)) { P.files.set(u, P.files.get(u) || ""); return; }
+        const r = await fetch(u, { signal: AbortSignal.timeout(12000) });
+        if (!r.ok || !/html/.test(r.headers.get("content-type") || "")) return;
+        const doc = new DOMParser().parseFromString(await r.text(), "text/html");
+        doc.querySelectorAll("script,style").forEach((e) => e.remove());
+        const h = near(norm(doc.body.textContent));
+        if (h.length) P.hit.set(new URL(u).pathname, h);
+        for (const a of doc.querySelectorAll("a[href]")) {
+          let x; try { x = new URL(a.getAttribute("href"), u); } catch { continue; }
+          if (/\.pdf$/i.test(x.pathname)) P.files.set(x.origin + x.pathname, norm(a.textContent).slice(0, 40));
+          else if (/^http/.test(x.protocol)) add(x.href);
+        }
+      } catch { /* 読めないページは飛ばす */ }
+    }));
+  }
+  const out = [`${P.n}頁を読んだ 残り${P.queue.length} 該当${P.hit.size} PDF${P.files.size}`];
+  const used = new Set();
+  const rows = [...P.hit].map(([p, h]) => { const best = h.find((x) => STRICT.test(x)) || h[0]; return [STRICT.test(best) ? 0 : 1, p, best]; }).sort((a, b) => a[0] - b[0]);
+  for (const [k, p, t] of rows) { if (used.has(t.slice(60, 120))) continue; used.add(t.slice(60, 120)); if (out.length < 16) out.push(`${k ? "・" : "■"}${decodeURI(p)} ${k ? t.slice(50, 170) : t}`); }
+  for (const [u, l] of P.files) if (/生成|(?<![A-Za-z])AI|GPT/i.test(l + decodeURI(u).split("/").pop())) out.push(`AI文書 ${l} ${decodeURI(u)}`);
+  return out;
+}
+
+// 電子ブックの本文を検索する。対応するのは、Wisebook（頁ごとの text.json）と、data/txtsearch.txt か pdf/ を持つもの。
+export async function readBook(url = location.href) {
+  const base = new URL(url, location.href), dir = base.origin + base.pathname.replace(/[^/]*$/, "");
+  const html = await (await fetch(dir + (base.pathname.split("/").pop() || ""))).text();
+  const got = async (u) => { try { const r = await fetch(u); return r.ok && !/html/.test(r.headers.get("content-type") || "") ? r : null; } catch { return null; } };
+  const txt = await got(dir + "data/txtsearch.txt");
+  if (txt) { const t = (await txt.text()).split("\n"); return [`txtsearch ${t.length}行 ${t.join("").length}字`, ...t.flatMap((x, i) => near(norm(x), 200, 500).map((h) => `  [${i + 1}行] ${h}`))]; }
+  for (const id of new Set([...html.matchAll(/data\/(\d+)\//g)].map((m) => m[1]).concat(dir.split("/").filter((x) => /^\d+$/.test(x)))))
+    for (const b of [`${dir}data/${id}/`, base.origin + `/vars/v2store/${dir.split("/").slice(-3, -2)[0]}/${id}/stream/`]) {
+      const r = await got(b + "book.json");
+      if (!r) continue;
+      const book = await r.json(), out = [], image = [];
+      let all = 0;
+      for (let s = 1; s <= book.pages; s += 8) await Promise.all(Array.from({ length: 8 }, async (_, k) => {
+        const p = s + k;
+        if (p > book.pages) return;
+        const f = await got(`${b}${p}/text.json`), v = [];
+        if (f) (function walk(x) { if (typeof x === "string") v.push(x); else if (x && typeof x === "object") Object.values(x).forEach(walk); })(await f.json());
+        const t = norm(v.join(""));
+        all += t.length;
+        if (t.length < 40) image.push(p); // 画像だけの頁は文字認識が必要
+        for (const h of near(t, 200, 500)) out.push(`  [p${p}] ${h}`);
+      }));
+      return [`${book.title} 全${book.pages}頁 ${all}字 文字なし=${image.length > 12 ? image.length + "頁" : image.join(",") || "0"}`, ...out];
+    }
+  const tail = dir.split("/").slice(-2, -1)[0].replace(/-?20\d\d$/, "");
+  for (const n of new Set([tail, tail.replace(/-admission$/, ""), "guideline", "youkou", "binran", "book"])) { const u = `${dir}pdf/${n}.pdf`; if ((await fetch(u, { method: "HEAD" })).ok) return readPdf(u); }
+  return ["対応していない形式"];
+}
