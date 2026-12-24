@@ -104,7 +104,9 @@ export async function ocrPdf(url, { pages = null, width = 1500, workers = 2 } = 
   const L = await pdfjs();
   const pdf = await L.getDocument({ data: await (await fetch(url)).arrayBuffer(), cMapUrl: CDN + "cmaps/", cMapPacked: true }).promise;
   const T = (await import("https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.esm.min.js")).default;
-  const list = pages || Array.from({ length: pdf.numPages }, (_, i) => i + 1);
+  let list = Array.isArray(pages) ? pages : Array.from({ length: pdf.numPages }, (_, i) => i + 1);
+  // pages: "blank" のときは、文字の入っていない頁だけを読む
+  if (pages === "blank") { const none = []; for (const i of list) { const g = await pdf.getPage(i), t = norm((await g.getTextContent()).items.map((x) => x.str).join("")); if (t.length < 30) none.push(i); g.cleanup(); } list = none; }
   const rest = [...list];
   await Promise.all(Array.from({ length: workers }, async () => {
     const w = await T.createWorker("jpn");
