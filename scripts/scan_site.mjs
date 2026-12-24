@@ -409,6 +409,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
         const from = root(doc, r, u);
         for (const a of doc.querySelectorAll("a[href]")) {
           let x; try { x = new URL(a.getAttribute("href"), from); } catch { continue; }
+          if (/^http/.test(x.protocol) && x.pathname.includes("//") && !/https?:/i.test(x.pathname)) x.pathname = x.pathname.replace(/\/{2,}/g, "/"); // 相対リンクの書き方のせいで // が増え続け、同じ頁を何度も読むのを防ぐ
           // 開いたあとに本文が出るページは検索できないので、リンクの名前に AI とあるものを控える。同じ大学の別のサイトも数える
           const t = norm(a.textContent).slice(0, 80);
           if (/生成|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z])/.test(t) && !P.named.has(x.href)) P.named.set(x.href, t);
