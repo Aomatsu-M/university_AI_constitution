@@ -505,6 +505,7 @@ export const awake = () => { if (!window.__awake && navigator.locks) { window.__
 export async function go({ max = 9000, limit = 200, seconds = 15, no = null, pace = 0, ...others } = {}) {
   awake();
   gap = pace;
+  others.seeds = [...new Set([...(others.seeds || ["/"]), location.pathname])]; // 「/」が別の頁へ移るだけの場合があるので、今開いている頁からもたどる
   // タブが勝手に再読み込みされることがあるので、2分ごとに途中の結果を預ける。消えたときは load() で続きから読む
   setInterval(() => { try { if (window.__s?.links && window.__p) save(); } catch { /* 大きすぎて預けられないときは、そのまま続ける */ } }, 120000);
   if (no) {
