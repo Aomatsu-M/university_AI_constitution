@@ -310,3 +310,47 @@ export async function readBook(url = location.href) {
   for (const n of new Set([tail, tail.replace(/-admission$/, ""), "guideline", "youkou", "binran", "book"])) { const u = `${dir}pdf/${n}.pdf`; if ((await fetch(u, { method: "HEAD" })).ok) return readPdf(u); }
   return ["対応していない形式"];
 }
+
+// 未発見の大学の再検索。便覧などのPDFとサイト内の全ページを並行して調べ、利用条件らしい箇所だけを短く返す。
+// 1回目の呼び出しで始まり、「完了」と出るまで同じ引数で呼び続ける。
+const NOISE = /教育プログラム|認定制度|研究室|研究テーマ|研究課題|入門講座|公開講座|オープンキャンパス|採択|共同研究|データサイエンス|設立|受賞|学会|講演/;
+const HARD = /禁止|剽窃|不正|レポート|出願書類|志望理由|自己推薦|小論文|卒業論文|学位論文|成績評価|ガイドライン|指針|方針|取扱|取り扱/;
+export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 80, seconds = 40, skip } = {}) {
+  const end = Date.now() + seconds * 1000;
+  const R = (window.__r = window.__r || { done: false, extra: [], tried: new Set() });
+  if (!R.job) {
+    R.job = (async () => {
+      const a = scan({ seeds, max: 90, limit, under });
+      while (Date.now() < R.stop || !R.stop) { await pages({ seeds, under, max, seconds: 8, ...(skip ? { skip } : {}) }); if (!window.__p.queue.length || window.__p.n >= max) break; }
+      await a;
+      // 全ページの巡回で新しく見つかった便覧・要項なども読む
+      const read = new Set((window.__s.links || []).map(([u]) => u.split("?")[0]));
+      for (const [u, l] of window.__p.files) {
+        if (R.tried.size >= limit) break;
+        if (read.has(u) || R.tried.has(u) || !FILE.test(l + name(u)) || OLD.test(l) || /過去問|解答|結果|報告|広報|だより/.test(l + name(u))) continue;
+        R.tried.add(u);
+        try { R.extra.push(...(await readPdf(u)).map((t, i) => (i ? t : l + " " + t))); } catch (e) { R.extra.push(`${name(u)} 読めない ${e.name}`); }
+      }
+      R.done = true;
+    })().catch((e) => { R.done = true; R.error = String(e); });
+  }
+  while (!R.done && Date.now() < end) await new Promise((r) => setTimeout(r, 400));
+  const S = window.__s, P = window.__p;
+  const out = [`${R.done ? "完了" : "途中"} ${S.state} ／ 全頁${P?.n} 残り${P?.queue.length} 追加PDF${R.tried.size}${R.error || ""}`];
+  if (!R.done) return out;
+  const cut = (x) => { const i = x.search(new RegExp(ANY)); return i < 0 ? "" : x.slice(Math.max(0, i - 60), i + 150); };
+  const good = (c) => RULEX.test(c) && (!NOISE.test(c) || HARD.test(c));
+  let head = "", k = 0, weak = 0; const bad = [], seen = new Set();
+  for (const x of [...S.pdf, ...R.extra]) {
+    if (!x.startsWith("  [")) { head = x; k = 0; if (/読めない|文字化け|文字なし=\d+頁/.test(x)) bad.push(x.replace(/ 全(\d+)頁 文字なし=(\S+).*/, " $1頁中$2").slice(0, 70)); continue; }
+    const c = cut(x); if (!c) continue;
+    if (!good(c)) { weak++; continue; }
+    if (seen.has(c.slice(40, 90))) continue; seen.add(c.slice(40, 90));
+    if (k++ < 4) out.push(`■${head.split(" 全")[0].slice(-60)} ${x.slice(2, 9)} ${c}`);
+  }
+  let m = 0;
+  for (const [p, h] of P.hit) { const c = h.map(cut).find(good); if (c && !seen.has(c.slice(40, 90)) && m++ < 9) { seen.add(c.slice(40, 90)); out.push(`●${decodeURI(p)} ${c}`); } }
+  for (const [u, l] of P.files) if (/生成|(?<![A-Za-z])AI|GPT/i.test(l + decodeURI(u).split("/").pop()) && !/数理|データサイエンス|認定/.test(l)) out.push(`文書 ${l} ${decodeURI(u)}`.slice(0, 160));
+  for (const x of S.outside.filter((x) => /生成|ChatGPT|便覧|手引|要項|履修/.test(x)).slice(0, 5)) out.push("外 " + x.slice(0, 110));
+  return [...out, `弱い言及${weak} 読めない: ${bad.slice(0, 12).join(" / ")}`];
+}
