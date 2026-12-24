@@ -311,6 +311,25 @@ export async function readBook(url = location.href) {
   return ["対応していない形式"];
 }
 
+// WordPressのサイトは、サイト側の検索機能で全ページを調べられる。巡回が終わらない大きいサイトで使う。
+export async function wp() {
+  const out = [];
+  let api = "";
+  for (const u of [location.href, location.origin + "/"]) {
+    try { const m = (await (await fetch(u)).text()).match(/https?:\/\/[^"'<>\s]+?\/wp-json\//); if (m) { api = m[0].replace(/^https?:\/\/[^/]+/, location.origin); break; } } catch { /* 次を試す */ }
+  }
+  if (!api) return ["サイト内検索なし"];
+  for (const q of ["生成AI", "生成系AI", "ChatGPT"]) {
+    try {
+      const r = await fetch(`${api}wp/v2/search?per_page=50&search=${encodeURIComponent(q)}`);
+      const j = r.ok ? await r.json() : [];
+      out.push(`サイト内検索「${q}」${r.ok ? j.length + "件" : r.status}`);
+      for (const x of j) { const line = `  ${x.title.slice(0, 60)} ${decodeURI(x.url.split("?")[0])}`; if (!out.includes(line) && out.length < 40) out.push(line); }
+    } catch (e) { out.push(q + " " + e.name); }
+  }
+  return out;
+}
+
 // 未発見の大学の再検索。便覧などのPDFとサイト内の全ページを並行して調べ、利用条件らしい箇所だけを短く返す。
 // 1回目の呼び出しで始まり、「完了」と出るまで同じ引数で呼び続ける。
 const NOISE = /教育プログラム|認定制度|研究室|研究テーマ|研究課題|入門講座|公開講座|オープンキャンパス|採択|共同研究|データサイエンス|設立|受賞|学会|講演/;
@@ -333,6 +352,7 @@ export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 
         R.tried.add(u);
         try { R.extra.push(...(await readPdf(u)).map((t, i) => (i ? t : l + " " + t))); } catch (e) { R.extra.push(`${name(u)} 読めない ${e.name}`); }
       } }));
+      R.wp = await wp();
       R.done = true;
     })().catch((e) => { R.done = true; R.error = String(e); });
   }
@@ -340,6 +360,7 @@ export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 
   const S = window.__s, P = window.__p;
   const out = [`${R.done ? "完了" : "途中"} ${S.state} ／ 全頁${P?.n} 残り${P?.queue.length} 追加PDF${R.tried.size}${R.error || ""}`];
   if (!R.done && !partial) return out;
+  out.push(...(R.wp || (await wp())).slice(0, 14));
   const cut = (x) => { const i = x.search(new RegExp(ANY)); return i < 0 ? "" : x.slice(Math.max(0, i - 60), i + 150); };
   const good = (c) => RULEX.test(c) && (!NOISE.test(c) || HARD.test(c));
   let head = "", k = 0, weak = 0; const bad = [], seen = new Set();
