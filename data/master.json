@@ -86,11 +86,22 @@
         "https://www.mext.go.jp/b_menu/link/1401818.htm",
         "https://search.keinet.ne.jp/search/pref_search?pref=12"
       ]
+    },
+    {
+      "id": "07",
+      "name": "神奈川",
+      "prefectures": [
+        "神奈川県"
+      ],
+      "rosterUrls": [
+        "https://www.mext.go.jp/b_menu/link/1401818.htm",
+        "https://search.keinet.ne.jp/search/pref_search?pref=14"
+      ]
     }
   ],
   "nextBatch": {
     "id": "07",
-    "name": "神奈川",
+    "name": "神奈川（残りの私立大学）",
     "prefectures": [
       "神奈川県"
     ]
@@ -639,10 +650,10 @@
       "sector": "私立",
       "aliases": [],
       "domain": "do-bunkyodai.ac.jp",
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-24",
       "batch": "01",
       "status": "公開資料未発見",
-      "followUp": "教職員の研修記録や授業内容の紹介は対象外。",
+      "followUp": "学則、履修規程、試験の不正行為の取扱い、懲戒の規程を検索し、利用条件の記載はない。2026年度の学部の学生便覧（176頁）は文字化けするため、文字認識で確認した。入試ガイドは画像のため未確認。",
       "scopes": []
     },
     {
@@ -3023,6 +3034,255 @@
         "学内",
         "入試"
       ]
+    },
+    {
+      "id": "KN-U01",
+      "name": "横浜国立大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "ynu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "学内・入試",
+      "followUp": "学部の2027年度の要項は、すべて全ページを検索した。大学院は学府ごとのサイトに要項があり、都市イノベーション学府の2026年10月入学までの要項には、学部と同じ注意がある。ほかの学府と2027年度の要項、シラバスを再調査。",
+      "scopes": [
+        "学内",
+        "入試"
+      ]
+    },
+    {
+      "id": "KN-U02",
+      "name": "横浜市立大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "yokohama-cu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "学内",
+      "followUp": "2027年度の要項（総合型、一般、医学部、留学生など）に、利用条件の記載がない。シラバスと大学院の要項を再調査。",
+      "scopes": [
+        "学内",
+        "授業限定"
+      ]
+    },
+    {
+      "id": "KN-U03",
+      "name": "神奈川県立保健福祉大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "kuhs.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "公開資料未発見",
+      "followUp": "2027年度の要項、学則、履修規程、懲戒規程、研究科の便覧を検索し、利用条件の記載がない。学部の学生便覧（77頁）は文字化けするため、文字認識で確認した。シラバスを再調査。",
+      "scopes": []
+    },
+    {
+      "id": "KN-U04",
+      "name": "川崎市立看護大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "kawasaki-cn.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "公開資料未発見",
+      "followUp": "2026年度のシラバス、学則、2027年度の募集要項を検索し、利用条件の記載がない。学生便覧は公開ページが見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KN-U05",
+      "name": "麻布大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "azabu-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "学内",
+      "followUp": "2027年度の入学試験要項は、資料請求のページで扱っていて、公開ページが見つからない。シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KN-U06",
+      "name": "神奈川大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kanagawa-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "学内",
+      "followUp": "2027年度の要項（学部の各選抜、編入学、大学院）と、2026年度の学修の手引きに、利用条件の記載がない。指定校、附属校、スポーツの要項はパスワードがあり、確認していない。学部別の履修要覧とシラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KN-U07",
+      "name": "神奈川工科大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kait.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "学内",
+      "followUp": "募集要項は資料請求で配布していて、公開ページが見つからない。学生向けの詳しい情報は学内向けのサイトにある。シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KN-U08",
+      "name": "神奈川歯科大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kdu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "入試のみ",
+      "followUp": "短期大学部と大学院は別のサイトにある。大学院の要項を再調査。",
+      "scopes": [
+        "入試"
+      ]
+    },
+    {
+      "id": "KN-U09",
+      "name": "鎌倉女子大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kamakura-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "公開資料未発見",
+      "followUp": "2027年度の学生募集要項、専攻科と大学院の要項、学則、公開されているシラバスを検索し、利用条件の記載がない。画像の入試ガイドは文字認識で確認した。学生便覧は公開ページが見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KN-U10",
+      "name": "関東学院大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kanto-gakuin.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "学内",
+      "followUp": "2027年度の学部の各選抜と大学院の要項、2026年度の履修規程（12学部と大学院）に、利用条件の記載がない。教員のコラムは対象外。シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KN-U11",
+      "name": "グローバルBiz専門職大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "gpu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "公開資料未発見",
+      "followUp": "学生募集要項、編入学試験の要項、オンライン入試のマニュアルを検索し、利用条件の記載がない。学生便覧とシラバスは公開ページが見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KN-U12",
+      "name": "相模女子大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "sagami-wu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "学内",
+      "followUp": "2027年度の総合型・学校推薦型、編入学、大学院の要項に、利用条件の記載がない。一般選抜の要項は開けず、指定校の編入学の要項はパスワードがある。シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KN-U13",
+      "name": "松蔭大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "shoin-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "公開資料未発見",
+      "followUp": "2027年度の入学者選抜要項（大学・大学院）を検索し、利用条件の記載がない。学生便覧とシラバスは公開ページが見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KN-U14",
+      "name": "湘南医療大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "sums.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "学内",
+      "followUp": "2027年度の学生募集要項、編入学・転入学、大学院の要項に、利用条件の記載がない。2026年度の学生便覧と、学部・大学院のシラバスにも記載がない。画像の頁は未確認。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KN-U15",
+      "name": "湘南鎌倉医療大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "sku.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "入試のみ",
+      "followUp": "2027年度の入学試験要項に、利用条件の記載がない。学生便覧とシラバスは公開ページが見つからない。",
+      "scopes": [
+        "入試"
+      ]
+    },
+    {
+      "id": "KN-U16",
+      "name": "湘南工科大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "shonan-it.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "status": "学内・入試",
+      "followUp": "学内推薦、附属高校、大学院の一部の要項はパスワードがあり、確認していない。シラバスを再調査。",
+      "scopes": [
+        "学内",
+        "入試"
+      ]
     }
   ],
   "documents": [
@@ -4198,7 +4458,7 @@
       "year": 2026,
       "academicYear": 2026,
       "summary": "一律に禁止も推奨もしない。レポート・卒業論文・試験は自分で考えて作成する。授業での可否は教員の指示に従い、出力は自分の責任で確かめる。",
-      "note": "社会福祉学部・社会福祉学研究科の履修の手引き、PDFの13頁。機密性の高い情報や著名人の顔などの入力も禁じる。ほかの3学部の2026年度版は未確認で、2025年度のソフトウェア情報学部の手引きには同じ抜粋がある。",
+      "note": "4学部の2026年度の履修の手引きに、同じ抜粋がある。掲載URLは社会福祉学部・社会福祉学研究科のもので、PDFの13頁。機密性の高い情報や著名人の顔などの入力も禁じる。ガイドラインの全文は未確認。",
       "tags": [
         "授業",
         "教員の指示",
@@ -10524,6 +10784,1207 @@
       "checkedOn": "2026-12-24",
       "batch": "04",
       "readScope": "一部"
+    },
+    {
+      "id": "KN-D01",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "学内",
+      "kind": "全学通知",
+      "audience": "学生",
+      "title": "ChatGPTをはじめとする生成AIの利用について",
+      "dateLabel": "2023-06-15",
+      "documentDate": "2023-06-15",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "課題やレポート、研究論文では、担当教員や指導教員が示した範囲を必ず守る。出力をそのまま自分の成果や創作として使わない。",
+      "note": "教育担当と研究・情報担当の副学長の連名。学生ハンドブックのサイトからも案内している。関連ページは英語版。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "研究",
+        "丸写し",
+        "教員の指示",
+        "不正行為",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D01-S1",
+        "KN-D01-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D02",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "学内",
+      "kind": "図書館の利用案内",
+      "audience": "学生・教職員",
+      "title": "電子リソース利用上の注意事項",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "電子ジャーナルや電子ブックの内容を、生成AIの学習に使わない。契約で禁じている出版社がある。",
+      "note": "図書館のページの記載。生成AIや機械翻訳のサービスに論文などをアップロードすると、契約違反や著作権の侵害になる可能性があると注意する。日付は確認できていない。",
+      "tags": [
+        "研究",
+        "論文",
+        "翻訳",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KN-D02-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D03",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "入試での取扱い",
+      "audience": "志願者",
+      "title": "ChatGPTをはじめとする生成AIの利用について（受験生向け）",
+      "dateLabel": "2023-06-19",
+      "documentDate": "2023-06-19",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "留学生には、各国や地域の方針、法令も踏まえるよう求める。利用を禁じる記載はない。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D03-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D04",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "入学者選抜要項",
+      "audience": "志願者",
+      "title": "2027年度 入学者選抜要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。教育学部の自己推薦書と課題レポートは、自分で考えて手書きする。指導者や生成AIなどが作った文章を、一部でも使うことを禁じる。",
+      "note": "大学全体の注意はPDFの2頁、教育学部の総合型選抜の条件は38頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報",
+        "自己アピール書",
+        "レポート"
+      ],
+      "sourceIds": [
+        "KN-D04-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D05",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "一般選抜",
+      "audience": "志願者",
+      "title": "2027年度 一般選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。教育学部の自己推薦書では、生成AIなどが作った文章を一部でも使うことを禁じる。",
+      "note": "大学全体の注意はPDFの3頁、教育学部の自己推薦書の様式は77頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報",
+        "自己アピール書"
+      ],
+      "sourceIds": [
+        "KN-D05-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D06",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "教育学部の志願者",
+      "title": "2027年度 教育学部 総合型選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "自己推薦書と、高大接続活動に関する課題レポートは、自分で考えて手書きする。指導者や生成AIなどが作った文章を、一部でも使うことを禁じる。",
+      "note": "条件はPDFの10〜11頁。34頁に大学全体の注意もある。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報",
+        "自己アピール書",
+        "レポート"
+      ],
+      "sourceIds": [
+        "KN-D06-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D07",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "経済学部の志願者",
+      "title": "2027年度 経済学部 総合型選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの25頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D07-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D08",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "理工学部の志願者",
+      "title": "2027年度 理工学部 総合型選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの28頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D08-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D09",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "都市科学部の志願者",
+      "title": "2027年度 都市科学部 総合型選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの61頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D09-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D10",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜",
+      "audience": "経営学部の志願者",
+      "title": "2027年度 経営学部 学校推薦型選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの26頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D10-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D11",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜",
+      "audience": "理工学部の志願者",
+      "title": "2027年度 理工学部 学校推薦型選抜（一般枠）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの26頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D11-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D12",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜",
+      "audience": "理工学部の志願者",
+      "title": "2027年度 理工学部 学校推薦型選抜（女子枠）学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの23頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D12-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D13",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "帰国生徒選抜",
+      "audience": "経営学部の志願者",
+      "title": "2027年度 経営学部 帰国生徒選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの28頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D13-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D14",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "帰国生徒選抜",
+      "audience": "都市科学部の志願者",
+      "title": "2027年度 都市科学部 帰国生徒選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの42頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D14-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D15",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜",
+      "audience": "経済学部の志願者",
+      "title": "2027年度 経済学部 外国学校出身者選抜 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの25頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D15-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D16",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "編入学",
+      "audience": "経済学部の編入学志願者",
+      "title": "2027年度 経済学部 第3年次編入学試験 募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの22頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D16-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D17",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "編入学",
+      "audience": "理工学部の編入学志願者",
+      "title": "2027年度 理工学部 編入学試験 募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの22頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D17-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D18",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "編入学",
+      "audience": "都市科学部の編入学志願者",
+      "title": "2027年度 都市科学部 編入学試験 学生募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの45頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D18-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D19",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "経済学部の外国人留学生",
+      "title": "2027年度 経済学部 YGEP（外国人留学生）募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの20頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D19-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D20",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "経営学部の外国人留学生",
+      "title": "2027年度 経営学部 YGEP（外国人留学生）募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの28頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D20-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D21",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "理工学部の外国人留学生",
+      "title": "2027年度 理工学部 YGEP-N1（渡日入試）募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの26頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D21-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D22",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "都市科学部の外国人留学生",
+      "title": "2027年度 都市科学部 YGEP-N1（渡日入試）募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの42頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D22-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D23",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "理工学部の外国人留学生",
+      "title": "2027年度 理工学部 YGEP-N1（渡日前入試）募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの22頁。大学の受験生向けの通知と同じ内容。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D23-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D24",
+      "universityIds": [
+        "KN-U01"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "都市科学部 ソクラテスプログラムの志願者",
+      "title": "2027年度 都市科学部 YOKOHAMA Socrates Program 募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類などは、入学者受入れの方針を確かめ、自分の責任で十分に考えて作る。生成AIには、情報の流出や誤りの危険があると注意する。",
+      "note": "記載はPDFの18頁。大学の受験生向けの通知と同じ内容。要項は英語で、関連ページは大学による参考の和訳。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D24-S1",
+        "KN-D24-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D25",
+      "universityIds": [
+        "KN-U02"
+      ],
+      "scope": "学内",
+      "kind": "学長通知",
+      "audience": "学生",
+      "title": "学修における生成系AIの利用について",
+      "dateLabel": "2025-09-22",
+      "documentDate": "2025-09-22",
+      "year": 2025,
+      "academicYear": null,
+      "summary": "利用そのものは制限しない。文法やスペルの確認を除き、提出物の一部に使った場合は、例文にならって開示するか引用として示す。AIが作った文章は、学生自身が作成したものとはいえない。",
+      "note": "授業によっては制限や禁止があり、担当教員の指示に従う。引用を明記しないと、剽窃や盗用とみなされることがある。開示の例文と、APA方式の引用の例がある。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "卒論・学位論文",
+        "利用申告",
+        "引用・出典明示",
+        "文法確認",
+        "教員の指示",
+        "不正行為",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D25-S1",
+        "KN-D25-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D26",
+      "universityIds": [
+        "KN-U02"
+      ],
+      "scope": "学内",
+      "kind": "履修ガイド",
+      "audience": "学生",
+      "title": "総合履修ガイド2026「学修における生成系AIの利用について」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "利用そのものは制限しない。使うときの条件は、学長の通知（2025年9月22日）に従う。",
+      "note": "記載はPDFの32頁。最新の指針を大学のサイトで確かめるよう求める。",
+      "tags": [
+        "授業",
+        "レポート"
+      ],
+      "sourceIds": [
+        "KN-D26-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D27",
+      "universityIds": [
+        "KN-U02"
+      ],
+      "scope": "授業限定",
+      "kind": "入学前課題",
+      "audience": "理学部の入学予定者",
+      "title": "2027年度 理学部 入学前の学習課題「課題図書レポート」",
+      "dateLabel": "2026年12月",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2027,
+      "summary": "課題図書のレポートを書くときに、生成AIを使うことを禁じる。",
+      "note": "特別選抜などの合格者が対象。記載はPDFの10頁。同じ時期の国際教養、国際商、データサイエンスの各学部と看護学科の課題には、この記載がない。",
+      "tags": [
+        "レポート"
+      ],
+      "sourceIds": [
+        "KN-D27-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D28",
+      "universityIds": [
+        "KN-U05"
+      ],
+      "scope": "学内",
+      "kind": "学長通知",
+      "audience": "学生・教職員",
+      "title": "麻布大学における生成系AIの利用について",
+      "dateLabel": "2024-05-14",
+      "documentDate": "2024-05-14",
+      "year": 2024,
+      "academicYear": null,
+      "summary": "活用を勧めたうえで、出力を事実として扱わず、最終的な判断は自分で下すよう求める。レポートや学位論文では、考えることをやめるために使わない。",
+      "note": "6つの心構えとして示す。個人情報などのデータは、決してアップロードしない。教育・研究での具体的な留意事項は、学内に向けて別に知らせるとしている。",
+      "tags": [
+        "レポート",
+        "卒論・学位論文",
+        "学習支援",
+        "研究",
+        "業務",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D28-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D29",
+      "universityIds": [
+        "KN-U06"
+      ],
+      "scope": "学内",
+      "kind": "学生向け注意事項",
+      "audience": "学生",
+      "title": "ChatGPT等の生成系AIの使用に関する留意事項",
+      "dateLabel": "2023-05-10",
+      "documentDate": "2023-05-10",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "AIで得た内容をそのまま課題に提出した場合は、成績評価の対象としない。内容は文献などで必ず検証し、課題に使うときは出典を明示する。",
+      "note": "機密情報や個人情報の入力を禁じる。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "評価",
+        "引用・出典明示",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D29-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D30",
+      "universityIds": [
+        "KN-U07"
+      ],
+      "scope": "学内",
+      "kind": "学生向け通知",
+      "audience": "学生",
+      "title": "ChatGPT等の生成系AIの学習での利用について",
+      "dateLabel": "2023-05-08",
+      "documentDate": "2023-05-08",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "授業での学習や課題の回答に使えるかは、担当教員の指示に従う。技術に頼りすぎず、自分で考え、自分の言葉で述べることを求める。",
+      "note": "副学長・教務主任の名前で出している。",
+      "tags": [
+        "授業",
+        "レポート",
+        "教員の指示",
+        "学習支援"
+      ],
+      "sourceIds": [
+        "KN-D30-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D31",
+      "universityIds": [
+        "KN-U08"
+      ],
+      "scope": "入試",
+      "kind": "入試要項",
+      "audience": "歯学部の志願者",
+      "title": "2027年度 歯学部 入学試験要項「大学入学者選抜における生成AIの取り扱いについて」",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "質問票、課題文、志望理由書での利用を、一律には禁じない。入学者受入れの方針を参照し、自分の責任で十分に考えたものを提出する。",
+      "note": "記載はPDFの36頁。全54頁のほとんどが画像のため、文字認識で確認した。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書"
+      ],
+      "sourceIds": [
+        "KN-D31-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D32",
+      "universityIds": [
+        "KN-U10"
+      ],
+      "scope": "学内",
+      "kind": "学長通知",
+      "audience": "学部生・大学院生",
+      "title": "生成系AIの利活用について",
+      "dateLabel": "2023-05-17",
+      "documentDate": "2023-05-17",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "知的活動を助ける道具として使い方に習熟し、倫理や法律、社会の問題を意識して適切に使うよう求める。",
+      "note": "学長名の短い文書。レポートや試験での具体的な条件は示していない。",
+      "tags": [
+        "学習支援"
+      ],
+      "sourceIds": [
+        "KN-D32-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D33",
+      "universityIds": [
+        "KN-U12"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "生成AIの利用に関する学生向けガイドライン",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "レポートでの適切な利用は認めるが、授業によっては禁止や制限がある。AIの出力が実質的な主体となり、学生が清書しただけの成果物は、不正行為とみなす場合がある。",
+      "note": "先に自分で考え、出力を予測してから質問することを勧める。教員は、AIの種類や使った箇所の明記や、口頭での説明を求めることがある。学生自身の思考の過程が見える文章を高く評価する。就職活動での使い方の注意もある。日付の記載はない。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "不正行為",
+        "教員の指示",
+        "利用申告",
+        "口頭試問",
+        "評価",
+        "学習過程",
+        "学習支援",
+        "アイデア出し",
+        "翻訳",
+        "要約",
+        "校正",
+        "プログラミング",
+        "就職活動",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D33-S1",
+        "KN-D33-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D34",
+      "universityIds": [
+        "KN-U14"
+      ],
+      "scope": "学内",
+      "kind": "全学方針",
+      "audience": "学生",
+      "title": "本学における生成AIの利用に関する取り組みについて",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "講義、実習、研究での課題レポートや学位論文の作成に、生成AIを使うことを禁じる。使った場合は、履修規程に定める不正行為とみなすことがある。担当教員の許可があれば例外となる場合がある。",
+      "note": "自分で考え、判断する力が妨げられ、公正な成績評価ができなくなることを理由に挙げる。日付の記載はない。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "研究",
+        "不正行為",
+        "教員の指示",
+        "評価"
+      ],
+      "sourceIds": [
+        "KN-D34-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D35",
+      "universityIds": [
+        "KN-U15"
+      ],
+      "scope": "入試",
+      "kind": "入試での取扱い",
+      "audience": "志願者",
+      "title": "本学入試における生成AIの取り扱いについて",
+      "dateLabel": "2024-08-01",
+      "documentDate": "2024-08-01",
+      "year": 2024,
+      "academicYear": null,
+      "summary": "志望理由書など、自分で考えて作ることを前提とする書類に、AIが作った文章をそのまま使った場合は、本人の成果物とみなさない。",
+      "note": "学部の入試のお知らせに掲載。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "志望理由書",
+        "丸写し"
+      ],
+      "sourceIds": [
+        "KN-D35-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D36",
+      "universityIds": [
+        "KN-U16"
+      ],
+      "scope": "学内",
+      "kind": "学長通知",
+      "audience": "学生",
+      "title": "生成AIの利用について",
+      "dateLabel": "2025-05-19",
+      "documentDate": "2025-05-19",
+      "year": 2025,
+      "academicYear": null,
+      "summary": "授業、課外活動、就職活動などでの使用は禁じない。各授業で使えるかや条件は、担当教員の考えを確かめ、その指示に従う。使って作った文章の責任は、作成者が全面的に負う。",
+      "note": "「シラバス・授業」のページの中に置かれている。",
+      "tags": [
+        "授業",
+        "レポート",
+        "就職活動",
+        "教員の指示",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KN-D36-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D37",
+      "universityIds": [
+        "KN-U16"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "2027年度 総合型選抜 募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類で、自分の考えを整理する補助として使うことは制限しない。丸写しを避け、必ず自分の言葉で書く。使ったかどうかは評価に影響しない。面接では書類の内容を深く質問する。",
+      "note": "記載はPDFの9頁。書類ごとに、AIを使ったかどうかをチェック欄に示す。課題レポートの様式にも同じ欄がある。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "丸写し",
+        "口頭試問",
+        "情報検証",
+        "学習支援",
+        "利用申告"
+      ],
+      "sourceIds": [
+        "KN-D37-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D38",
+      "universityIds": [
+        "KN-U16"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜（公募）",
+      "audience": "志願者",
+      "title": "2027年度 学校推薦型選抜 募集要項（一般公募推薦）",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類で、自分の考えを整理する補助として使うことは制限しない。丸写しを避け、必ず自分の言葉で書く。使ったかどうかは評価に影響しない。面接では書類の内容を深く質問する。",
+      "note": "記載はPDFの7頁。志望理由書などに、AIを使ったかどうかのチェック欄がある。2026年7月3日の改定版。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "丸写し",
+        "口頭試問",
+        "情報検証",
+        "学習支援",
+        "利用申告"
+      ],
+      "sourceIds": [
+        "KN-D38-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D39",
+      "universityIds": [
+        "KN-U16"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜（指定校）",
+      "audience": "指定校推薦の志願者",
+      "title": "2027年度 学校推薦型選抜 募集要項（指定校推薦）",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類で、自分の考えを整理する補助として使うことは制限しない。丸写しを避け、必ず自分の言葉で書く。使ったかどうかは評価に影響しない。面接では書類の内容を深く質問する。",
+      "note": "記載はPDFの7頁。志望理由書などに、AIを使ったかどうかのチェック欄がある。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "丸写し",
+        "口頭試問",
+        "情報検証",
+        "学習支援",
+        "利用申告"
+      ],
+      "sourceIds": [
+        "KN-D39-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D40",
+      "universityIds": [
+        "KN-U16"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "外国人留学生の志願者",
+      "title": "2027年度 外国人留学生入試 募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類で、自分の考えを整理する補助として使うことは制限しない。丸写しを避け、必ず自分の言葉で書く。使ったかどうかは評価に影響しない。面接では書類の内容を深く質問する。",
+      "note": "記載はPDFの5頁。4頁では、志願票の写真に、生成AIなどで加工した画像を使うことを禁じる。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "丸写し",
+        "口頭試問",
+        "情報検証",
+        "学習支援"
+      ],
+      "sourceIds": [
+        "KN-D40-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
+    },
+    {
+      "id": "KN-D41",
+      "universityIds": [
+        "KN-U16"
+      ],
+      "scope": "入試",
+      "kind": "編入学",
+      "audience": "編入学の志願者",
+      "title": "2027年度 編入学試験 募集要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類で、自分の考えを整理する補助として使うことは制限しない。丸写しを避け、必ず自分の言葉で書く。使ったかどうかは評価に影響しない。面接では書類の内容を深く質問する。",
+      "note": "記載はPDFの7頁。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "丸写し",
+        "口頭試問",
+        "情報検証",
+        "学習支援"
+      ],
+      "sourceIds": [
+        "KN-D41-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "07",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -12452,6 +13913,276 @@
       "role": "本文掲載先",
       "url": "https://www.japan-iu.ac.jp/assets/guidebook/2026%E5%B9%B4%E5%BA%A6%E5%B1%A5%E4%BF%AE%E3%83%BB%E5%AD%A6%E7%94%9F%E7%94%9F%E6%B4%BB%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF.pdf",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/hus/kyomu/30235/detail.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D01-S2",
+      "role": "関連情報",
+      "url": "https://www.ynu.ac.jp/hus/kyomu/30297/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/lib/search/onlr.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/hus/nyushi/30283/detail.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D05-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2027_1102.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D06-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_kyo_sougou.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D07-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_zai_sougou.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D08-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_sougou.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D09-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_sougou.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D10-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_ei_suisen.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D11-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_suisen_ippan.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D12-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_suisen_jyoshi.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D13-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_ei_kikoku.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D14-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_kikoku.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D15-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_zai_gaikoku.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D16-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_keizai_hennyu.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D17-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_hennyu.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D18-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_hennyu.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D19-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_keizai_shihi-gaikoku.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D20-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_keiei_shihi-gaikoku.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D21-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_YGEPN1_tonichi.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D22-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_ygep_tonichi.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D23-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_n1mae.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D24-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_socrates.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D24-S2",
+      "role": "関連情報",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_socrates_japanese.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D25-S1",
+      "role": "本文掲載先",
+      "url": "https://www.yokohama-cu.ac.jp/students/edu/dr3e6400000246d4-att/dr3e64000002470y.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D25-S2",
+      "role": "関連情報",
+      "url": "https://www.yokohama-cu.ac.jp/students/edu/chatgpt.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D26-S1",
+      "role": "本文掲載先",
+      "url": "https://www.yokohama-cu.ac.jp/resource_uploads/R8sougou_hp.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D27-S1",
+      "role": "本文掲載先",
+      "url": "https://www.yokohama-cu.ac.jp/academics/core/prep/dr3e64000001bajt-att/rigakubu.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D28-S1",
+      "role": "本文掲載先",
+      "url": "https://www.azabu-u.ac.jp/topics/2024/0514_43797.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D29-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kanagawa-u.ac.jp/news/details_26552.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D30-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kait.jp/news/220.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D31-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kdu.ac.jp/dental/assets/pdf/dental_literature-2027.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D32-S1",
+      "role": "本文掲載先",
+      "url": "https://univ.kanto-gakuin.ac.jp/news/20230517-0001.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D33-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sagami-wu.ac.jp/student/class/ai_guide/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D33-S2",
+      "role": "関連情報",
+      "url": "https://www.sagami-wu.ac.jp/media/AI_guide_student.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D34-S1",
+      "role": "本文掲載先",
+      "url": "https://sums.ac.jp/pdf/disclosure/02-05ai-usage-commitment.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D35-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sku.ac.jp/admission_news/3373/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D36-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shonan-it.ac.jp/campuslife/syllabus/ai_tools/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D37-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shonan-it.ac.jp/media/2027_sogo_guide.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D38-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shonan-it.ac.jp/media/2027_kobo_guide2.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D39-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shonan-it.ac.jp/media/2027_shiteiko_guide.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D40-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shonan-it.ac.jp/media/2027_foreign_guide.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-D41-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shonan-it.ac.jp/media/2027_hennyugaku_guide.pdf",
+      "checkedOn": "2026-12-24"
     }
   ],
   "unverifiedDocuments": [
@@ -12717,6 +14448,39 @@
       "checkedOn": "2026-12-24",
       "reason": "公開場所不明",
       "attempt": "通知のページに本文へのリンクがなく、サイト内でも見つからない。",
+      "lastTriedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-L01",
+      "universityId": "KN-U02",
+      "title": "生成AI利用ガイドライン（暫定版）",
+      "status": "2026年7月27日に、別表（サービスの分類ごとの制限）とともに追加した旨の記載。学内からだけ閲覧できる。",
+      "evidenceUrl": "https://www-user.yokohama-cu.ac.jp/~ictpromo/securitypolicy/",
+      "checkedOn": "2026-12-24",
+      "reason": "学内限定",
+      "attempt": "ICT推進担当のページで、学内限定と示されていることを確認した。",
+      "lastTriedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-L02",
+      "universityId": "KN-U08",
+      "title": "生成AIの授業における利用について（Ver.1.1）",
+      "status": "履修ガイドに載せている旨が、2026年9月10日の外部評価委員会の議事録にある。一律には禁止せず、真偽の確認や、引用文献と自分の考察を書くことを求めるという。",
+      "evidenceUrl": "https://www.kdu.ac.jp/corporations/assets/info/accreditation/pdf/gijiroku9.pdf",
+      "checkedOn": "2026-12-24",
+      "reason": "公開場所不明",
+      "attempt": "歯学部、情報公開、図書館、教職員向けのページをたどったが、履修ガイドの公開ページが見つからない。",
+      "lastTriedOn": "2026-12-24"
+    },
+    {
+      "id": "KN-L03",
+      "universityId": "KN-U08",
+      "title": "生成AIの利用ガイドライン（教職員向け）",
+      "status": "ICT運営委員会が定め、教職員に配った旨が、同じ議事録にある。学生の成績や臨床症例のデータの入力を禁じるという。",
+      "evidenceUrl": "https://www.kdu.ac.jp/corporations/assets/info/accreditation/pdf/gijiroku9.pdf",
+      "checkedOn": "2026-12-24",
+      "reason": "公開場所不明",
+      "attempt": "公開ページをたどったが見つからない。教職員専用のページは学内からだけ接続できる。",
       "lastTriedOn": "2026-12-24"
     }
   ],
@@ -12992,6 +14756,20 @@
       "versionLabel": "2025年度",
       "url": "https://www.iwate-pu.ac.jp/0d70e322f085b1b0551a51101eb1c6e8.pdf#page=22",
       "note": "前年度の履修の手引き（社会福祉学部）。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "KN-D01",
+      "versionLabel": "2023年5月12日",
+      "url": "https://www.ynu.ac.jp/hus/kyomu/30060/detail.html",
+      "note": "方針が決まる前の通知。生成AIだけで論文やレポートを作ることと、非公開の情報の入力をやめるよう求めていた。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "KN-D36",
+      "versionLabel": "2023年5月10日",
+      "url": "https://www.shonan-it.ac.jp/topics/20230510_01/",
+      "note": "前の学長名の文書。内容は2025年の版とほぼ同じ。",
       "checkedOn": "2026-12-24"
     }
   ],
