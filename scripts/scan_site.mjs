@@ -11,7 +11,9 @@ const HIT = "(?:生成[系型]?A[Il]|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z]))";
 // 英数字だけが29文字ずれて化けるPDFがある（AI が「$,」、ChatGPT が「&KDW*37」になる）ので、元に戻して検索する
 const fix = (s) => s.replace(/&?KDW\*37/g, "ChatGPT").replace(/(生成(?:系|型)?|人工知能\(?|等の|各種)\$,/g, "$1AI").replace(/\$,(?=[をがはにのでも、。やによ技ツ利活])/g, "AI");
 const norm = (s) => fix(s.normalize("NFKC").replace(/\?[\w%.-]+=[^\s<>"]*/g, "").replace(/\s+/g, ""));
-const name = (u) => decodeURI(u.split("?")[0].split("/").pop()).slice(-50);
+// Shift_JIS などで % 表記したURLは decodeURI で読めないので、そのまま使う
+const dec = (u) => { try { return decodeURI(u); } catch { return u; } };
+const name = (u) => dec(u.split("?")[0].split("/").pop()).slice(-50);
 
 // 古いページは Shift_JIS や EUC-JP のことがある。ヘッダーに文字コードがなければ、HTMLの meta から判断する
 async function body(r) {
@@ -99,7 +101,7 @@ export async function ocrImages({ re = null, urls = [], seeds = ["/"], under = "
   const S = (window.__oi = { state: "巡回", done: [], hits: [] });
   if (re) {
     await scan({ seeds, under, max, limit: 0 });
-    for (const [u, l] of window.__s.links) if (re.test(l + " " + decodeURI(u)) && !urls.includes(u)) urls.push(u);
+    for (const [u, l] of window.__s.links) if (re.test(l + " " + dec(u)) && !urls.includes(u)) urls.push(u);
   }
   let used = 0;
   for (const u of urls) {
@@ -203,13 +205,13 @@ export function brief(len = 330) {
 }
 
 // 名前に word を含むPDFのURLを返す。
-export const urls = (word) => (window.__s.links || []).filter(([u, l]) => (l + decodeURI(u)).includes(word)).map(([u, l]) => `${l} ${new URL(u).pathname}`);
+export const urls = (word) => (window.__s.links || []).filter(([u, l]) => (l + dec(u)).includes(word)).map(([u, l]) => `${l} ${new URL(u).pathname}`);
 
 // 登録済みの大学の見落とし点検。data/master.json にないものだけを短く返す。
 // 対象は、? 付きURLのPDF、外部サイトに置かれた方針、生成AIの条件を書いたページ。
 export async function audit({ seeds = ["/"], max = 90, seconds = 40 } = {}) {
   const end = Date.now() + seconds * 1000;
-  const key = (u) => { const h = new URL(u, location.origin); return (h.hostname.replace(/^www\./, "") + decodeURI(h.pathname)).replace(/(\/index\.\w+|\/)$/, ""); };
+  const key = (u) => { const h = new URL(u, location.origin); return (h.hostname.replace(/^www\./, "") + dec(h.pathname)).replace(/(\/index\.\w+|\/)$/, ""); };
   const master = await fetch(new URL("../data/master.json", import.meta.url)).then((r) => r.json());
   const known = new Set([...master.sources.map((x) => x.url), ...master.previousVersions.map((x) => x.url), ...master.unverifiedDocuments.map((x) => x.evidenceUrl)].filter(Boolean).map((u) => { try { return key(u); } catch { return ""; } }));
   await scan({ seeds, max, limit: 0, until: end - seconds * 400 });
@@ -226,8 +228,8 @@ export async function audit({ seeds = ["/"], max = 90, seconds = 40 } = {}) {
   }
   for (const [p, t] of [...pages].slice(0, 6)) out.push(`頁 ${p} ${t}`);
   for (const x of S.outside.filter((x) => (AIWORD.test(x) || /便覧|手引|履修|要項/.test(x)) && !/mext\.go|cao\.go|prtimes/.test(x)).slice(0, 6)) out.push("外 " + x.slice(0, 130));
-  for (const [u, l] of S.links) if (!known.has(key(u)) && (AIWORD.test(l) || /gpt|genai|(?<!gaku)seisei|ai[_-]?guid/i.test(decodeURI(u).split("/").pop()))) out.push(`AI文書 ${l} ${new URL(u).pathname}`);
-  const want = query.filter(([u, l]) => FILE.test(l + decodeURI(new URL(u).search)) && !OLD.test(l) && !/過去問|結果|解答/.test(l));
+  for (const [u, l] of S.links) if (!known.has(key(u)) && (AIWORD.test(l) || /gpt|genai|(?<!gaku)seisei|ai[_-]?guid/i.test(dec(u).split("/").pop()))) out.push(`AI文書 ${l} ${new URL(u).pathname}`);
+  const want = query.filter(([u, l]) => FILE.test(l + dec(new URL(u).search)) && !OLD.test(l) && !/過去問|結果|解答/.test(l));
   let k = 0;
   for (const [u, l] of want) {
     if (Date.now() > end) break;
@@ -337,8 +339,8 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
   let weak = 0;
   const used = new Set();
   const rows = [...P.hit].map(([p, h]) => { const best = h.find((x) => RULEX.test(x)) || h[0]; return [RULEX.test(best) ? 0 : 1, p, best]; }).sort((a, b) => a[0] - b[0]);
-  for (const [k, p, t] of rows) { if (used.has(t.slice(60, 120))) continue; used.add(t.slice(60, 120)); if (k ? weak++ < 6 : out.length < 22) out.push(`${k ? "・" : "■"}${decodeURI(p)} ${k ? t.slice(70, 140) : t.slice(40, 270)}`); }
-  for (const [u, l] of P.files) if (/生成|(?<![A-Za-z])AI|GPT/i.test(l + decodeURI(u).split("/").pop())) out.push(`AI文書 ${l} ${decodeURI(u)}`);
+  for (const [k, p, t] of rows) { if (used.has(t.slice(60, 120))) continue; used.add(t.slice(60, 120)); if (k ? weak++ < 6 : out.length < 22) out.push(`${k ? "・" : "■"}${dec(p)} ${k ? t.slice(70, 140) : t.slice(40, 270)}`); }
+  for (const [u, l] of P.files) if (/生成|(?<![A-Za-z])AI|GPT/i.test(l + dec(u).split("/").pop())) out.push(`AI文書 ${l} ${dec(u)}`);
   return out;
 }
 
@@ -385,7 +387,7 @@ export async function wp() {
       const r = await fetch(`${api}wp/v2/search?per_page=50&search=${encodeURIComponent(q)}`);
       const j = r.ok ? await r.json() : [];
       out.push(`サイト内検索「${q}」${r.ok ? j.length + "件" : r.status}`);
-      for (const x of j) { const line = `  ${x.title.slice(0, 60)} ${decodeURI(x.url.split("?")[0])}`; if (!out.includes(line) && out.length < 40) out.push(line); }
+      for (const x of j) { const line = `  ${x.title.slice(0, 60)} ${dec(x.url.split("?")[0])}`; if (!out.includes(line) && out.length < 40) out.push(line); }
     } catch (e) { out.push(q + " " + e.name); }
   }
   return out;
@@ -435,8 +437,8 @@ export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 
     if (k++ < 4) out.push(`■${head.split(" 全")[0].slice(-60)} ${x.slice(2, 9)} ${c}`);
   }
   let m = 0;
-  for (const [p, h] of P.hit) { const c = h.map(cut).find(good); if (c && !seen.has(c.slice(40, 90)) && m++ < 9) { seen.add(c.slice(40, 90)); out.push(`●${decodeURI(p)} ${c}`); } }
-  for (const [u, l] of P.files) if (/生成|(?<![A-Za-z])AI|GPT/i.test(l + decodeURI(u).split("/").pop()) && !/数理|データサイエンス|認定/.test(l)) out.push(`文書 ${l} ${decodeURI(u)}`.slice(0, 160));
+  for (const [p, h] of P.hit) { const c = h.map(cut).find(good); if (c && !seen.has(c.slice(40, 90)) && m++ < 9) { seen.add(c.slice(40, 90)); out.push(`●${dec(p)} ${c}`); } }
+  for (const [u, l] of P.files) if (/生成|(?<![A-Za-z])AI|GPT/i.test(l + dec(u).split("/").pop()) && !/数理|データサイエンス|認定/.test(l)) out.push(`文書 ${l} ${dec(u)}`.slice(0, 160));
   for (const x of S.outside.filter((x) => /生成|ChatGPT|便覧|手引|要項|履修/.test(x)).slice(0, 5)) out.push("外 " + x.slice(0, 110));
   return [...out, `弱い言及${weak} 読めない: ${bad.slice(0, 12).join(" / ")}`];
 }
@@ -450,7 +452,7 @@ export function weak({ before = 45, after = 90 } = {}) {
   const put = (at, c) => { const k = c.slice(before, before + 40); if (c && !seen.has(k)) { seen.add(k); out.push(`${at} ${c}`); } };
   let head = "";
   for (const x of [...S.pdf, ...(R.extra || [])]) { if (!x.startsWith("  [")) head = x.split(" 全")[0].slice(-24); else put(head + x.slice(2, 8), cut(x.slice(8))); }
-  for (const [p, h] of P.hit) for (const t of h) put(decodeURI(p).slice(-34), cut(t));
+  for (const [p, h] of P.hit) for (const t of h) put(dec(p).slice(-34), cut(t));
   return out;
 }
 
@@ -487,7 +489,7 @@ const UNLIKELY = /サークル|履歴書|申請書|申込|届|様式|アンケ�
 export function rest({ no = UNLIKELY, only = null, workers = 4 } = {}) {
   const R = window.__r, done = new Set(window.__s.pdf.concat(R.extra).filter((x) => !x.startsWith("  [")).map((x) => x.split(" 全")[0].split(" ").pop()));
   const all = [...new Map([...window.__s.links, ...window.__p.files]).entries()].filter(([u]) => !R.tried.has(u) && !done.has(name(u)));
-  const list = all.filter(([u, l]) => { const t = l + " " + decodeURI(u.replace(/%(?![0-9A-F]{2})/gi, "%25")).split("/").slice(-2).join("/"); return only ? only.test(t) : !no.test(t); }), n = list.length;
+  const list = all.filter(([u, l]) => { const t = l + " " + dec(u.replace(/%(?![0-9A-F]{2})/gi, "%25")).split("/").slice(-2).join("/"); return only ? only.test(t) : !no.test(t); }), n = list.length;
   R.more = n;
   for (let i = 0; i < workers; i++) (async () => { while (list.length) {
     const [u, l] = list.shift();
@@ -502,7 +504,7 @@ export function rest({ no = UNLIKELY, only = null, workers = 4 } = {}) {
 export async function courses(re, { before = 110, len = 260, mark = /科目名(.{2,40}?)配当/ } = {}) {
   const out = [];
   for (const u of new Map([...(window.__s?.links || []), ...(window.__p?.files || [])]).keys()) {
-    let nm; try { nm = decodeURI(u); } catch { nm = u; }
+    let nm; try { nm = dec(u); } catch { nm = u; }
     if (!re.test(nm)) continue;
     let r; try { r = await readPdf(u, { full: true }); } catch (e) { out.push(nm + " " + e.name); continue; }
     const m = {};
@@ -559,8 +561,8 @@ export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = 
     head = x.split(" 全")[0].slice(-46); url = at.get(head.split(" ").pop()) || [...at].find(([n]) => head.endsWith(n))?.[1] || "";
     if (/読めない|文字化け|文字なし=\d+頁/.test(x) && !/受験番号|合格|結果/.test(x)) bad.push(x.replace(/ 全(\d+)頁 文字なし=(\S+).*/, " $1頁中$2").slice(0, 60));
   }
-  for (const [p, h] of P.hit) for (const x of h) put("●" + decodeURI(p).slice(-60), p, x);
-  const named = [...P.named].filter(([u, t]) => !known.has(key(u)) && !/数理|データサイエンス|認定|講座|受賞|研究室|採択|学会/.test(t)).map(([u, t]) => `☆${t.slice(0, 50)} ${decodeURI(u.split("?")[0]).slice(-90)}`);
+  for (const [p, h] of P.hit) for (const x of h) put("●" + dec(p).slice(-60), p, x);
+  const named = [...P.named].filter(([u, t]) => !known.has(key(u)) && !/数理|データサイエンス|認定|講座|受賞|研究室|採択|学会/.test(t)).map(([u, t]) => `☆${t.slice(0, 50)} ${dec(u.split("?")[0]).slice(-90)}`);
   const text = [(R.done ? "" : "★まだ途中。DONEになってから読み直す ") + location.host, o[0] + (R.left || S.skip.length > 0 && S.pdf.length && /対象(\d+)/.exec(S.state)?.[1] > limitOf(R) ? ` ★件数の上限で読んでいないPDF${R.left || ""}` : ""), "別サイト " + [...P.hosts].sort((a, b) => b[1] - a[1]).slice(0, 14).map((x) => x.join(":")).join(" "), "登録済み " + [...old].join(" "), "5箇所以上 " + [...per].filter((x) => x[1] > 4).map((x) => `${x[0].slice(-40)}:${x[1]}`).join(" "), ...named.slice(0, 14), ...out, `--弱い${soft.length}`, ...soft.slice(0, more), "--読めない" + bad.length, ...bad.slice(0, 10)];
   return text.join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
 }
