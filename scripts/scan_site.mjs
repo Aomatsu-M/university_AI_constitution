@@ -26,6 +26,20 @@ async function body(r) {
   try { return new TextDecoder(cs).decode(b); } catch { return new TextDecoder().decode(b); }
 }
 
+// 裏のタブでは setTimeout が1分に1回しか動かないので、Worker の時計で待つ。Worker を作れないサイトでは setTimeout を使う
+let clock, ticket = 0;
+const waiting = new Map();
+export function sleep(ms) {
+  try {
+    if (!clock) {
+      clock = new Worker(URL.createObjectURL(new Blob(["onmessage=(e)=>setTimeout(()=>postMessage(e.data[0]),e.data[1])"], { type: "text/javascript" })));
+      clock.onmessage = (e) => { waiting.get(e.data)?.(); waiting.delete(e.data); };
+      clock.onerror = () => { clock = null; for (const f of waiting.values()) f(); waiting.clear(); };
+    }
+    return new Promise((r) => { const i = ++ticket; waiting.set(i, r); clock.postMessage([i, ms]); });
+  } catch { return new Promise((r) => setTimeout(r, ms)); }
+}
+
 let lib;
 async function pdfjs() {
   if (lib) return lib;
@@ -49,7 +63,7 @@ export async function readPdf(url, { full = false, pages = null } = {}) {
       if (r.status === 404 || r.status === 403 || new TextDecoder("latin1").decode(data.slice(0, 1024)).includes("%PDF")) break;
     } catch (e) { if (k >= 3 || !same) throw e; }
     if (k >= 3) break;
-    await new Promise((w) => setTimeout(w, 4000 * 2 ** k));
+    await sleep(4000 * 2 ** k);
   }
   const pdf = await L.getDocument({ data, cMapUrl: CDN + "cmaps/", cMapPacked: true }).promise;
   const short = [], out = [];
@@ -255,7 +269,7 @@ const STRICT = /禁止|認め|不正|剽窃|そのまま|指示|明記|明示|�
 // 「AI等が作成したレポート」のように、「生成」の付かない書き方も拾う
 const PLAIN = "(?<![A-Za-z])A[Il](?![A-Za-z])[^。]{0,60}(?:レポート|課題|作成し|作成さ|使用|利用|禁止|提出|許可|不正|剽窃|代筆|頼)|(?:レポート|提出|不正|禁止|剽窃|代筆)[^。]{0,50}(?<![A-Za-z])A[Il](?![A-Za-z])|" + EN + "|人工知能[^。]{0,40}(?:レポート|作成し|作成さ|使用|利用|禁止|提出)";
 const ANY = "生成[系型]?A[Il]|ChatGPT|チャットGPT|" + PLAIN;
-const wait = async (seconds) => { const end = Date.now() + seconds * 1000; while (Date.now() < end && !/完了/.test(window.__s.state)) await new Promise((r) => setTimeout(r, 500)); };
+const wait = async (seconds) => { const end = Date.now() + seconds * 1000; while (Date.now() < end && !/完了/.test(window.__s.state)) await sleep(500); };
 export async function start(options = {}, seconds = 38) {
   scan({ max: 70, limit: 34, ...options });
   await wait(seconds);
@@ -295,7 +309,9 @@ const RULEX = /(?:生成|A[Il]|GPT|人工知能)[^。]{0,110}(?:禁止|認め(?:
 export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 40, skip = /\/(tag|category|author|page)\// } = {}) {
   const P = (window.__p = window.__p || { seen: new Set(), queue: seeds.map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
   const end = Date.now() + seconds * 1000, host = location.hostname.replace(/^www\./, "");
-  const add = (h) => { h = h.split("#")[0]; if (location.protocol === "https:") h = h.replace(/^http:/, "https:"); /* http のままだとブラウザが読み込みを断る */ const u = new URL(h); if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && !u.search && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { P.seen.add(h); P.queue.push(h); } };
+  // about/about/about のように、相対リンクの誤りで無限に増えるURLをたどらない
+  const loop = (p) => { const a = p.split("/").filter(Boolean); return a.length - new Set(a).size > 1; };
+  const add = (h) => { h = h.split("#")[0]; if (location.protocol === "https:") h = h.replace(/^http:/, "https:"); /* http のままだとブラウザが読み込みを断る */ const u = new URL(h); if (u.hostname.replace(/^www\./, "") === host && u.pathname.startsWith(under) && !u.search && !loop(u.pathname) && !P.seen.has(h) && !skip.test(u.pathname) && !/\.(jpe?g|png|gif|svg|zip|docx?|xlsx?|pptx?|mp4|css|js|xml|ics)$/i.test(u.pathname)) { P.seen.add(h); P.queue.push(h); } };
   if (!P.map) {
     P.map = true;
     const maps = ["/sitemap.xml", "/sitemap_index.xml", "/wp-sitemap.xml"].map((x) => location.origin + x), read = new Set();
@@ -311,7 +327,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
   const base = location.hostname.split(".").slice(/\.(ac|or|ed|co|lg)\.jp$/.test(location.hostname) ? -3 : -2).join("."); P.again ??= new Map(); P.width ??= 10;
   while (P.queue.length && P.n < max && Date.now() < end) {
     let busy = 0;
-    const retry = (u, why) => { const k = (P.again.get(u) || 0) + 1; P.again.set(u, k); busy++; if (k < 3) { P.n--; Array.prototype.push.call(P.queue, u); } else P.bad.push(`${why} ${u}`); };
+    const retry = (u, why) => { const k = (P.again.get(u) || 0) + 1; P.again.set(u, k); busy++; if (k < (P.ok ? 3 : 6)) { P.n--; Array.prototype.push.call(P.queue, u); } else P.bad.push(`${why} ${u}`); };
     const lot = P.queue.splice(0, P.width);
     await Promise.all(lot.map(async (u) => {
       P.n++;
@@ -319,8 +335,10 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
         if (/\.pdf$/i.test(u)) { P.files.set(u, P.files.get(u) || ""); P.ok++; return; }
         const r = await fetch(u, { signal: AbortSignal.timeout(20000) });
         if (r.status === 429 || r.status >= 500) return void retry(u, r.status);
+        // 403 が20回続いたら、サイトが自動の読み込みを断っているとみて止める
+        if (r.status === 403) { P.bad.push(`403 ${u}`); if ((P.deny = (P.deny || 0) + 1) >= 20 && !P.refused) { P.refused = P.queue.length + 1; P.queue.length = 0; } return; }
         if (!r.ok) return void P.bad.push(`${r.status} ${u}`);
-        P.ok++;
+        P.ok++; P.deny = 0;
         if (!/html/.test(r.headers.get("content-type") || "")) return;
         const doc = new DOMParser().parseFromString(await body(r), "text/html");
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
@@ -337,7 +355,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
         }
       } catch (e) { retry(u, e.name); }
     }));
-    if (busy) { P.width = Math.max(2, Math.floor(P.width / 2)); await new Promise((r) => setTimeout(r, Math.min(15000, 1500 * busy))); }
+    if (busy) { P.width = Math.max(2, Math.floor(P.width / 2)); await sleep(Math.min(15000, 1500 * busy)); }
     else if (P.width < 10) P.width++;
   }
   const out = [`${P.n}頁を読んだ 残り${P.queue.length} 該当${P.hit.size} PDF${P.files.size}`];
@@ -426,7 +444,7 @@ export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 
       R.done = true;
     })().catch((e) => { R.done = true; R.error = String(e); });
   }
-  while (!R.done && Date.now() < end) await new Promise((r) => setTimeout(r, 400));
+  while (!R.done && Date.now() < end) await sleep(400);
   const S = window.__s, P = window.__p;
   const out = [`${R.done ? "完了" : "途中"} ${S.state} ／ 全頁${P?.n}（読めた${P?.ok} 読めない${P?.bad?.length}） 残り${P?.queue.length} 追加PDF${R.tried.size}${R.error || ""}`];
   if (!R.done && !partial) return out;
@@ -561,7 +579,7 @@ export async function strict({ max = 9000, no = /tsecchi|nsecchi|設置の趣旨
     if (!no.test(h)) put("■" + h + " " + x.slice(2, 8).trim(), u, x.replace(/^\s*\[p\d+\] /, ""));
   }
   for (const [p, a] of P.hit) if (!no.test(p)) for (const x of a) put("●" + dec(p).slice(-60), p, x);
-  const top = `${R.done ? "" : "★まだ途中 "}${location.host} 全頁${P.n}（読めた${P.ok}） PDF${R.tried.size + S.pdf.filter((x) => !x.startsWith("  [")).length} 残りPDF${R.more ?? "未"} 条件${out.length}${R.error || ""}`;
+  const top = `${P.refused ? `★403が続き、残り約${P.refused}頁を読まずに中止 ` : ""}${R.done ? "" : "★まだ途中 "}${location.host} 全頁${P.n}（読めた${P.ok}） PDF${R.tried.size + S.pdf.filter((x) => !x.startsWith("  [")).length} 残りPDF${R.more ?? "未"} 条件${out.length}${R.error || ""}`;
   return [top, ...out].join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
 }
 
