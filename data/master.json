@@ -75,11 +75,22 @@
         "https://search.keinet.ne.jp/search/pref_search?pref=11",
         "https://search.keinet.ne.jp/search/pref_search?region=2"
       ]
+    },
+    {
+      "id": "06",
+      "name": "千葉",
+      "prefectures": [
+        "千葉県"
+      ],
+      "rosterUrls": [
+        "https://www.mext.go.jp/b_menu/link/1401818.htm",
+        "https://search.keinet.ne.jp/search/pref_search?pref=12"
+      ]
     }
   ],
   "nextBatch": {
     "id": "06",
-    "name": "千葉",
+    "name": "千葉（残りの私立大学）",
     "prefectures": [
       "千葉県"
     ]
@@ -2544,6 +2555,236 @@
       "batch": "05",
       "status": "公開資料未発見",
       "followUp": "2027年度の要項4種、学則と懲戒などの規程18件、学生生活ガイド2026（77頁）に生成AIの記載がない。シラバスを再調査。",
+      "scopes": []
+    },
+    {
+      "id": "CB-U01",
+      "name": "千葉大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "chiba-u.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "学内",
+      "followUp": "2027年度の選抜要項、一般選抜、全学部の特別選抜、先進科学プログラムの要項に生成AIの記載がない。文学部と工学部の2026年度の履修案内にも記載がない。ほかの学部の履修案内と、理論社会学b以外のシラバスを再調査。",
+      "scopes": [
+        "学内",
+        "授業限定"
+      ]
+    },
+    {
+      "id": "CB-U02",
+      "name": "千葉県立保健医療大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "pref.chiba.lg.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "公開資料未発見",
+      "followUp": "大学のページは県のサイトの /hoidai/ 以下にある。2027年度の要項5種、学則、履修規程、授業科目の内容、情報セキュリティの規程に生成AIの記載がない。県の生成AIガイドラインは県職員向けで、大学の利用条件ではない。詳しいシラバスは公開ページが見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "CB-U03",
+      "name": "放送大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "ouj.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "学内",
+      "followUp": "放送大学学園が設置し、本部は千葉市にある。学生生活の栞（2026年度 教養学部、180頁）と2027年度の募集要項に生成AIの記載がない。大学院の栞、学習センターごとの手引き、授業ごとの条件を再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "CB-U04",
+      "name": "愛国学園大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "aikoku-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "公開資料未発見",
+      "followUp": "2026年度の履修案内（全章）とシラバス、学則、入試のページに、利用条件の記載がない。冊子の募集要項を再調査。",
+      "scopes": []
+    },
+    {
+      "id": "CB-U05",
+      "name": "植草学園大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "uekusa.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "学内・入試",
+      "followUp": "2027年度の入学試験要項（52頁）の本体には生成AIの記載がなく、別紙で示している。学生便覧とシラバスを再調査。",
+      "scopes": [
+        "学内",
+        "入試"
+      ]
+    },
+    {
+      "id": "CB-U06",
+      "name": "SBC東京医療大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [
+        "了德寺大学",
+        "了徳寺大学"
+      ],
+      "domain": "sbctmu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "公開資料未発見",
+      "followUp": "2024年4月に了德寺大学から改称。2027年度の学生募集要項（21頁）は画像のため、文字認識で全ページを確認し、生成AIの記載がない。学生便覧とシラバスは公開ページが見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "CB-U07",
+      "name": "江戸川大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "edogawa-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "文書名のみ確認",
+      "followUp": "授業や課題での生成AIの使用について大学の指針を定めたことを中期計画で確認したが、本文の公開場所が見つからない。2027年度の募集要項には記載がない。",
+      "scopes": []
+    },
+    {
+      "id": "CB-U08",
+      "name": "開智国際大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kaichi.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "公募限定",
+      "followUp": "学生向けのガイドブック2026（2学部）、学則、2027年度の募集要項に生成AIの記載がない。シラバスを再調査。",
+      "scopes": [
+        "公募限定"
+      ]
+    },
+    {
+      "id": "CB-U09",
+      "name": "亀田医療大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kameda.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "公開資料未発見",
+      "followUp": "2027年度の募集要項、2026年度のシラバス（139頁）、学則に、利用条件の記載がない。シラバスには生成AIの使い方を扱う授業回がある。学生便覧を再調査。",
+      "scopes": []
+    },
+    {
+      "id": "CB-U10",
+      "name": "川村学園女子大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kgwu.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "公開資料未発見",
+      "followUp": "2027年度以降の学生募集を停止。2026年度と2025年度の履修案内、2026年度の選抜要項に生成AIの記載がない。シラバスを再調査。",
+      "scopes": []
+    },
+    {
+      "id": "CB-U11",
+      "name": "神田外語大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kandagaigo.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "学内・入試",
+      "followUp": "学生便覧2026と2027年度の要項10種を確認した。シラバスを再調査。",
+      "scopes": [
+        "学内",
+        "入試"
+      ]
+    },
+    {
+      "id": "CB-U12",
+      "name": "敬愛大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "u-keiai.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "学内",
+      "followUp": "学生便覧にあたるCAMPUS LIFE 2026（316頁）と2027年度の要項に、利用条件の記載がない。シラバスを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "CB-U13",
+      "name": "国際武道大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "budo-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "公開資料未発見",
+      "followUp": "2027年度の要項6種と学則に、利用条件の記載がない。大学院の過去問題にAIを題材にした設問がある。学生便覧とシラバスを再調査。",
+      "scopes": []
+    },
+    {
+      "id": "CB-U14",
+      "name": "三育学院大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "saniku.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "学内",
+      "followUp": "募集要項とシラバスでの扱いを再調査。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "CB-U15",
+      "name": "秀明大学",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "shumei-u.ac.jp",
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "status": "公開資料未発見",
+      "followUp": "2027年度の要項と学則に生成AIの記載がない。留学生用の要項は画像のため、文字認識で確認した。図書館は生成AIに関する外部サイトを紹介しているが、利用条件ではない。学生便覧とシラバスを再調査。",
       "scopes": []
     }
   ],
@@ -7621,6 +7862,782 @@
       "checkedOn": "2026-12-24",
       "batch": "05",
       "readScope": "全文"
+    },
+    {
+      "id": "CB-D01",
+      "universityIds": [
+        "CB-U01"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教員",
+      "title": "千葉大学の教育・学習における生成AIの利用についての指針",
+      "dateLabel": "2025-09-18",
+      "documentDate": "2025-09-18",
+      "year": 2025,
+      "academicYear": null,
+      "summary": "一律には禁止しない。授業の目的に合うかを担当教員が判断し、教育目標の達成が大きく損なわれる授業では禁止・制限できる。その場合はシラバスなどに明記し、理由の説明も望ましいとする。",
+      "note": "2023年10月13日の策定、2025年9月18日の改訂。AIの出力を完全に見分ける方法はないとし、教員に評価方法や課題の工夫を求める。有料版と無料版の差による公平性にも配慮する。個人情報や未公表の研究計画の入力に注意する。大学のページから外部のGoogleドライブで公開。",
+      "tags": [
+        "授業",
+        "教員の指示",
+        "評価",
+        "レポート",
+        "検出ツール",
+        "研究",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "CB-D01-S1",
+        "CB-D01-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D02",
+      "universityIds": [
+        "CB-U01"
+      ],
+      "scope": "学内",
+      "kind": "履修案内",
+      "audience": "学部生（普遍教育）",
+      "title": "Guidance 2026「レポート作成の注意事項」",
+      "dateLabel": "2026年3月",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "授業ごとの禁止・制限の範囲を超えて、レポートなどの作成にAIを使うと、不正行為とみなされることがある。",
+      "note": "記載はPDFの26頁。盗用や剽窃は試験の不正行為と同じ扱いで、懲戒処分の対象となる。",
+      "tags": [
+        "授業",
+        "レポート",
+        "不正行為",
+        "教員の指示"
+      ],
+      "sourceIds": [
+        "CB-D02-S1",
+        "CB-D02-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D03",
+      "universityIds": [
+        "CB-U01"
+      ],
+      "scope": "学内",
+      "kind": "履修要覧",
+      "audience": "理学部生",
+      "title": "令和8年度 理学部履修要項「不正行為について」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "授業ごとの禁止・制限の範囲を超えてAIを使うと、レポートなどの作成での不正行為とみなす。懲戒処分の対象となることがある。",
+      "note": "記載はPDFの16頁。2025年度の履修要項には、生成AIの記載がない。",
+      "tags": [
+        "授業",
+        "レポート",
+        "不正行為",
+        "教員の指示"
+      ],
+      "sourceIds": [
+        "CB-D03-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D04",
+      "universityIds": [
+        "CB-U01"
+      ],
+      "scope": "授業限定",
+      "kind": "シラバス",
+      "audience": "理論社会学bの履修者",
+      "title": "理論社会学b「備考」",
+      "dateLabel": "2026年度前期",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "校正や構成の補助など、自分の考えを深める手段としての利用に限って認める。考察や主張がAIの出力に頼っている課題は、評価の対象外とする。",
+      "note": "当該科目に限る。使った場合は、AIの名称、目的、プロンプトの概要などを明記する。",
+      "tags": [
+        "授業",
+        "レポート",
+        "評価",
+        "利用申告",
+        "プロンプト",
+        "校正",
+        "アイデア出し"
+      ],
+      "sourceIds": [
+        "CB-D04-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D05",
+      "universityIds": [
+        "CB-U03"
+      ],
+      "scope": "学内",
+      "kind": "注意事項",
+      "audience": "学生",
+      "title": "放送大学学生の単位認定に関わる不正行為に関する取扱要項",
+      "dateLabel": "2026-02-18",
+      "documentDate": "2026-02-18",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "AIなどが作った文章や図表を、自分が作ったもののように使うことを、剽窃として不正行為に含める。該当科目、またはその学期の全科目で、受験の無効や成績評価の取りやめなどの措置がある。",
+      "note": "2026年4月1日から実施。AIが作った解答を、大学名や科目名とともに無断でウェブやSNSに載せる行為も対象とする。",
+      "tags": [
+        "試験",
+        "レポート",
+        "不正行為",
+        "丸写し",
+        "評価"
+      ],
+      "sourceIds": [
+        "CB-D05-S1",
+        "CB-D05-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D06",
+      "universityIds": [
+        "CB-U03"
+      ],
+      "scope": "学内",
+      "kind": "履修・試験の案内",
+      "audience": "学生",
+      "title": "Web単位認定試験について「受験中に生成AIを使用することはできますか」",
+      "dateLabel": null,
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "単位認定試験の受験中にAIを使うことを禁じる。使うと不正行為となり、その学期に受けた全科目を無効とする場合や、懲戒処分とする場合がある。",
+      "note": "よくある質問のQ22。日付は確認できていない。",
+      "tags": [
+        "試験",
+        "不正行為"
+      ],
+      "sourceIds": [
+        "CB-D06-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D07",
+      "universityIds": [
+        "CB-U05"
+      ],
+      "scope": "学内",
+      "kind": "学生向け注意事項",
+      "audience": "学生",
+      "title": "生成系AI（ChatGPT等）の利用に関する留意事項について",
+      "dateLabel": "2023-05-10",
+      "documentDate": "2023-05-10",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "レポートや卒業論文にAIの回答をそのまま使うと、不正行為とみなされる場合がある。得た情報が正しいかは、自分の責任で確かめる。",
+      "note": "教学改革推進センター長の通知。短期大学と共通。",
+      "tags": [
+        "レポート",
+        "卒論・学位論文",
+        "不正行為",
+        "丸写し",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "CB-D07-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D08",
+      "universityIds": [
+        "CB-U05"
+      ],
+      "scope": "入試",
+      "kind": "入試",
+      "audience": "志願者",
+      "title": "入学者選抜における生成AI（ChatGPT等）の利用について",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願書類や発表資料に、AIの出力をそのまま自分のものとして使うことは、剽窃という不正行為に当たる。利用したかどうかだけで結果が変わることはないが、面接などで範囲や方法を確かめる場合がある。",
+      "note": "2027年度の募集要項のページに掲載。要項の本体には記載がない。",
+      "tags": [
+        "入試",
+        "出願書類",
+        "不正行為",
+        "丸写し",
+        "口頭試問",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "CB-D08-S1",
+        "CB-D08-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D09",
+      "universityIds": [
+        "CB-U05"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜課題",
+      "audience": "発達教育学部の志願者",
+      "title": "2027年度 総合型選抜入学試験課題 小論文（発達教育学部）",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "出願時の小論文でAIを使った場合は、用紙のチェック欄に印を付ける。面接などで、使った範囲や方法を確かめる場合がある。",
+      "note": "本人が自筆で書く800字の課題。使ったかどうかだけでは結果に影響しない。",
+      "tags": [
+        "入試",
+        "レポート",
+        "利用申告",
+        "口頭試問"
+      ],
+      "sourceIds": [
+        "CB-D09-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D10",
+      "universityIds": [
+        "CB-U08"
+      ],
+      "scope": "公募限定",
+      "kind": "コンテスト応募要項",
+      "audience": "高校生",
+      "title": "開智国際大学懸賞論文「大村智賞」2026 募集要項",
+      "dateLabel": "2026年開催",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": null,
+      "summary": "応募論文でのAIの使用を原則として禁じる。研究の性質上必要な場合は、その旨を必ず記載する。",
+      "note": "当該の懸賞論文に限り、2026年9月で募集を終えた。案内ページは、探究のテーマがAIなどの場合に限り、使った結果を論文に用いてよいとする。",
+      "tags": [
+        "コンテスト",
+        "論文",
+        "利用申告"
+      ],
+      "sourceIds": [
+        "CB-D10-S1",
+        "CB-D10-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D11",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "学内",
+      "kind": "学生便覧",
+      "audience": "外国語学部生",
+      "title": "2026年度 外国語学部 学生便覧「授業科目における生成系AIの利用について」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "課題の作成などでAIを安易に使わないよう求める。出力をそのままレポートなどに使うと、不正行為（剽窃）とみなす。教員が使用を認める場合は、必ずその指示に従う。",
+      "note": "個人情報、学籍番号、メールアドレスは絶対に入力しない。記載はPDFの81〜82頁。",
+      "tags": [
+        "授業",
+        "レポート",
+        "不正行為",
+        "丸写し",
+        "教員の指示",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "CB-D11-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D12",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "学内",
+      "kind": "学生便覧",
+      "audience": "グローバル・リベラルアーツ学部生",
+      "title": "2026年度 グローバル・リベラルアーツ学部 学生便覧「授業科目における生成系AIの利用について」",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "課題の作成などでAIを安易に使わないよう求める。出力をそのままレポートなどに使うと、不正行為（剽窃）とみなす。教員が使用を認める場合は、必ずその指示に従う。",
+      "note": "外国語学部の便覧と同じ内容。記載はPDFの34〜35頁。",
+      "tags": [
+        "授業",
+        "レポート",
+        "不正行為",
+        "丸写し",
+        "教員の指示",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "CB-D12-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D13",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "2027年度 総合型選抜（10月選考）要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や課題の作成などでAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで表現する。",
+      "note": "プレゼンテーション資料や英語動画などを提出する選抜。",
+      "tags": [
+        "入試",
+        "エッセイ",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D13-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D14",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "総合型選抜",
+      "audience": "志願者",
+      "title": "2027年度 総合型選抜（11月選考）要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や課題の作成などでAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで表現する。",
+      "note": "ほかの選抜の要項と同じ趣旨。",
+      "tags": [
+        "入試",
+        "エッセイ",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D14-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D15",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜（公募）",
+      "audience": "志願者",
+      "title": "2027年度 公募学校推薦（11月選考）要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や課題の作成などでAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで表現する。",
+      "note": "ほかの選抜の要項と同じ趣旨。",
+      "tags": [
+        "入試",
+        "エッセイ",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D15-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D16",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "学校推薦型選抜（公募）",
+      "audience": "志願者",
+      "title": "2027年度 公募学校推薦（12月選考）要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や課題の作成などでAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで表現する。",
+      "note": "ほかの選抜の要項と同じ趣旨。",
+      "tags": [
+        "入試",
+        "エッセイ",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D16-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D17",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "志願者",
+      "title": "2027年度 英語資格選抜（11月選考）要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や課題の作成などでAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで表現する。",
+      "note": "ほかの選抜の要項と同じ趣旨。",
+      "tags": [
+        "入試",
+        "エッセイ",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D17-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D18",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "国際バカロレアの志願者",
+      "title": "2027年度 国際バカロレア選抜 要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や課題の作成などでAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで表現する。",
+      "note": "グローバル・リベラルアーツ学部の選抜。ほかの選抜の要項と同じ趣旨。",
+      "tags": [
+        "入試",
+        "エッセイ",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D18-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D19",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "特別選抜試験",
+      "audience": "社会人の志願者",
+      "title": "2027年度 社会人選抜 要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や課題の作成などでAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで表現する。",
+      "note": "ほかの選抜の要項と同じ趣旨。",
+      "tags": [
+        "入試",
+        "エッセイ",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D19-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D20",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "一般選抜",
+      "audience": "志願者",
+      "title": "2027年度 一般選抜 要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や対策でAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで利用する。",
+      "note": "一般入試と共通テスト利用の要項。学力試験のほか、資料記入や面接がある。",
+      "tags": [
+        "入試",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D20-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D21",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "外国人留学生選抜",
+      "audience": "外国人留学生の志願者",
+      "title": "2027年度 外国人留学生選抜 要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や課題の作成などでAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで表現する。",
+      "note": "ほかの選抜の要項と同じ趣旨。",
+      "tags": [
+        "入試",
+        "エッセイ",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D21-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D22",
+      "universityIds": [
+        "CB-U11"
+      ],
+      "scope": "入試",
+      "kind": "編入学",
+      "audience": "編入学の志願者",
+      "title": "2027年度 一般3年次編入学 要項",
+      "dateLabel": "2027年度入試",
+      "documentDate": null,
+      "year": 2027,
+      "academicYear": 2027,
+      "summary": "試験の準備や課題の作成などでAIを使うことは制限しない。ただし、出力をそのまま使うことは認めず、根拠や信憑性を自分で確かめたうえで表現する。",
+      "note": "ほかの選抜の要項と同じ趣旨。",
+      "tags": [
+        "入試",
+        "エッセイ",
+        "丸写し",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "CB-D22-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D23",
+      "universityIds": [
+        "CB-U12"
+      ],
+      "scope": "学内",
+      "kind": "学長通知",
+      "audience": "学生",
+      "title": "ChatGPT等の生成AIへの対応について",
+      "dateLabel": "2023-05-18",
+      "documentDate": "2023-05-18",
+      "year": 2023,
+      "academicYear": null,
+      "summary": "授業での利用は担当教員の指示に従う。レポートや卒業論文では出典を自分で確かめて明記し、確かめられない情報は参考にとどめて、文章をそのまま使わない。",
+      "note": "出典が明らかでない情報をそのまま使うと、剽窃や著作権侵害に当たる可能性が高いとする。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "教員の指示",
+        "出典確認",
+        "引用・出典明示",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "CB-D23-S1"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D24",
+      "universityIds": [
+        "CB-U14"
+      ],
+      "scope": "学内",
+      "kind": "全学基本方針",
+      "audience": "学生・教職員",
+      "title": "生成AIの使用に関する基本方針",
+      "dateLabel": "2026-02-05",
+      "documentDate": "2026-02-05",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "絶対的な禁止とはしない。出力をレポートや論文にそのまま使うなどの不適切な利用は不正行為となり、懲戒処分の可能性がある。参考資料として使う場合は、利用日と入力内容を参考文献の欄に明記する。",
+      "note": "学長名の方針。看護学実習や研究で扱う患者・家族や施設の情報は、入力を一切禁じる。",
+      "tags": [
+        "授業",
+        "研究",
+        "レポート",
+        "論文",
+        "不正行為",
+        "丸写し",
+        "引用・出典明示",
+        "プロンプト",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "CB-D24-S1",
+        "CB-D24-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D25",
+      "universityIds": [
+        "CB-U14"
+      ],
+      "scope": "学内",
+      "kind": "学生向け注意事項",
+      "audience": "学部生・大学院生",
+      "title": "学修における生成AI活用に関する注意事項",
+      "dateLabel": "2026-03-05",
+      "documentDate": "2026-03-05",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "AIを上手に使いこなすことを奨励する。使用の可否や範囲は、初回の授業やシラバスでの担当教員の指示に従う。指示された範囲を超えた場合は、提出物を無効とし、厳格に対処する。",
+      "note": "実習記録や卒業論文を含む、あらゆる提出物が対象。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "教員の指示",
+        "不正行為",
+        "丸写し",
+        "プロンプト",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "CB-D25-S1",
+        "CB-D25-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
+    },
+    {
+      "id": "CB-D26",
+      "universityIds": [
+        "CB-U14"
+      ],
+      "scope": "学内",
+      "kind": "教員向けガイドライン",
+      "audience": "教職員",
+      "title": "教職員向け生成AI活用ガイドライン",
+      "dateLabel": "2026-03-05",
+      "documentDate": "2026-03-05",
+      "year": 2026,
+      "academicYear": null,
+      "summary": "成績評価や教育上の重要な判断をAIに頼ることを禁じる。学生がAIを適切に使い、看護に必要な思考力を養えるよう指導する。",
+      "note": "個人情報は、学習に使われない設定のAIでも入力を禁じる。議事録などを、中身を確かめずに配布しないよう求める。",
+      "tags": [
+        "業務",
+        "研究",
+        "評価",
+        "情報検証",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "CB-D26-S1",
+        "CB-D26-S2"
+      ],
+      "checkedOn": "2026-12-24",
+      "batch": "06",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -8955,6 +9972,210 @@
       "role": "関連情報",
       "url": "https://www.bunkyo.ac.jp/admission/overview/download/download_comprehensive/index.php",
       "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://drive.google.com/file/d/1ZultuLWXNLJ53M43ExrYG8cIfwqcCnCO/view",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D01-S2",
+      "role": "関連情報",
+      "url": "https://www.chiba-u.ac.jp/education/index.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://www.cphe.chiba-u.jp/ge/for_student/guidance/pdf/guidance2026.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D02-S2",
+      "role": "関連情報",
+      "url": "https://www.cphe.chiba-u.jp/ge/for_student/guidance/guidance_2026.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.s.chiba-u.ac.jp/campuslife/files/r08_rishuuyoukou.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://syllabus.gs.chiba-u.jp/2026/101102101000000/L011953201/ja_JP",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D05-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ouj.ac.jp/gakubu/about/tani-nintei/assets/pdf/Guidelines_for_Handling_Misconduct_at_OUJ.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D05-S2",
+      "role": "関連情報",
+      "url": "https://www.ouj.ac.jp/gakubu/about/tani-nintei/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D06-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ouj.ac.jp/help/faq/15/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D07-S1",
+      "role": "本文掲載先",
+      "url": "https://www.uekusa.ac.jp/news/90025/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D08-S1",
+      "role": "本文掲載先",
+      "url": "https://www.uekusa.ac.jp/wp/wp-content/uploads/2026/07/about-genai.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D08-S2",
+      "role": "関連情報",
+      "url": "https://www.uekusa.ac.jp/entrance_exam/guidelines/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D09-S1",
+      "role": "本文掲載先",
+      "url": "https://www.uekusa.ac.jp/wp/wp-content/uploads/2026/07/uekusa_essay_hattatsu_sougou.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D10-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kaichi.ac.jp/contents/wp-content/uploads/2026/04/2026youkou_kensho.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D10-S2",
+      "role": "関連情報",
+      "url": "https://www.kaichi.ac.jp/kenshoronbun/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D11-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/cms/wp-content/uploads/2026/04/2026_handbook_01.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D12-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/cms/wp-content/uploads/2026/04/2026_handbook_gla_01.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D13-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/sogo/date/202710_kuis_yoko_sogo10.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D14-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/sogo/date/2027_yoko_sogo11.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D15-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/gakko/date/2027_yoko_gakusui11.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D16-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/gakko/date/2027_yoko_gakko12.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D17-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/eigoshikaku/date/2027_yoko_eigoshikaku.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D18-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/baccalaureate/date/youkou_baccalaureate.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D19-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/shakaijin/date/2027_yoko_shakaijin.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D20-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/ippan/date/2027_youkou_ippan.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D21-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/ryugaku/date/2027_yoko_ryugaku.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D22-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/transfer/date/2027_yoko_hennnyu.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D23-S1",
+      "role": "本文掲載先",
+      "url": "https://www.u-keiai.ac.jp/information/20230518a/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D24-S1",
+      "role": "本文掲載先",
+      "url": "https://saniku.ac.jp/files/64d41b2b350bd898061fa7172c416991ca5785aa.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D24-S2",
+      "role": "関連情報",
+      "url": "https://www.saniku.ac.jp/education.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D25-S1",
+      "role": "本文掲載先",
+      "url": "https://saniku.ac.jp/files/985a0560711778c4315edab5ff213063ce298caa.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D25-S2",
+      "role": "関連情報",
+      "url": "https://www.saniku.ac.jp/education.html",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D26-S1",
+      "role": "本文掲載先",
+      "url": "https://saniku.ac.jp/files/288e7290ec36384196a4ec2914d68b66d79ec1f9.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-D26-S2",
+      "role": "関連情報",
+      "url": "https://www.saniku.ac.jp/education.html",
+      "checkedOn": "2026-12-24"
     }
   ],
   "unverifiedDocuments": [
@@ -9166,6 +10387,17 @@
       "reason": "公開場所不明",
       "attempt": "学生向けサイトと検索で探したが、公開ページが見つからない。",
       "lastTriedOn": "2026-12-24"
+    },
+    {
+      "id": "CB-L01",
+      "universityId": "CB-U07",
+      "title": "授業や課題での生成AIの使用に関する指針",
+      "status": "中期計画（2025〜2029年度）に、教務委員会で討議して大学の指針を定めた旨の記載。本文は未確認。",
+      "evidenceUrl": "https://www.edogawa-u.ac.jp/img/media/30636.pdf",
+      "checkedOn": "2026-12-24",
+      "reason": "公開場所不明",
+      "attempt": "在学生・教職員向けのページ、公開PDF、サイト内の検索で探したが、公開ページが見つからない。",
+      "lastTriedOn": "2026-12-24"
     }
   ],
   "previousVersions": [
@@ -9356,6 +10588,34 @@
       "versionLabel": "2023-09-25",
       "url": "https://www.tohto.ac.jp/news/1243/",
       "note": "「Chat GPT等の生成系AI利用に関する留意事項」。2026年の通知とほぼ同じ内容。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "CB-D02",
+      "versionLabel": "2025年度",
+      "url": "https://www.cphe.chiba-u.jp/ge/for_student/guidance/pdf/guidance2025.pdf",
+      "note": "前年度も同じ趣旨。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "CB-D13",
+      "versionLabel": "2024年度入試",
+      "url": "https://www.kandagaigo.ac.jp/kuis/cms/wp-content/uploads/2023/05/af2208e01e82b965673f95810382b294.pdf",
+      "note": "2024年度から同じ趣旨の条件を示していた。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "CB-D20",
+      "versionLabel": "2026年度入試",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/ippan/date/2026_youkou_ippan.pdf",
+      "note": "同じ趣旨。",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "documentId": "CB-D20",
+      "versionLabel": "2025年度入試",
+      "url": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/ippan/date/youkou_ippan.pdf",
+      "note": "同じ趣旨。",
       "checkedOn": "2026-12-24"
     }
   ],
