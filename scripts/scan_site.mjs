@@ -415,3 +415,19 @@ export function weak({ before = 45, after = 90 } = {}) {
   for (const [p, h] of P.hit) for (const t of h) put(decodeURI(p).slice(-34), cut(t));
   return out;
 }
+
+// 大きなサイトを最後まで検索するときに使う。複数のタブで go() を始めておき、タブの題名で進み具合を見る。
+// 題名が DONE になったら tell() で結果を読む。no に合うURL（病院や診療科など）は読まない。
+export async function go({ max = 9000, limit = 200, seconds = 15, no = null, ...rest } = {}) {
+  if (no) {
+    const P = (window.__p = { seen: new Set(), queue: (rest.seeds || ["/"]).map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
+    P.queue.push = function (...a) { return Array.prototype.push.apply(this, a.filter((u) => !no.test(u))); };
+  }
+  setInterval(() => { document.title = (window.__r?.done ? "DONE " : "") + (window.__p ? `${window.__p.n}/${window.__p.queue.length}` : ""); }, 3000);
+  return (await recheck({ max, limit, seconds, ...rest }))[0];
+}
+export async function tell(max = 5400, per = 2) {
+  const o = await recheck({ seconds: 25, partial: true }), n = {};
+  const w = weak({ before: 25, after: 65 }).filter((x) => { const k = x.split("[")[0].slice(0, 40); n[k] = (n[k] || 0) + 1; return n[k] <= per && !/申請書|shinsei/.test(x); });
+  return [location.host, ...[o[0], ...o.slice(1).filter((x) => /^[■●]/.test(x)).map((x) => x.slice(0, 260)), o.at(-1).slice(0, 420), `--条件らしくない箇所 ${w.length}`, ...w].join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g)];
+}
