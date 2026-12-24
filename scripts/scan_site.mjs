@@ -284,7 +284,7 @@ const near = (t, before = 90, after = 230) => [...t.matchAll(AI)].map((m) => t.s
 
 // リンクの名前で絞らず、サイト内のHTMLページをすべて読む。sitemap.xml があれば使う。
 // 生成AIに触れるページだけを、利用条件らしいものから順に返す。
-const RULEX = /(?:生成|A[Il]|GPT|人工知能)[^。]{0,110}(?:禁止|認め(?:ない|ませ|られ)|不正|剽窃|そのまま|指示に|指示を|明記|明示|対象と(?:は|し|なら)|対象外|許可|不可|控え|言葉で|自ら|責任|ルール|慎重|ガイドライン|指針|方針|取扱|取り扱|(?:利用|使用|活用)に(?:つい|関す|あた|当た)|留意|注意|依存|頼[らりっ])|(?:禁止|不正|剽窃|代筆|許可)[^。]{0,60}(?:生成|A[Il]|GPT|人工知能)/;
+const RULEX = /(?:生成|A[Il]|GPT|人工知能)[^。]{0,110}(?:禁止|認め(?:ない|ませ|られ)|不正|剽窃|そのまま|指示に|指示を|明記|明示|対象と(?:は|し|なら)|対象外|許可|不可|控え|言葉で|自ら|責任|ルール|慎重|ガイドライン|指針|方針|取扱|取り扱|(?:利用|使用|活用)に(?:つい|関す|あた|当た)|留意|注意|依存|頼[らりっ]|ないこと|ないで|せず|避け|不適切|望ましくない|提出[しをは])|(?:禁止|不正|剽窃|代筆|許可|自身の力|自分の力)[^。]{0,60}(?:生成|A[Il]|GPT|人工知能)/;
 export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 40, skip = /\/(tag|category|author|page)\// } = {}) {
   const P = (window.__p = window.__p || { seen: new Set(), queue: seeds.map((s) => new URL(s, location.origin).href), hit: new Map(), files: new Map(), n: 0, map: false });
   const end = Date.now() + seconds * 1000, host = location.hostname.replace(/^www\./, "");
