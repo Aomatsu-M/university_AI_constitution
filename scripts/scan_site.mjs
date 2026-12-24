@@ -278,13 +278,21 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
       try { const r = await fetch(m); if (r.ok) for (const [, l] of (await r.text()).matchAll(/<loc>\s*(?:<!\[CDATA\[)?([^<\]]+)/g)) /\.xml$/.test(l.trim()) ? maps.push(l.trim()) : add(l.trim()); } catch { /* なければリンクをたどる */ }
     }
   }
+  // 読めた頁（ok）と読めなかった頁（bad）を分けて数える。混雑（429・5xx・時間切れ）のときは間隔を空けて2回まで読み直す
+  P.ok ??= 0; P.bad ??= []; P.again ??= new Map(); P.width ??= 10;
   while (P.queue.length && P.n < max && Date.now() < end) {
-    await Promise.all(P.queue.splice(0, 10).map(async (u) => {
+    let busy = 0;
+    const retry = (u, why) => { const k = (P.again.get(u) || 0) + 1; P.again.set(u, k); busy++; if (k < 3) { P.n--; Array.prototype.push.call(P.queue, u); } else P.bad.push(`${why} ${u}`); };
+    const lot = P.queue.splice(0, P.width);
+    await Promise.all(lot.map(async (u) => {
       P.n++;
       try {
-        if (/\.pdf$/i.test(u)) { P.files.set(u, P.files.get(u) || ""); return; }
-        const r = await fetch(u, { signal: AbortSignal.timeout(12000) });
-        if (!r.ok || !/html/.test(r.headers.get("content-type") || "")) return;
+        if (/\.pdf$/i.test(u)) { P.files.set(u, P.files.get(u) || ""); P.ok++; return; }
+        const r = await fetch(u, { signal: AbortSignal.timeout(20000) });
+        if (r.status === 429 || r.status >= 500) return void retry(u, r.status);
+        if (!r.ok) return void P.bad.push(`${r.status} ${u}`);
+        P.ok++;
+        if (!/html/.test(r.headers.get("content-type") || "")) return;
         const doc = new DOMParser().parseFromString(await r.text(), "text/html");
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
         const h = near(norm(doc.body.textContent));
@@ -294,8 +302,10 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
           if (/\.pdf$/i.test(x.pathname)) P.files.set(x.origin + x.pathname, norm(a.textContent).slice(0, 40));
           else if (/^http/.test(x.protocol)) add(x.href);
         }
-      } catch { /* 読めないページは飛ばす */ }
+      } catch (e) { retry(u, e.name); }
     }));
+    if (busy) { P.width = Math.max(2, Math.floor(P.width / 2)); await new Promise((r) => setTimeout(r, Math.min(15000, 1500 * busy))); }
+    else if (P.width < 10) P.width++;
   }
   const out = [`${P.n}頁を読んだ 残り${P.queue.length} 該当${P.hit.size} PDF${P.files.size}`];
   let weak = 0;
@@ -383,7 +393,7 @@ export async function recheck({ seeds = ["/"], under = "/", max = 1500, limit = 
   }
   while (!R.done && Date.now() < end) await new Promise((r) => setTimeout(r, 400));
   const S = window.__s, P = window.__p;
-  const out = [`${R.done ? "完了" : "途中"} ${S.state} ／ 全頁${P?.n} 残り${P?.queue.length} 追加PDF${R.tried.size}${R.error || ""}`];
+  const out = [`${R.done ? "完了" : "途中"} ${S.state} ／ 全頁${P?.n}（読めた${P?.ok} 読めない${P?.bad?.length}） 残り${P?.queue.length} 追加PDF${R.tried.size}${R.error || ""}`];
   if (!R.done && !partial) return out;
   out.push(...(R.wp || (await wp())).slice(0, 14));
   const cut = (x) => { const i = x.search(new RegExp(ANY)); return i < 0 ? "" : x.slice(Math.max(0, i - 60), i + 150); };
