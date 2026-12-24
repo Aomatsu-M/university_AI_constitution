@@ -331,7 +331,8 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
     let busy = 0;
     const retry = (u, why) => { const k = (P.again.get(u) || 0) + 1; P.again.set(u, k); busy++; if (k < (P.ok ? 3 : 6)) { P.n--; Array.prototype.push.call(P.queue, u); } else P.bad.push(`${why} ${u}`); };
     const lot = P.queue.splice(0, P.width);
-    await Promise.all(lot.map(async (u) => {
+    // まれに応答が返らないまま止まる頁があるので、90秒で次へ進む
+    await Promise.race([sleep(90000), Promise.all(lot.map(async (u) => {
       P.n++;
       try {
         if (/\.pdf$/i.test(u)) { P.files.set(u, P.files.get(u) || ""); P.ok++; return; }
@@ -357,7 +358,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
           else if (/^http/.test(x.protocol)) { if (/download|file|attach/i.test(x.pathname)) (P.label ??= new Map()).set(x.href, t.slice(0, 40)); add(x.href); }
         }
       } catch (e) { retry(u, e.name); }
-    }));
+    }))]);
     if (busy) { P.width = Math.max(2, Math.floor(P.width / 2)); await sleep(Math.min(15000, 1500 * busy)); }
     else if (P.width < 6) P.width++;
   }
