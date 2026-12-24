@@ -538,6 +538,28 @@ export async function retry({ seconds = 35 } = {}) {
   return `読み直しの残り${R.again.length} まだ読めない${[...S.pdf, ...R.extra].filter(bad).length}`;
 }
 
+// 該当箇所が多すぎるときに、利用条件を述べた文だけを返す。まずこれを読み、必要なら fresh() で周りも見る。
+const RULE = new RegExp("(?:" + ANY + "|A[Il]ツール|言語モデル|翻訳ツール|機械翻訳|翻訳アプリ)[^。]{0,90}(?:禁止|禁じ|不可|認め(?:ない|ませ)|不正|剽窃|そのまま|丸写し|明記|明示|ないこと|ないで|せず|許可|頼ら|鵜呑|避け|不合格|減点|失格|対象外|自分の言葉|自ら|指示に|取扱|取り扱|ガイドライン|指針|方針)|(?:禁止|不正|剽窃|丸写し)[^。]{0,60}(?:" + ANY + ")", "g");
+export async function strict({ max = 9000, no = /tsecchi|nsecchi|設置の趣旨|認定制度/, before = 90, len = 330 } = {}) {
+  const m = (window.__master ??= await fetch(new URL("../data/master.json", import.meta.url)).then((r) => r.json()));
+  const key = (u) => { try { const h = new URL(u, location.origin); return h.hostname.replace(/^www\./, "") + decodeURIComponent(h.pathname); } catch { return ""; } };
+  const known = new Set([...m.sources, ...m.previousVersions].map((x) => key(x.url)));
+  const S = window.__s, R = window.__r, P = window.__p, out = [], seen = new Set();
+  const at = new Map([...S.links, ...P.files].map(([u]) => [name(u), u]));
+  const put = (label, u, x) => { for (const q of x.matchAll(RULE)) {
+    const k = q[0].slice(0, 45); if (seen.has(k) || known.has(key(u))) continue; seen.add(k);
+    out.push(`${label} | ${x.slice(Math.max(0, q.index - before), q.index - before + len)}`);
+  } };
+  let h = "", u = "";
+  for (const x of [...S.pdf, ...(R.extra || [])]) {
+    if (!x.startsWith("  [")) { h = x.split(" 全")[0].slice(-60); u = at.get(h.split(" ").pop()) || ""; continue; }
+    if (!no.test(h)) put("■" + h + " " + x.slice(2, 8).trim(), u, x.replace(/^\s*\[p\d+\] /, ""));
+  }
+  for (const [p, a] of P.hit) if (!no.test(p)) for (const x of a) put("●" + dec(p).slice(-60), p, x);
+  const top = `${R.done ? "" : "★まだ途中 "}${location.host} 全頁${P.n}（読めた${P.ok}） PDF${R.tried.size + S.pdf.filter((x) => !x.startsWith("  [")).length} 残りPDF${R.more ?? "未"} 条件${out.length}${R.error || ""}`;
+  return [top, ...out].join("\n").replace(/[?=&]/g, " ").slice(0, max).match(/[\s\S]{1,900}/g);
+}
+
 const limitOf = (R) => R.limit || 200;
 export async function fresh({ seconds = 5, max = 7200, more = 22, len = 230 } = {}) {
   const o = await recheck({ seconds, partial: true });
