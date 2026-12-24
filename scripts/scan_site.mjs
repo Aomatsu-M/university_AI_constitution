@@ -11,6 +11,15 @@ const HIT = "(?:生成[系型]?A[Il]|ChatGPT|(?<![A-Za-z])AI(?![A-Za-z]))";
 const norm = (s) => s.normalize("NFKC").replace(/\?[\w%.-]+=[^\s<>"]*/g, "").replace(/\s+/g, "");
 const name = (u) => decodeURI(u.split("?")[0].split("/").pop()).slice(-50);
 
+// 古いページは Shift_JIS や EUC-JP のことがある。ヘッダーに文字コードがなければ、HTMLの meta から判断する
+async function body(r) {
+  const b = await r.arrayBuffer();
+  let cs = (r.headers.get("content-type") || "").match(/charset=["']?([\w-]+)/i)?.[1];
+  cs ||= new TextDecoder("latin1").decode(b.slice(0, 3000)).match(/charset=["']?\s*([\w-]+)/i)?.[1] || "utf-8";
+  if (!/utf-?8/i.test(cs)) (window.__cs = window.__cs || new Set()).add(cs);
+  try { return new TextDecoder(cs).decode(b); } catch { return new TextDecoder().decode(b); }
+}
+
 let lib;
 async function pdfjs() {
   if (lib) return lib;
@@ -111,7 +120,7 @@ export async function scan({ seeds = ["/"], max = 80, extra = [], under = "/", o
         const type = r.headers.get("content-type") || "";
         if (r.ok && /pdf/.test(type)) { files.set(u, labels.get(u) || ""); return; }
         if (!r.ok || !/html/.test(type)) return void err++;
-        const doc = new DOMParser().parseFromString(await r.text(), "text/html");
+        const doc = new DOMParser().parseFromString(await body(r), "text/html");
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
         for (const m of norm(doc.body.textContent).matchAll(/.{0,120}(?:生成[系型]?AI|ChatGPT).{0,200}/g)) S.html.push(`[${new URL(u).pathname}] ` + m[0]);
         for (const m of norm(doc.body.textContent).matchAll(new RegExp(`.{0,60}(?:${PLAIN}).{0,150}`, "g"))) if (!/生成/.test(m[0])) S.html.push(`[${new URL(u).pathname}] ` + m[0]);
@@ -293,7 +302,7 @@ export async function pages({ seeds = ["/"], under = "/", max = 400, seconds = 4
         if (!r.ok) return void P.bad.push(`${r.status} ${u}`);
         P.ok++;
         if (!/html/.test(r.headers.get("content-type") || "")) return;
-        const doc = new DOMParser().parseFromString(await r.text(), "text/html");
+        const doc = new DOMParser().parseFromString(await body(r), "text/html");
         doc.querySelectorAll("script,style").forEach((e) => e.remove());
         const h = near(norm(doc.body.textContent));
         if (h.length) P.hit.set(new URL(u).pathname, h);
