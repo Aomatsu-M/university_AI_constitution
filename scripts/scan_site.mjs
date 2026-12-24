@@ -194,3 +194,34 @@ export async function audit({ seeds = ["/"], max = 90, seconds = 40 } = {}) {
   if (want.length) out.push(`?付きPDF ${want.length}件中${k}件を確認`);
   return out;
 }
+
+// 学生便覧・要項・シラバスのPDFまで読み、利用条件らしい箇所だけを短く返す。
+// start() で始めて最大 seconds 秒待ち、終わらなければ report() を続けて呼ぶ。
+const STRICT = /禁止|認め|不正|剽窃|そのまま|指示|明記|同様|控え|ては[ない]|ないこと|可否|留意|注意|可能性があ/;
+const wait = async (seconds) => { const end = Date.now() + seconds * 1000; while (Date.now() < end && !/完了/.test(window.__s.state)) await new Promise((r) => setTimeout(r, 500)); };
+export async function start(options = {}, seconds = 38) {
+  scan({ max: 70, limit: 34, ...options });
+  await wait(seconds);
+  return window.__s.state;
+}
+export async function report(seconds = 38) {
+  await wait(seconds);
+  const S = window.__s, out = [S.state], unread = [], done = [];
+  const cut = (x) => { const i = x.search(/生成[系型]?A[Il]|ChatGPT/); return i < 0 ? "" : x.slice(0, 8) + x.slice(Math.max(8, i - 70), i + 170); };
+  const seen = new Set();
+  for (const x of S.html) { const c = cut(x); if (STRICT.test(c) && !seen.has(c.slice(-60)) && seen.add(c.slice(-60)) && seen.size < 8) out.push(`頁 ${x.slice(0, x.indexOf("]") + 1)} ${c.slice(8)}`); }
+  for (const x of S.outside.filter((x) => /生成|ChatGPT|便覧|手引|要項|履修/.test(x)).slice(0, 6)) out.push("外 " + x.slice(0, 120));
+  let head = "", k = 0;
+  for (const x of S.pdf) {
+    if (!x.startsWith("  [")) {
+      head = x; k = 0;
+      const m = x.match(/文字なし=(\S+)/);
+      if (!m || /頁/.test(m[1]) || m[1].split(",").length > 5 || /文字化け/.test(x)) unread.push(x.slice(0, 80));
+      done.push(x.split(" 全")[0].slice(0, 22));
+      continue;
+    }
+    const c = cut(x);
+    if (c && STRICT.test(c) && k < 8) { if (!k++) out.push("■" + head.slice(0, 90)); out.push(c); }
+  }
+  return [...out, "--読めない頁が多い", ...unread.slice(0, 14), "--読んだPDF " + done.join("/").slice(0, 700)];
+}
