@@ -60,7 +60,7 @@ export async function readPdf(url, { full = false, pages = null } = {}) {
   let data;
   for (let k = 0; ; k++) {
     try {
-      const r = await fetch(url, { signal: AbortSignal.timeout(90000) });
+      const r = await fetch(url, { signal: AbortSignal.timeout(same ? 90000 : 10000) });
       data = await r.arrayBuffer();
       if (same) window.__deny = r.status === 403 ? (window.__deny || 0) + 1 : 0; // 403 が続いたら rest() を止める
       if (r.status === 404 || r.status === 403 || new TextDecoder("latin1").decode(data.slice(0, 1024)).includes("%PDF")) break;
