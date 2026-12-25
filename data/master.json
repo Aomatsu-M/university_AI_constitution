@@ -220,14 +220,27 @@
       "rosterUrls": [
         "https://search.keinet.ne.jp/search/pref_search?pref=28"
       ]
+    },
+    {
+      "id": "19",
+      "name": "奈良・和歌山",
+      "prefectures": [
+        "奈良県",
+        "和歌山県"
+      ],
+      "rosterUrls": [
+        "https://search.keinet.ne.jp/search/pref_search?pref=29",
+        "https://search.keinet.ne.jp/search/pref_search?pref=30"
+      ]
     }
   ],
   "nextBatch": {
-    "id": "19",
-    "name": "奈良県・和歌山県",
+    "id": "20",
+    "name": "鳥取県・島根県・岡山県",
     "prefectures": [
-      "奈良県",
-      "和歌山県"
+      "鳥取県",
+      "島根県",
+      "岡山県"
     ]
   },
   "notes": [
@@ -10043,6 +10056,218 @@
       "scopes": [
         "学内"
       ]
+    },
+    {
+      "id": "NR-U01",
+      "name": "奈良教育大学",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "nara-edu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。68頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NR-U02",
+      "name": "奈良女子大学",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "nara-wu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。53頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "NR-U03",
+      "name": "奈良県立大学",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "narapu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "公開資料未発見",
+      "followUp": "本サイトを自動で巡回したが、応答が遅く、254頁で止めた。59頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "NR-U04",
+      "name": "奈良県立医科大学",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "naramed-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。91頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NR-U05",
+      "name": "畿央大学",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kio.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NR-U06",
+      "name": "帝塚山大学",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "tezukayama-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの195頁を自動で巡回したところで、サイトが接続を断るようになり、中止した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "NR-U07",
+      "name": "天理大学",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "tenri-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。46頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NR-U08",
+      "name": "奈良大学",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "nara-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NR-U09",
+      "name": "奈良学園大学",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "naragakuen-u.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全821頁を自動で巡回し、生成AIの記載を探した。65頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "WK-U01",
+      "name": "和歌山大学",
+      "prefecture": "和歌山県",
+      "region": "近畿",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "wakayama-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。15頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "WK-U02",
+      "name": "和歌山県立医科大学",
+      "prefecture": "和歌山県",
+      "region": "近畿",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "wakayama-med.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。28頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "WK-U03",
+      "name": "高野山大学",
+      "prefecture": "和歌山県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "koyasan-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "WK-U04",
+      "name": "和歌山信愛大学",
+      "prefecture": "和歌山県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "wsu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。9頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "WK-U05",
+      "name": "和歌山リハビリテーション専門職大学",
+      "prefecture": "和歌山県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "wakayama.kyowa.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全229頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
     }
   ],
   "documents": [
@@ -34237,6 +34462,269 @@
       "checkedOn": "2026-12-25",
       "batch": "18",
       "readScope": "全文"
+    },
+    {
+      "id": "NR-D01",
+      "universityIds": [
+        "NR-U01"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの注意喚起",
+      "audience": "学生",
+      "title": "生成AIの使用に関する注意喚起",
+      "dateLabel": "2023年6月30日",
+      "documentDate": "2023-06-30",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "出力をそのまま自分の文章として使うと、盗用にあたる可能性が高い。授業のレポートなら試験の不正行為、論文なら研究の不正行為になりうる。素材として使うときも、内容が正しいかを吟味する。",
+      "note": "副学長（教育担当）名の文書。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "丸写し",
+        "不正行為",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "NR-D01-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "readScope": "全文"
+    },
+    {
+      "id": "NR-D02",
+      "universityIds": [
+        "NR-U04"
+      ],
+      "scope": "学内",
+      "kind": "利用ガイドライン",
+      "audience": "学生・教職員",
+      "title": "奈良県立医科大学生成系AI利用ガイドライン",
+      "dateLabel": "2024年12月5日",
+      "documentDate": "2024-12-05",
+      "year": 2024,
+      "academicYear": 2024,
+      "summary": "出力をそのままレポートや論文に使うと、不正行為にあたる可能性がある。授業での利用は、担当教員の指導に従う。生成物を公開するときは、AIで作ったこと、使ったツール、作り方を示す。",
+      "note": "教職員と学生から意見を募って決めた。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "不正行為",
+        "利用申告",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "NR-D02-S1",
+        "NR-D02-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "readScope": "全文"
+    },
+    {
+      "id": "NR-D03",
+      "universityIds": [
+        "NR-U05"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの注意事項",
+      "audience": "学生",
+      "title": "生成AIの利用について",
+      "dateLabel": "2026年12月1日",
+      "documentDate": "2026-12-01",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "授業で使ってよいかは担当教員の指示で確かめ、分からなければ使う前に聞く。任せきりにしたり、そのまま提出したりすることは認めない。使ったツール、目的、箇所を示し、指示文や履歴を残しておく。",
+      "note": "教育推進室長名の文書。患者や実習先の情報、学内限定の資料も入力しないよう求める。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "事前確認",
+        "利用申告",
+        "履歴保存",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "NR-D03-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "readScope": "全文"
+    },
+    {
+      "id": "NR-D04",
+      "universityIds": [
+        "NR-U07"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの考え方",
+      "audience": "学生",
+      "title": "天理大学におけるChatGPT等の生成AIの教育・学習への利用について【学生向け】",
+      "dateLabel": "日付の記載なし",
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "授業で使ってよいかどうかを含め、授業ごとに担当教員に確かめて使う。出力をそのまま解答に使うのは適切でなく、剽窃とみなす場合がある。利用を禁止する授業もある。",
+      "note": "大学の方針をまとめたページに載っている。",
+      "tags": [
+        "授業",
+        "丸写し",
+        "不正行為",
+        "事前確認",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "NR-D04-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "readScope": "全文"
+    },
+    {
+      "id": "NR-D05",
+      "universityIds": [
+        "NR-U08"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "生成AIの利用ガイドライン（暫定版）",
+      "dateLabel": "2025年度",
+      "documentDate": null,
+      "year": 2025,
+      "academicYear": 2025,
+      "summary": "AIが作ったものを、自分のレポートとして出してはならない。他人の文章の盗用と同じ不正行為につながる。個人情報や、守秘義務のある情報は入力しない。",
+      "note": "学生支援センター長と通信教育部長の連名の文書。暫定版として公開している。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "不正行為",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "NR-D05-S1",
+        "NR-D05-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "readScope": "全文"
+    },
+    {
+      "id": "WK-D01",
+      "universityIds": [
+        "WK-U01"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの注意事項",
+      "audience": "学生",
+      "title": "学修におけるChatGPT等の生成AIの利用について",
+      "dateLabel": "2023年7月19日",
+      "documentDate": "2023-07-19",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "原則として禁止しない。レポートや学位論文にそのまま使うと、成績評価の不正行為を定めた学内の要項により、不正行為として扱うことがある。使うときは教員に相談し、指示に従う。",
+      "note": "理事（教育担当）名の文書。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "丸写し",
+        "不正行為",
+        "評価",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "WK-D01-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "readScope": "全文"
+    },
+    {
+      "id": "WK-D02",
+      "universityIds": [
+        "WK-U02"
+      ],
+      "scope": "学内",
+      "kind": "大学全体の方針",
+      "audience": "学生・教職員",
+      "title": "本学における生成AIの適切な利用に関する方針",
+      "dateLabel": "2026年7月10日",
+      "documentDate": "2026-07-10",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "課題で使ってよいかは、先に教員の指示を仰ぐ。レポートで使ったら、その旨、箇所、AIの名前を必ず書く。丸写しや少し直しただけのレポート、臨床判断の根拠にすること、許可なく試験で使うことを禁止する。",
+      "note": "理事長・学長名の文書。教員には評価方法への配慮を求める。保健看護学部の2026年度の学生便覧も、出力を自分が作ったように見せることを盗用としている。",
+      "tags": [
+        "授業",
+        "レポート",
+        "試験",
+        "丸写し",
+        "利用申告",
+        "事前確認",
+        "研究",
+        "評価",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "WK-D02-S1",
+        "WK-D02-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "readScope": "全文"
+    },
+    {
+      "id": "WK-D03",
+      "universityIds": [
+        "WK-U04"
+      ],
+      "scope": "学内",
+      "kind": "履修のてびきの記載",
+      "audience": "学生",
+      "title": "履修のてびき（2026年度版）",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "定期試験のレポートと卒業論文では、AIが作った文章をそのまま提出することを認めない。違反が分かれば、不正行為として扱う。",
+      "note": "23頁に記載がある。2025年度版にも同じ記載がある。",
+      "tags": [
+        "レポート",
+        "試験",
+        "卒論・学位論文",
+        "丸写し",
+        "不正行為"
+      ],
+      "sourceIds": [
+        "WK-D03-S1",
+        "WK-D03-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "19",
+      "readScope": "一部"
     }
   ],
   "sources": [
@@ -40653,6 +41141,78 @@
       "role": "本文掲載先",
       "url": "https://www.umds.ac.jp/230508-2/",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NR-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://www.nara-edu.ac.jp/students/AIchuuikanki.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NR-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://www.naramed-u.ac.jp/university/nyushijoho/gakuseiseikatu/documents/seiseikeaiguideline.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NR-D02-S2",
+      "role": "関連情報",
+      "url": "https://www.naramed-u.ac.jp/university/nyushijoho/gakuseiseikatu/seiseikeiaiguideline.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NR-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kio.ac.jp/wpmlmain/wp-content/uploads/2026/12/20261201_AIriyou.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NR-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tenri-u.ac.jp/about/guideline/generative-ai/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NR-D05-S1",
+      "role": "本文掲載先",
+      "url": "https://www.nara-u.ac.jp/2025aiguidezantei.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NR-D05-S2",
+      "role": "関連情報",
+      "url": "https://www.tsushin.nara-u.ac.jp/news/20251010352/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "WK-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://www.wakayama-u.ac.jp/_files/00719933/ChatGPT.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "WK-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://www.wakayama-med.ac.jp/gakunai/files/seiseiAI.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "WK-D02-S2",
+      "role": "関連情報",
+      "url": "https://www.wakayama-med.ac.jp/gakunai/seiseiai.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "WK-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.wsu.ac.jp/cms/wp_shinai/wp-content/uploads/wsu_rishu_tebiki_edu_2026.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "WK-D03-S2",
+      "role": "関連情報",
+      "url": "https://www.wsu.ac.jp/cms/wp_shinai/wp-content/uploads/wsu_rishu_tebiki_edu_2025.pdf",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -41479,6 +42039,17 @@
       "checkedOn": "2026-12-25",
       "reason": "学内限定",
       "attempt": "2026年4月1日のお知らせに、生成AI機能を使うときは学内サイト（kwic）の案内を確かめるようにとある",
+      "lastTriedOn": "2026-12-25"
+    },
+    {
+      "id": "NR-L01",
+      "universityId": "NR-U01",
+      "title": "生成AIの利用ガイドライン（情報センター）",
+      "status": "学内限定。2025年11月26日策定",
+      "evidenceUrl": "https://www.nara-edu.ac.jp/IPC/news/2025/11/ai.html",
+      "checkedOn": "2026-12-25",
+      "reason": "学内限定",
+      "attempt": "お知らせに、ガイドラインを学内専用のページに載せたとある。授業では各教員の指示に従うよう案内している",
       "lastTriedOn": "2026-12-25"
     }
   ],
