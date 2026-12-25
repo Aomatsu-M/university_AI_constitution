@@ -3,6 +3,7 @@
 
   python3 scripts/themes.py export 観点の1字… > 下書き   まだ記号のない文を「大学ID<TAB>観点<TAB>文」で出す
   python3 scripts/themes.py add 下書き.tsv…             「大学ID<TAB>観点<TAB>文<TAB>記号[,記号]」を取り込む
+  python3 scripts/themes.py table                       docs/theme-counts.md に、まとまりごとの大学数と大学名を書き出す
   python3 scripts/themes.py                             検証と集計（記号ごとの大学数）
 保存先は data/themes.csv。文を書き直すと、その文の記号は外れるので、付け直す。
 """
@@ -25,6 +26,26 @@ def save(M,P):
         w=csv.writer(h); w.writerow(['大学ID','大学名','観点','記号','文'])
         for k in P:
             if k in M: w.writerow([k[0],P[k],k[1],' '.join(M[k]),k[2]])
+def table(P,M,C):
+    N={}; NI={}
+    for f in sorted(glob.glob(R+'/data/review/*.json')):
+        for x in json.load(open(f,encoding='utf-8')): N[x['id']]=x['name'].removesuffix('大学'); NI[x['id']]=x['noInstruction']
+    U=collections.defaultdict(dict)
+    for k,v in M.items():
+        for c in v: U[c][k[0]]=1
+    ks=['勧める','使える','教員に確かめる','使えない','書いていない']; tot=collections.Counter(NI.values())
+    o=['# まとまりごとの大学数と大学名','','`python3 scripts/themes.py table` で作り直します。記号の意味は [theme-guide.md](theme-guide.md) を見てください。','',
+       f'- 対象は、大学としての方針がある{len(N)}校です。1校に、いくつもの記号が付きます。',
+       '- 数は「判断材料の短い文に書かれていた大学の数」です。1校あたり5〜8文に絞って記録しているため、書かれていないことと、原文にないことは同じではありません。',
+       '- 右の5列は、教員の指示がないときの扱いごとの割合（％）です（'+'、'.join(f'{k}{tot[k]}校' for k in ks)+'）。','']
+    names=dict(P='AIの位置付け',L='学びの考え方',R='判断と責任',S='学生のルール',T='授業と評価',H='大学の支援と進め方',V='理念と専門',O='その他')
+    for a,t in names.items():
+        o+=[f'## {t}','','| 記号 | まとまり | 校数 | '+' | '.join(ks)+' |','|---|---|--:|'+'--:|'*5]
+        cs=[c for c in C if c[0]==a and U[c]]
+        for c in cs: o.append(f'| {c} | {C[c]} | {len(U[c])} | '+' | '.join(str(round(100*sum(NI[i]==k for i in U[c])/tot[k])) for k in ks)+' |')
+        o.append('')
+        for c in cs: o+=[f'<details><summary>{c} {C[c]}（{len(U[c])}校）</summary>','','、'.join(N[i] for i in U[c]),'','</details>','']
+    open(R+'/docs/theme-counts.md','w',encoding='utf-8').write('\n'.join(o)); print('docs/theme-counts.md')
 def main():
     a=sys.argv[1:]; P=points(); M=load(); C=codes()
     if a and a[0]=='export':
@@ -40,6 +61,7 @@ def main():
                 if k not in P or not 1<=len(v)<=2 or any(x not in C for x in v): bad+=1; print('不正',f,n,l[:90].rstrip()); continue
                 M[k]=v; ok+=1
         save(M,P); print('取り込み',ok,'不正',bad)
+    if a and a[0]=='table': return table(P,M,C)
     miss=[k for k in P if k not in M]; stale=[k for k in M if k not in P]
     print('文',len(P),'記号なし',len(miss),'元の文がない',len(stale))
     U=collections.defaultdict(set)

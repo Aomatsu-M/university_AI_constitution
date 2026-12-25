@@ -6,7 +6,7 @@
 
 ## 調査の進み具合
 
-2026年12月25日現在、北海道、東北6県、北関東3県、埼玉県、千葉県、神奈川県、東京都と、山梨県、新潟県、長野県、富山県、石川県、福井県、岐阜県、静岡県、愛知県、三重県、滋賀県、近畿の6府県、中国地方の5県、四国の4県、福岡県、佐賀県、長崎県、熊本県、大分県、宮崎県、鹿児島県、沖縄県の計793校を調べ、513校で930件の本文を確認しました。47都道府県の調査が一巡し、漏れていた通信制の大学など5校を加えました（[追加調査](batches/28-tsuika.md)）。このあとは、手掛かりの再確認を進めます。
+2026年12月25日現在、北海道、東北6県、北関東3県、埼玉県、千葉県、神奈川県、東京都と、山梨県、新潟県、長野県、富山県、石川県、福井県、岐阜県、静岡県、愛知県、三重県、滋賀県、近畿の6府県、中国地方の5県、四国の4県、福岡県、佐賀県、長崎県、熊本県、大分県、宮崎県、鹿児島県、沖縄県の計793校を調べ、513校で931件の本文を確認しました。47都道府県の調査が一巡し、漏れていた通信制の大学など5校を加えました（[追加調査](batches/28-tsuika.md)）。このあとは、手掛かりの再確認を進めます。
 
 **第1〜6回の182校を、もう一度検索しています。** 以前の検索方法には漏れがありました。「公開資料未発見」の52校と、手掛かりだけの5校は検索し終え、12校で資料が見つかりました。本文を確認済みの125校のうち、北海道の29校、東北北部の16校、東北南部の17校、北関東の25校、埼玉の19校、千葉の17校も終え、39校で101件を加えました。東北学院大学も最後まで検索しました。
 
@@ -30,14 +30,14 @@
 | [06 千葉（2）](batches/06-chiba-2.md) | 千葉の私立後半 | 14 | 13 | 54 | [CSV](batches/06-chiba-2.csv) |
 | [07 神奈川（1）](batches/07-kanagawa-1.md) | 神奈川の国公立・私立前半 | 16 | 14 | 56 | [CSV](batches/07-kanagawa-1.csv) |
 | [07 神奈川（2）](batches/07-kanagawa-2.md) | 神奈川の私立後半 | 16 | 12 | 23 | [CSV](batches/07-kanagawa-2.csv) |
-| [08 東京（1）](batches/08-tokyo-1.md) | 東京の国公立 | 11 | 9 | 18 | [CSV](batches/08-tokyo-1.csv) |
+| [08 東京（1）](batches/08-tokyo-1.md) | 東京の国公立 | 11 | 9 | 19 | [CSV](batches/08-tokyo-1.csv) |
 | [08 東京（2）](batches/08-tokyo-2.md) | 東京の私立前半（青山学院〜聖路加国際） | 39 | 31 | 42 | [CSV](batches/08-tokyo-2.csv) |
-| [08 東京（3）](batches/08-tokyo-3.md) | 東京の私立中盤（専修〜東京農業） | 41 | 22 | 31 | [CSV](batches/08-tokyo-3.csv) |
-| [08 東京（4）](batches/08-tokyo-4.md) | 東京の私立後半（東京富士〜早稲田） | 39 | 27 | 36 | [CSV](batches/08-tokyo-4.csv) |
+| [08 東京（3）](batches/08-tokyo-3.md) | 東京の私立中盤（専修〜東京農業） | 41 | 22 | 33 | [CSV](batches/08-tokyo-3.csv) |
+| [08 東京（4）](batches/08-tokyo-4.md) | 東京の私立後半（東京富士〜早稲田） | 39 | 27 | 39 | [CSV](batches/08-tokyo-4.csv) |
 | [09 山梨・新潟](batches/09-yamanashi-niigata.md) | 山梨・新潟 | 27 | 15 | 19 | [CSV](batches/09-yamanashi-niigata.csv) |
 | [10 長野・富山・石川・福井](batches/10-nagano-hokuriku.md) | 長野・富山・石川・福井 | 34 | 25 | 31 | [CSV](batches/10-nagano-hokuriku.csv) |
 | [11 岐阜・静岡](batches/11-gifu-shizuoka.md) | 岐阜・静岡 | 25 | 12 | 14 | [CSV](batches/11-gifu-shizuoka.csv) |
-| [12 愛知（1）](batches/12-aichi-1.md) | 愛知の国公立・私立前半（愛知〜星城） | 27 | 15 | 23 | [CSV](batches/12-aichi-1.csv) |
+| [12 愛知（1）](batches/12-aichi-1.md) | 愛知の国公立・私立前半（愛知〜星城） | 27 | 15 | 25 | [CSV](batches/12-aichi-1.csv) |
 | [13 愛知（2）](batches/13-aichi-2.md) | 愛知の私立後半（大同〜名城） | 26 | 11 | 16 | [CSV](batches/13-aichi-2.csv) |
 | [14 三重・滋賀](batches/14-mie-shiga.md) | 三重・滋賀 | 16 | 10 | 15 | [CSV](batches/14-mie-shiga.csv) |
 | [15 京都](batches/15-kyoto.md) | 京都 | 33 | 23 | 29 | [CSV](batches/15-kyoto.csv) |
@@ -54,9 +54,9 @@
 | [26 熊本・大分](batches/26-kumamoto-oita.md) | 熊本と大分の国公私立（14校） | 14 | 8 | 13 | [CSV](batches/26-kumamoto-oita.csv) |
 | [27 宮崎・鹿児島・沖縄](batches/27-miyazaki-kagoshima-okinawa.md) | 宮崎、鹿児島、沖縄の国公私立（20校） | 20 | 12 | 20 | [CSV](batches/27-miyazaki-kagoshima-okinawa.csv) |
 | [28 追加調査](batches/28-tsuika.md) | 通信制の大学など（5校） | 5 | 2 | 3 | [CSV](batches/28-tsuika.csv) |
-| 合計 | 47都道府県 | 793 | 513 | 930 | [統合CSV](data/all.csv) |
+| 合計 | 47都道府県 | 793 | 513 | 931 | [統合CSV](data/all.csv) |
 
-本文を確認できた930件のうち、学内向けが673件、入試向けが163件です。残る94件は個別授業、投稿、公募、学習支援に限られます。本文未確認の手掛かり89件と旧版125件は別に管理しています。
+本文を確認できた931件のうち、学内向けが674件、入試向けが163件です。残る94件は個別授業、投稿、公募、学習支援に限られます。本文未確認の手掛かり90件と旧版125件は別に管理しています。
 
 「本文を確認」には、文書全体を読んだ資料と、該当箇所だけを読んだ資料があります。統合CSVの「読んだ範囲」で見分けられます。「全文」は全ページを確認したことを表し、長い要項や便覧では、全ページの文字から「AI」などの語を拾って該当箇所を読んでいます。該当箇所だけの資料には、ほかの条件が残っている可能性があります。
 
@@ -80,11 +80,15 @@
 
 ## ラベル付けの判断材料
 
-[`data/review/`](data/review/) に、原文を読み直して書いた要点と考え方を、1校1件で記録しています（2026年12月25日から作業中）。AIの位置付け、学びの考え方、判断と責任、学生のルール、授業と評価、大学の支援、理念と専門などの観点ごとに短い文で残し、あとから別の分け方を試せるようにしています。ラベルはまだ付けていません。
+大学としての方針がある483校すべての文書を読み直し、要点と考え方を1校1件で記録しています。ラベルはまだ付けていません。
 
-- 書き方と基準：[docs/review-guide.md](docs/review-guide.md)
-- 取り込みと検証：`python3 scripts/review.py`（残りの大学は `python3 scripts/review.py todo`）
-- ラベルの案：[70校での比較](docs/label-kangaekata-draft2.md)
+- **分かったことのまとめ：[docs/review-summary.md](docs/review-summary.md)**（分かれるところ、文書の新しさによる違い、方向の見直し候補）
+- 1校ごとの記録：[`data/review/`](data/review/)（位置付け、学び、責任、学生のルール、授業と評価、支援、理念の観点ごとの短い文）。書き方は [docs/review-guide.md](docs/review-guide.md)
+- 短い文につけたまとまりの記号：[data/themes.csv](data/themes.csv)。記号の意味は [docs/theme-guide.md](docs/theme-guide.md)、数と大学名は [docs/theme-counts.md](docs/theme-counts.md)
+- 道具：`python3 scripts/review.py`（記録の取り込みと検証）、`python3 scripts/themes.py`（記号の取り込みと集計）
+- 以前のラベルの案：[70校での比較](docs/label-kangaekata-draft2.md)
+
+記号は、あとから別の分け方で付け直せます。もとの短い文と文書への対応は `data/review/` に残ります。
 
 ## 資料を探す
 

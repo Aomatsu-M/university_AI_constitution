@@ -143,7 +143,7 @@ OT-U04　公開資料未発見
 OT-U05　学内
 
 - [教育・学習における生成AIの利用ポリシー（改訂版）](https://www.apu.ac.jp/academic/assets/file/class_info/policyforAI/Precautions_for_using_AI_in_education_and_learning_J.pdf)　OT-D04 ／ 学内 ／ 学生・教職員 ／ 2025年7月28日  
-  期末試験、評価、レポートでは、担当教員の許可がない限り使用を禁止する。2026年度から、許す程度を5つに分けてシラバスに書く。使ったら、支援を受けた部分を示す。大学名の文書（全6頁）。5つの区分は、完全制限、使用制限、限定使用、完全に許可、担当教員に確認。 [関連ページ](https://www.apu.ac.jp/academic/class_info/policyforAI/)
+  期末試験、評価、レポートでは、担当教員の許可がない限り使用を禁止する。2026年度から、許す程度を5つに分けてシラバスに書くことを推奨する。使ったら、支援を受けた部分を示す。大学名の文書（全6頁）。5つの区分は、完全制限、使用制限、限定使用、完全に許可、担当教員に確認。 [関連ページ](https://www.apu.ac.jp/academic/class_info/policyforAI/)
 
   [旧版 2023年5月ごろ](https://www.apu.ac.jp/home/Usage_of_Generative_AI_at_APU_J.pdf)　「APUにおける生成系AIの利活用について」。改訂前の文書。
 
