@@ -137,9 +137,20 @@ TK-U105　学内
 TK-U106　学内
 
 - [日本獣医生命科学大学における生成AIの利用に関するガイドライン](https://www.nvlu.ac.jp/wp-content/uploads/2024/09/Guidelines-for-Usage-of-Generative-AI-at-Nippon-Veterinary-and-Life-Science-University.pdf)　TK-D102 ／ 学内 ／ 学生 ／ 2024-08-19  
-  一律には禁止しない。レポートなどに使った場合は、利用日時、サービス名、入力した内容の概要を必ず明記する。学長名。個人情報や秘密の情報は入力しない。内容は、別の情報源でも確かめる。
+  一律には禁止せず、上手に活用してほしいとする。使うときは、大学の教育目的と3つのポリシーに沿わせる。個人情報や機密情報の入力は禁止する。学長名。学部、大学院、教員、付属動物医療センターごとに運用の手引きがある。出力の内容は、必ず自分で確かめる。
 
   [旧版 2023-05-26](https://www.nvlu.ac.jp/news/20230526-01.html/)　最初の通知。
+
+- [生成AI利用ガイドラインに係る運用手引き（学部）](https://www.nvlu.ac.jp/wp-content/uploads/2024/12/operation_manual_for_undergraduate_students.pdf)　TK-D128 ／ 学内 ／ 学部学生 ／ 2024-12-10  
+  課題資料、実習レポート、研究報告に使った場合は、利用日時、サービス名、入力した内容の概要を必ず明記する。主に、自分で書いた文章の校正に使うよう勧める。獣医学部長と応用生命科学部長の連名。課題やレポートに使う画像を、AIで作ることは認めない。頼りすぎると学習の効果が薄れるとする。 [関連ページ](https://www.nvlu.ac.jp/universityguidance/generativeai.html/)
+
+- [生成AI利用ガイドラインに係る運用手引き（大学院）](https://www.nvlu.ac.jp/wp-content/uploads/2024/12/operation_manual_for_graduate_students.pdf)　TK-D129 ／ 学内 ／ 大学院生 ／ 2024-12-10  
+  学位論文は自分で執筆することを前提に、AIの利用は禁止しない。出力をそのまま、またはそれに近い形で使うことは認めない。参考にした部分は必ず示す。獣医生命科学研究科長名。AIで作った画像や加工した画像は、研究の手法として使う場合を除き、学位論文に使えない。未発表の研究の情報を入力しない。 [関連ページ](https://www.nvlu.ac.jp/universityguidance/generativeai.html/)
+
+- [生成AI利用ガイドラインに係る運用手引き（教員）](https://www.nvlu.ac.jp/wp-content/uploads/2024/12/operation_manual_for_teachers.pdf)　TK-D130 ／ 学内 ／ 教員 ／ 2024-12-10  
+  授業の資料や試験問題の作成、レポートの評価に使うことは禁止しない。ただし、最終の判断は教員が行い、AIに丸投げすることは禁止する。教務委員会委員長名。学生や教員の個人情報、部外秘の学内情報を入力しない。 [関連ページ](https://www.nvlu.ac.jp/universityguidance/generativeai.html/)
+
+再調査　付属動物医療センター向けの運用手引き（2024年12月20日）もあるが、診療での利用が中心のため、登録していない。
 
 ### 日本女子大学　私立
 
