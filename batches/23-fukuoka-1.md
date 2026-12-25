@@ -155,8 +155,8 @@ FK-U17　学内
 
 FK-U18　学内
 
-- [西南学院大学の教育活動における生成AI利用ガイドライン](https://www.seinan-gu.ac.jp/campuslife/class/fo0flp0000005aj2-att/251125_seiseiaiguideline.pdf)　FK-D09 ／ 学内 ／ 学生・教員 ／ 2025年11月25日ごろ  
-  教育活動で使うことができる。教員は、課題や試験での使用の可否、範囲、申告の方法を示す。指定された範囲や方法を超えて使うと不正な利用とされ、評価に反映される。教学マネジメント委員会が所管する文書（全8頁）。日付は、ファイル名から判断した。 [関連ページ](https://www.seinan-gu.ac.jp/campuslife/class/16921.html)
+- [西南学院大学の教育活動における生成AI利用ガイドライン](https://www.seinan-gu.ac.jp/campuslife/class/fo0flp0000005aj2-att/251125_seiseiaiguideline.pdf)　FK-D09 ／ 学内 ／ 学生・教員 ／ 2025年10月21日制定・施行  
+  教育活動で使うことができる。教員は、課題や試験での使用の可否、範囲、申告の方法を示す。指定された範囲や方法を超えて使うと不正な利用とされ、評価に反映される。教学マネジメント委員会が所管する文書（全8頁）。 [関連ページ](https://www.seinan-gu.ac.jp/campuslife/class/16921.html)
 
 再調査　本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。19頁は開けなかった。
 
