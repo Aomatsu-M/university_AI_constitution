@@ -11258,7 +11258,7 @@
       "checkedOn": "2026-12-25",
       "batch": "22",
       "status": "学内",
-      "followUp": "本サイトの約740頁を自動で巡回し、生成AIの記載を探した。応答が遅いため、残りは巡回していない。",
+      "followUp": "本サイトの751頁を自動で巡回し、生成AIの記載を探した。62頁は開けなかった。応答が遅いため、残りは巡回していない。",
       "scopes": [
         "学内"
       ]
@@ -11318,7 +11318,7 @@
       "checkedOn": "2026-12-25",
       "batch": "22",
       "status": "学内",
-      "followUp": "本サイトの約440頁を自動で巡回し、生成AIの記載を探した。応答が遅いため、残りは巡回していない。",
+      "followUp": "本サイトの623頁を自動で巡回し、生成AIの記載を探した。50頁は開けなかった。応答が遅いため、残りは巡回していない。",
       "scopes": [
         "学内"
       ]
@@ -37478,6 +37478,35 @@
       "checkedOn": "2026-12-25",
       "batch": "22",
       "readScope": "全文"
+    },
+    {
+      "id": "KC-D04",
+      "universityIds": [
+        "KC-U01"
+      ],
+      "scope": "学内",
+      "kind": "卒業論文とレポートでの使用",
+      "audience": "学生",
+      "title": "卒業論文・レポート等における生成AIの使用について",
+      "dateLabel": "2026年度の学生便覧に掲載",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "成績評価に直接関係する取り組みで使えるかどうかは、科目の指導教員や担当教員の判断によって異なる。認められていないのに使うと、不正行為と判断される場合がある。",
+      "note": "学生便覧（PDFの28頁）に載っている。2023年6月に出した同じ題名の文書では、原則禁止としていた。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "不正行為",
+        "教員の指示"
+      ],
+      "sourceIds": [
+        "KC-D04-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "22",
+      "readScope": "一部"
     }
   ],
   "sources": [
@@ -44404,6 +44433,12 @@
       "role": "関連情報",
       "url": "https://www.kochi-tech.ac.jp/english/policy/policy_on_the_use_of_generative_ai_at_the_university.html",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KC-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kochi-u.ac.jp/wp-content/uploads/2026/06/2026binran.pdf",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -45310,17 +45345,6 @@
       "lastTriedOn": "2026-12-25"
     },
     {
-      "id": "KC-L01",
-      "universityId": "KC-U01",
-      "title": "卒業論文・レポート等における生成AI（生成系AI）の使用について",
-      "status": "2023年6月30日",
-      "evidenceUrl": "https://simone.lib.okayama-u.ac.jp/wp-content/uploads/2024/01/10_%E3%80%90%E5%85%AC%E9%96%8B%E7%94%A8%E3%80%9120231221_%E9%AB%98%E7%9F%A5%E5%A4%A7%E7%99%BA%E8%A1%A8%E8%B3%87%E6%96%99.pdf",
-      "checkedOn": "2026-12-25",
-      "reason": "公開場所不明",
-      "attempt": "高知大学の図書館の発表資料に題名があり、卒業論文やレポートなどでの使用を原則禁止としたとある。本文は見つからない",
-      "lastTriedOn": "2026-12-25"
-    },
-    {
       "id": "KC-L02",
       "universityId": "KC-U03",
       "title": "生成AI活用に関するガイドライン（教育・学修）",
@@ -46151,6 +46175,13 @@
       "url": "https://www.ehime-u.ac.jp/tp_20230602_kyo/",
       "note": "理事・副学長（教育）名で、入力する情報、内容の確認、そのまま使うことの3点に注意するよう求めていた。今も公開されている。",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "KC-D04",
+      "versionLabel": "2023年6月30日",
+      "url": "https://simone.lib.okayama-u.ac.jp/wp-content/uploads/2024/01/10_%E3%80%90%E5%85%AC%E9%96%8B%E7%94%A8%E3%80%9120231221_%E9%AB%98%E7%9F%A5%E5%A4%A7%E7%99%BA%E8%A1%A8%E8%B3%87%E6%96%99.pdf",
+      "note": "本文は見つからない。高知大学の図書館の発表資料に題名があり、卒業論文やレポートなどでの使用を原則禁止としたとある。",
+      "checkedOn": "2026-12-25"
     }
   ],
   "resolvedLeads": [
@@ -46256,6 +46287,14 @@
       "title": "【在学生の方へ】試験・レポートにおける生成AIの使用について（通信教育部）",
       "documentId": "CB-D96",
       "cause": "掲載ページは開けないが、検索サイトに本文が残っていた",
+      "resolvedOn": "2026-12-25"
+    },
+    {
+      "leadId": "KC-L01",
+      "universityId": "KC-U01",
+      "title": "卒業論文・レポート等における生成AI（生成系AI）の使用について",
+      "documentId": "KC-D04",
+      "cause": "2026年度の学生便覧に、内容を改めたものが載っていた",
       "resolvedOn": "2026-12-25"
     }
   ]
