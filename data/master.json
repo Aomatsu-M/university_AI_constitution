@@ -180,13 +180,23 @@
         "https://search.keinet.ne.jp/search/pref_search?pref=24",
         "https://search.keinet.ne.jp/search/pref_search?pref=25"
       ]
+    },
+    {
+      "id": "15",
+      "name": "京都",
+      "prefectures": [
+        "京都府"
+      ],
+      "rosterUrls": [
+        "https://search.keinet.ne.jp/search/pref_search?pref=26"
+      ]
     }
   ],
   "nextBatch": {
-    "id": "15",
-    "name": "京都府",
+    "id": "16",
+    "name": "大阪府（1回目）",
     "prefectures": [
-      "京都府"
+      "大阪府"
     ]
   },
   "notes": [
@@ -8138,6 +8148,516 @@
       "status": "公開資料未発見",
       "followUp": "本サイトの全202頁を自動で巡回した。2026年度の学生便覧（画像142頁）は文字認識で140頁まで読み、生成AIの記載はなかった。検索サイトでも見つからない。",
       "scopes": []
+    },
+    {
+      "id": "KT-U01",
+      "name": "京都大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "kyoto-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "教育・学修支援のサイト（oei.kyoto-u.ac.jp）の全50頁を自動で巡回した。全学共通科目の注意書き（ z.k.kyoto-u.ac.jp ）と、研究と業務での扱いは確かめていない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U02",
+      "name": "京都教育大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "kyokyo-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。「利用可能な生成AIガイドライン」は学内だけに公開されている。学修での利用の方針は見つかっていない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U03",
+      "name": "京都工芸繊維大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "kit.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。37頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U04",
+      "name": "京都市立芸術大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "kcua.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U05",
+      "name": "京都府立大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "kpu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。2023年のあとに改めた版は見つかっていない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U06",
+      "name": "京都府立医科大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "kpu-m.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。224頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U07",
+      "name": "福知山公立大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "fukuchiyama.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U08",
+      "name": "大谷大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "otani.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U09",
+      "name": "京都医療科学大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyoto-msc.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U10",
+      "name": "京都外国語大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kufs.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U11",
+      "name": "京都華頂大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyotokacho-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。2027年度以降は学生の募集をやめる予定。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U12",
+      "name": "京都看護大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyotokango.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。学部と大学院の履修の資料には、文字化けして読めない頁がある。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U13",
+      "name": "京都芸術大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyoto-art.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。48頁は開けなかった。芸術学部、大学院、通信教育課程には別のガイドラインがあり（ https://aiguideline.kyoto-art.ac.jp/ ）、学部ごとの条件のため登録していない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U14",
+      "name": "京都光華大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [
+        "京都光華女子大学"
+      ],
+      "domain": "koka.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。2026年4月に京都光華女子大学から名称が変わった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U15",
+      "name": "京都産業大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyoto-su.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。60頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U16",
+      "name": "京都女子大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyoto-wu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回したが、253頁は開けなかった。2026年度の履修要項にも生成AIの記載は見つからない。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U17",
+      "name": "京都精華大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyoto-seika.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。2023年5月の暫定の基準の本文は見つかっていない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U18",
+      "name": "京都先端科学大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kuas.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U19",
+      "name": "京都橘大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "tachibana-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。2023年のあとに改めた版は見つかっていない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U20",
+      "name": "京都ノートルダム女子大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "notredame.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。2026年度以降は学生を募集していない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U21",
+      "name": "京都美術工芸大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyobi.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。36頁は開けなかった。指針は、文字化けした大学院の履修の手引きを文字認識で読んで見つけた。学部の手引きにも載っているか確かめる。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U22",
+      "name": "京都文教大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kbu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全1,096頁を自動で巡回したが、128頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U23",
+      "name": "京都薬科大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyoto-phu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全255頁を自動で巡回したが、26頁は開けなかった。2026年度の学生便覧にも生成AIの記載は見つからない。入試の出願書類についての注意はあるが、集める対象に入れていない。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U24",
+      "name": "嵯峨美術大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyoto-saga.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U25",
+      "name": "種智院大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "shuchiin.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全98頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U26",
+      "name": "同志社大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "doshisha.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U27",
+      "name": "同志社女子大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "dwc.doshisha.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。187頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U28",
+      "name": "花園大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "hanazono.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。試験の定めのほかに、独立した方針は見つかっていない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U29",
+      "name": "佛教大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "bukkyo-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U30",
+      "name": "平安女学院大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "heian.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの全534頁を自動で巡回し、生成AIの記載を探した。検索サイトでは見つからず、巡回で見つかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U31",
+      "name": "明治国際医療大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "meiji-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "KT-U32",
+      "name": "立命館大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "ritsumei.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。「生成系AI（人工知能）の利用にあたって」という大学の指針と、職員向けの文書は確かめていない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "KT-U33",
+      "name": "龍谷大学",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "ryukoku.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
     }
   ],
   "documents": [
@@ -29464,6 +29984,907 @@
       "checkedOn": "2026-12-25",
       "batch": "14",
       "readScope": "全文"
+    },
+    {
+      "id": "KT-D01",
+      "universityIds": [
+        "KT-U01"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教員",
+      "title": "京都大学の教育・学修における生成AI利用に関するガイドライン",
+      "dateLabel": "2026年3月11日",
+      "documentDate": "2026-03-11",
+      "year": 2026,
+      "academicYear": 2025,
+      "summary": "文章を直す程度を超えて成果物に使ったら、作業の過程を記録し、求められたら、どのAIをどう使ったかを示す。授業や論文では担当教員の方針に従う。使う時間が日常的に1日3時間を超えるようなら、意識して控えるよう勧める。教員には、方針を授業ごとに示し、使いたくない学生には代わりの方法を用意するよう求める。",
+      "note": "教育担当理事の裁定。",
+      "tags": [
+        "授業",
+        "論文",
+        "履歴保存",
+        "利用申告",
+        "教員の指示",
+        "不正行為",
+        "評価",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D01-S1",
+        "KT-D01-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D02",
+      "universityIds": [
+        "KT-U01"
+      ],
+      "scope": "学内",
+      "kind": "全学の基本方針",
+      "audience": "学生・教職員",
+      "title": "京都大学の教育・学修におけるAIイニシアティブ",
+      "dateLabel": "2026年3月11日",
+      "documentDate": "2026-03-11",
+      "year": 2026,
+      "academicYear": 2025,
+      "summary": "人間の尊厳を最優先にし、知の画一化を避ける。「AIを使わない自由」も尊重する。成果物の責任は、つねに人が負う。AIリテラシーの科目や、大学のアカウントで使える環境を整える。",
+      "note": "教育担当理事が定めた。",
+      "tags": [
+        "授業",
+        "学習支援",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "KT-D02-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D03",
+      "universityIds": [
+        "KT-U02"
+      ],
+      "scope": "学内",
+      "kind": "情報処理センターの案内",
+      "audience": "学生・教職員",
+      "title": "サポートする生成AIについて",
+      "dateLabel": "2026年5月11日",
+      "documentDate": "2026-05-11",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "授業、研究、業務では、特別な理由がないかぎり、大学のアカウントで使うGemini、NotebookLM、Microsoft 365 Copilotなどだけを使うよう勧める。機密性の高い情報（機密性3）は扱えない。",
+      "note": "ほかのAIを使うときは、学内のガイドラインで判断するとしている。",
+      "tags": [
+        "業務",
+        "研究",
+        "授業",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D03-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D04",
+      "universityIds": [
+        "KT-U03"
+      ],
+      "scope": "学内",
+      "kind": "学生向け通知",
+      "audience": "学生",
+      "title": "学修における生成AIの利用について",
+      "dateLabel": "2025年4月8日",
+      "documentDate": "2025-04-08",
+      "year": 2025,
+      "academicYear": 2025,
+      "summary": "一律には禁止しない。出力した図や文章を、レポートや制作課題にそのまま使うことは禁止する。使ったら、AIの種類と引用箇所を必ず明記する。そのまま使ったり、使ったことを書かなかったりすると、不正行為と判断することがある。",
+      "note": "理事・副学長名の通知。英語版もある。",
+      "tags": [
+        "レポート",
+        "作品",
+        "丸写し",
+        "利用申告",
+        "引用・出典明示",
+        "不正行為",
+        "教員の指示",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D04-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D05",
+      "universityIds": [
+        "KT-U05"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教職員",
+      "title": "京都府立大学生成AI利用ガイドライン",
+      "dateLabel": "2023年7月3日",
+      "documentDate": "2023-07-03",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "出力した文章やプログラムを、レポート、論文、試験にそのまま使うと、剽窃や不正行為と認定されることがある。結果を公開するときは、AIで作ったことを明示する。使い方は担当教員の指導に従う。",
+      "note": "AIデータサイエンス教育研究センターの文書。",
+      "tags": [
+        "レポート",
+        "論文",
+        "試験",
+        "丸写し",
+        "不正行為",
+        "教員の指示",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D05-S1",
+        "KT-D05-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D06",
+      "universityIds": [
+        "KT-U06"
+      ],
+      "scope": "学内",
+      "kind": "全学の方針",
+      "audience": "学生・教職員",
+      "title": "京都府立医科大学生成AI利活用ポリシー",
+      "dateLabel": "2025年12月22日",
+      "documentDate": "2025-12-22",
+      "year": 2025,
+      "academicYear": 2025,
+      "summary": "出力は必ず信頼できる情報源と照らし合わせる。個人情報は、利用の目的に必要な最小限かどうかを確かめる。教育、研究、診療、事務のそれぞれで、必要に応じて個別のルールを決める。",
+      "note": "学長名の方針。",
+      "tags": [
+        "研究",
+        "業務",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D06-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D07",
+      "universityIds": [
+        "KT-U06"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイダンス",
+      "audience": "学生",
+      "title": "学生のための生成AI利用ガイダンス",
+      "dateLabel": "2026年12月22日",
+      "documentDate": "2026-12-22",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "AIが作った文章や解答を、そのまま自分の作成物として出すことは認めない。使ったことを明かしても、禁止された使い方が認められるわけではない。条件が分からない課題では、使う前に確かめる。試験では、許可がなければ使えない。講義の資料や録音、患者の情報は入力しない。使った日と、入力、回答を残す。",
+      "note": "学生部長の文書。臨床実習での注意と、書き方の例も載っている。",
+      "tags": [
+        "レポート",
+        "試験",
+        "事前確認",
+        "丸写し",
+        "利用申告",
+        "履歴保存",
+        "個人情報",
+        "研究",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D07-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D08",
+      "universityIds": [
+        "KT-U08"
+      ],
+      "scope": "学内",
+      "kind": "全学の方針",
+      "audience": "学生・教員",
+      "title": "大谷大学 教育活動における生成AIの使用に関する方針",
+      "dateLabel": "2023年11月27日制定、2026年3月17日改正",
+      "documentDate": "2026-03-17",
+      "year": 2026,
+      "academicYear": 2025,
+      "summary": "アイデア出しや校正など、学びを助ける使い方に限り、授業担当者の許可を得て使える。許可を得ても、AIの種類、箇所、目的を明記する。許可なく使うと不正行為とみなし、その科目の受験資格を失うことがある。入力してよい情報を、可、一部可、禁止の3つに分けて示す。",
+      "note": "",
+      "tags": [
+        "授業",
+        "レポート",
+        "試験",
+        "事前確認",
+        "アイデア出し",
+        "校正",
+        "利用申告",
+        "不正行為",
+        "評価",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D08-S1",
+        "KT-D08-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D09",
+      "universityIds": [
+        "KT-U09"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "生成AI利用ガイドライン（学生向け）",
+      "dateLabel": "2023年10月2日",
+      "documentDate": "2023-10-02",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "出力した文章などを、レポート、論文、試験にそのまま使わない。著作権の侵害や不正行為と認定されることがある。科目によっては使わないほうがよく、担当教員の指示に従う。",
+      "note": "学長名の文書。",
+      "tags": [
+        "レポート",
+        "論文",
+        "試験",
+        "丸写し",
+        "不正行為",
+        "教員の指示",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D09-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D10",
+      "universityIds": [
+        "KT-U10"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "生成AI利用に関するガイドライン",
+      "dateLabel": "2025年1月29日掲載",
+      "documentDate": "2025-01-29",
+      "year": 2025,
+      "academicYear": 2024,
+      "summary": "使い方を4つに限って認める。外国語の自習、自分で書いた文章の推敲、自分と違う考え方を知ること、プロンプトを書く練習になる。授業によっては、使えないことも、ほかの使い方を認めることもある。",
+      "note": "学長名の文書。2026年度の学生便覧にも載っている。短期大学と共通。",
+      "tags": [
+        "英語",
+        "学習支援",
+        "校正",
+        "プロンプト",
+        "教員の指示",
+        "授業"
+      ],
+      "sourceIds": [
+        "KT-D10-S1",
+        "KT-D10-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D11",
+      "universityIds": [
+        "KT-U13"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教員",
+      "title": "教育および研究・制作におけるAIの基本方針ならびに生成AIガイドライン",
+      "dateLabel": "2026年12月に確認",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "学問的誠実性に反しないかぎり、制作や研究での実証的な利用を積極的に進める。成果物、教材、評価の主要な部分は、AIに代わらせない。何にどう使ったかを明示し、求められたら指示の内容も見せられるようにしておく。既存の作品に似せるための指示は避ける。",
+      "note": "教員が作る教材にも、同じ明示を求める。書き方の例が載っている。",
+      "tags": [
+        "作品",
+        "レポート",
+        "教材作成",
+        "評価",
+        "利用申告",
+        "プロンプト",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D11-S1",
+        "KT-D11-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D12",
+      "universityIds": [
+        "KT-U14"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの注意事項",
+      "audience": "学生",
+      "title": "生成AI利用の注意点について",
+      "dateLabel": "2023年11月7日",
+      "documentDate": "2023-11-07",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "AIで作ったレポートをそのまま出すことは、成長につながらない。自分で書いた文章の添削に使うのはよい方法だとする。授業ごとの指示を守り、秘密の情報は入力しない。",
+      "note": "教務部長名の文書。",
+      "tags": [
+        "レポート",
+        "校正",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D12-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D13",
+      "universityIds": [
+        "KT-U15"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "生成AI利用ガイドライン（学生向け）",
+      "dateLabel": "2026年7月10日",
+      "documentDate": "2026-07-10",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "授業の指示を最優先する。禁止されていない場合も、どのAIをどう使ったかを申告する。出力の丸写しと、課題の丸投げを禁止し、不正行為として扱うことがある。大学が提供するCopilotも、入力した内容が外に送られる点に注意する。",
+      "note": "望ましくない使い方の例を挙げて説明する。",
+      "tags": [
+        "レポート",
+        "教員の指示",
+        "利用申告",
+        "丸写し",
+        "不正行為",
+        "アイデア出し",
+        "校正",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D13-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D14",
+      "universityIds": [
+        "KT-U15"
+      ],
+      "scope": "学内",
+      "kind": "全学の基本姿勢",
+      "audience": "学生",
+      "title": "学びと生成AI利用の基本姿勢",
+      "dateLabel": "2026年7月10日",
+      "documentDate": "2026-07-10",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "「調べること・知ることを怠らない」「理解することを忘れない」「考えること・行動することを止めない」の3つを基本の姿勢とする。判断と責任をAIにゆだねない。",
+      "note": "",
+      "tags": [
+        "学習支援",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "KT-D14-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D15",
+      "universityIds": [
+        "KT-U17"
+      ],
+      "scope": "学内",
+      "kind": "全学ガイドライン",
+      "audience": "学生・教職員",
+      "title": "京都精華大学における生成AIの利用ガイドライン",
+      "dateLabel": "2025年4月1日",
+      "documentDate": "2025-04-01",
+      "year": 2025,
+      "academicYear": 2025,
+      "summary": "一律には禁止しない。授業では教員の指示に従い、許された範囲で使う。指示がなくても、使ったことと範囲を誰にでも分かるように書く。AIの種類、入力と出力の内容、使った日時まで、あとで確かめられるように示す。書かないと、不正行為と認定されることがある。",
+      "note": "学長名のガイドライン。",
+      "tags": [
+        "レポート",
+        "教員の指示",
+        "利用申告",
+        "履歴保存",
+        "不正行為",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D15-S1",
+        "KT-D15-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D16",
+      "universityIds": [
+        "KT-U18"
+      ],
+      "scope": "学内",
+      "kind": "学長メッセージ",
+      "audience": "学生",
+      "title": "本学における生成系AIへの対応について",
+      "dateLabel": "2023年7月3日",
+      "documentDate": "2023-07-03",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "出力した文章や情報を、課題やレポートにそのまま使うことは認めない。自分で書いた文章で作り、引用には出典を付ける。適切に対応せずに使ったことが分かれば、剽窃とみなすなど厳しく対処する。個人情報の入力は厳しく禁じる。",
+      "note": "学長名。2026年度の各学部の履修要項にも、同じ内容が載っている。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "引用・出典明示",
+        "不正行為",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D16-S1",
+        "KT-D16-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D17",
+      "universityIds": [
+        "KT-U19"
+      ],
+      "scope": "学内",
+      "kind": "学生向け通知",
+      "audience": "学生",
+      "title": "授業におけるChatGPT等の生成AIの利用について",
+      "dateLabel": "2023年6月30日",
+      "documentDate": "2023-06-30",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "話し合いのアイデアを得ることや、自分の文章を点検させることを、よい使い方として紹介する。回答をそのままレポートとして出すと、剽窃などの不正行為につながるおそれがある。",
+      "note": "教務部長名の文書。",
+      "tags": [
+        "授業",
+        "レポート",
+        "アイデア出し",
+        "校正",
+        "丸写し",
+        "不正行為",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D17-S1",
+        "KT-D17-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D18",
+      "universityIds": [
+        "KT-U20"
+      ],
+      "scope": "学内",
+      "kind": "全学の考え方",
+      "audience": "学生",
+      "title": "本学の生成AIの考え方について",
+      "dateLabel": "2023年6月30日",
+      "documentDate": "2023-06-30",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "全面的には禁止しない。自分と反対の意見を出させて比べることや、学習の内容に助言を求めることを勧める。出力した文章をそのままレポートにすることは認めない。",
+      "note": "教務課・学事課の授業のページに載っている。日付は社会情報学環の記事で確かめた。",
+      "tags": [
+        "レポート",
+        "学習支援",
+        "丸写し",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D18-S1",
+        "KT-D18-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D19",
+      "universityIds": [
+        "KT-U21"
+      ],
+      "scope": "学内",
+      "kind": "全学の指針",
+      "audience": "学生・教職員",
+      "title": "京都美術工芸大学における生成AIの取り扱いに関する指針",
+      "dateLabel": "2025年11月1日施行",
+      "documentDate": "2025-11-01",
+      "year": 2025,
+      "academicYear": 2025,
+      "summary": "出力をそのまま、レポートや制作物として出すことは認めない。教員が使うよう指示した場合は除く。使ったら、どの部分でどう使ったかを必ず明記する。そのまま使ったと判断すると、不正行為や、学生の本分に反する行為として扱うことがある。",
+      "note": "2026年度の大学院の履修の手引き、42頁に掲載。",
+      "tags": [
+        "レポート",
+        "作品",
+        "論文",
+        "丸写し",
+        "利用申告",
+        "不正行為",
+        "教員の指示",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D19-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D20",
+      "universityIds": [
+        "KT-U26"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "同志社大学での学びと生成AI",
+      "dateLabel": "2026年2月",
+      "documentDate": "2026-02-10",
+      "year": 2026,
+      "academicYear": 2025,
+      "summary": "使ってよいかと条件は科目ごとに異なり、担当教員の指示に従う。許された場合も、内容は必ず自分で確かめ、提出した人が責任を負う。個人情報や機密は入力しない。",
+      "note": "教務部長名の文書。",
+      "tags": [
+        "授業",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D20-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D21",
+      "universityIds": [
+        "KT-U26"
+      ],
+      "scope": "学内",
+      "kind": "試験の規定",
+      "audience": "学生",
+      "title": "期末試験として実施するレポートにおける生成AIの利用について",
+      "dateLabel": "2026年2月10日",
+      "documentDate": "2026-02-10",
+      "year": 2026,
+      "academicYear": 2025,
+      "summary": "2026年4月から、期末のレポートで生成AIを使うときは科目担当者の指示に従うと定めた。従わないと、教授会が不正行為と認定し、処分の対象にすることがある。引用や出典を示さない場合も、不正行為になりうる。",
+      "note": "「学業履修について」の改定。",
+      "tags": [
+        "レポート",
+        "試験",
+        "教員の指示",
+        "不正行為",
+        "引用・出典明示"
+      ],
+      "sourceIds": [
+        "KT-D21-S1",
+        "KT-D21-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D22",
+      "universityIds": [
+        "KT-U27"
+      ],
+      "scope": "学内",
+      "kind": "全学の留意事項",
+      "audience": "学生",
+      "title": "生成AI（ChatGPT、Stable Diffusion等）の使用に関する留意事項について",
+      "dateLabel": "2023年7月13日",
+      "documentDate": "2023-07-13",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "問いをそのままAIにゆだね、出力をうのみにする使い方は不適切とする。自分の考えを深めたり確かめたりする使い方には期待する。授業では担当教員の指示に従う。試験やレポートに不適切に使うと、盗用とみなすことがある。",
+      "note": "教務部長名の文書。",
+      "tags": [
+        "レポート",
+        "試験",
+        "教員の指示",
+        "不正行為",
+        "学習支援",
+        "著作権",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D22-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D23",
+      "universityIds": [
+        "KT-U28"
+      ],
+      "scope": "学内",
+      "kind": "試験の規定",
+      "audience": "学生",
+      "title": "試験要項（生成AIに解答を出力させることの禁止）",
+      "dateLabel": "2026年度の掲載",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "生成AIに解答を出力させることを禁止する。教員の指示で使う場合は除く。剽窃や盗用にあたることもある。",
+      "note": "2026年度の学修ガイドブックにも載っている。",
+      "tags": [
+        "試験",
+        "レポート",
+        "不正行為",
+        "教員の指示"
+      ],
+      "sourceIds": [
+        "KT-D23-S1",
+        "KT-D23-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D24",
+      "universityIds": [
+        "KT-U29"
+      ],
+      "scope": "学内",
+      "kind": "学長メッセージ",
+      "audience": "学生・教職員",
+      "title": "学長メッセージ「生成AI等の利用について」（第2報）",
+      "dateLabel": "2023年7月28日",
+      "documentDate": "2023-07-28",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "慎重に、しかし積極的に対応していくとする。自分の成長のために使えることと、情報の正しさを自分で判断できることが大切だと説く。",
+      "note": "",
+      "tags": [
+        "学習支援",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "KT-D24-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D25",
+      "universityIds": [
+        "KT-U29"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの注意事項",
+      "audience": "学生",
+      "title": "〔学生向け〕ChatGPT等の生成AIの利用について",
+      "dateLabel": "2023年7月28日",
+      "documentDate": "2023-07-28",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "利用そのものは禁止しない。授業での可否は担当教員が知らせるので、それに従う。AIの文章を卒業論文やレポートの解答に使うと、剽窃とみなされ、不正行為となることがある。学則により処分する。",
+      "note": "学生支援機構の文書。2026年度の履修要項にも、引用と明記せずに使うことを禁じる注意がある。",
+      "tags": [
+        "レポート",
+        "卒論・学位論文",
+        "教員の指示",
+        "不正行為",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D25-S1",
+        "KT-D25-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D26",
+      "universityIds": [
+        "KT-U29"
+      ],
+      "scope": "学内",
+      "kind": "研究者向けの注意事項",
+      "audience": "教員・研究者",
+      "title": "〔教員および研究者向け〕ChatGPT等の生成AIの利用にあたって",
+      "dateLabel": "2023年7月28日",
+      "documentDate": "2023-07-28",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "研究倫理の指針などを守り、十分に配慮して使う。大学の論集や紀要に投稿するときは、生成AIで作った原稿ではないと誓約する。",
+      "note": "研究推進機構の文書。",
+      "tags": [
+        "研究",
+        "論文",
+        "不正行為"
+      ],
+      "sourceIds": [
+        "KT-D26-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D27",
+      "universityIds": [
+        "KT-U30"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "生成AIの利用に関するガイドライン（学生向け）",
+      "dateLabel": "2026年6月1日更新",
+      "documentDate": "2026-06-01",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "使ったら、レポートの最後に、AIの名前、目的、使い方、内容を確かめた資料を書く。書かないと、不正行為と判断することがある。そのまま、または少し変えただけで出すことや、使ったことを隠すことも不正にあたる。課題が0点になったり、単位が認められなかったりする。",
+      "note": "",
+      "tags": [
+        "レポート",
+        "利用申告",
+        "情報検証",
+        "丸写し",
+        "不正行為",
+        "教員の指示",
+        "アイデア出し",
+        "校正",
+        "評価",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "KT-D27-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D28",
+      "universityIds": [
+        "KT-U32"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "授業等学習活動における生成AI活用ガイドライン（学生用）",
+      "dateLabel": "2025年12月23日制定、2026年12月21日改正",
+      "documentDate": "2026-12-21",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "2027年4月に始まる科目から適用する。授業ごとの方針を5つの型で示す。使わない、考える補助にする、自分で作ったものを直す、一部を作る、学習全体で使う、の5つになる。方針が示されていなければ、自分で判断せず教員に確かめる。動画の視聴や小テストなどを、AIエージェントに自動でさせてはいけない。使った履歴を残す。",
+      "note": "教学部の文書。学習の活動ごとに、方針の例も載っている。大学のアカウントで使うCopilotなどを勧める。",
+      "tags": [
+        "授業",
+        "レポート",
+        "試験",
+        "事前確認",
+        "教員の指示",
+        "利用申告",
+        "履歴保存",
+        "学習過程",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "KT-D28-S1",
+        "KT-D28-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
+    },
+    {
+      "id": "KT-D29",
+      "universityIds": [
+        "KT-U33"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "龍谷大学における生成AIの活用に関する学生向けガイドライン",
+      "dateLabel": "2025年11月14日",
+      "documentDate": "2025-11-14",
+      "year": 2025,
+      "academicYear": 2025,
+      "summary": "担当教員の指示に従い、アイデア出し、論点の整理、校正、翻訳などの補助に使う。そのまま、または一部を変えただけで出すこと、使ったことを隠すことは、不正な行為とみなすことがある。AIの種類、日付、プロンプトの概要、使った箇所を示すよう求められる場合がある。",
+      "note": "注意点をまとめた「生成AIを利用する前に確認したい5つのこと」もある。",
+      "tags": [
+        "授業",
+        "レポート",
+        "試験",
+        "教員の指示",
+        "アイデア出し",
+        "校正",
+        "翻訳",
+        "丸写し",
+        "不正行為",
+        "利用申告",
+        "プロンプト"
+      ],
+      "sourceIds": [
+        "KT-D29-S1",
+        "KT-D29-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "15",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -35118,6 +36539,264 @@
       "role": "本文掲載先",
       "url": "https://biwako-seikei.jp/department/curriculum/pdf/guide_2026_gakubu.pdf",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://oei.kyoto-u.ac.jp/use-of-generative-ai/ai-guideline/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D01-S2",
+      "role": "関連情報",
+      "url": "https://oei.kyoto-u.ac.jp/use-of-generative-ai/ai-in-education/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://oei.kyoto-u.ac.jp/use-of-generative-ai/ai-initiative/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyokyo-u.ac.jp/c_ipc/news/349.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kit.ac.jp/wp/wp-content/uploads/2025/04/generativeAI.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D05-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kpu.ac.jp/media/20230703aiguidline.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D05-S2",
+      "role": "関連情報",
+      "url": "https://www.kpu.ac.jp/research/seiseiai_guideline/index.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D06-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kpu-m.ac.jp/doc/library/files/40547.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D07-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kpu-m.ac.jp/doc/department/gakubu/GenerativeAI-UsageGuidance",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D08-S1",
+      "role": "本文掲載先",
+      "url": "https://www.otani.ac.jp/iqa/nab3mq0000088fzw-att/sfpjr7000001b10x.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D08-S2",
+      "role": "関連情報",
+      "url": "https://www.otani.ac.jp/iqa/nab3mq0000088fzw.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D09-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyoto-msc.jp/campus_life/ai_guideline/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D10-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kufs.ac.jp/news/detail.html?id=8XmyLKqO",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D10-S2",
+      "role": "関連情報",
+      "url": "https://www.kufs.ac.jp/universitylife/pdf/handbook2026.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D11-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyoto-art.ac.jp/info/ai-policy/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D11-S2",
+      "role": "関連情報",
+      "url": "https://aiguideline.kyoto-art.ac.jp/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D12-S1",
+      "role": "本文掲載先",
+      "url": "https://www.koka.ac.jp/news/14360/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D13-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyoto-su.ac.jp/torikumi/ai-basic-stance/ai-guideline/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D14-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyoto-su.ac.jp/torikumi/ai-basic-stance/index.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D15-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyoto-seika.ac.jp/about/report/gjh1lq00000029dg-att/ai_guidelines.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D15-S2",
+      "role": "関連情報",
+      "url": "https://www.kyoto-seika.ac.jp/campuslife/class/about.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D16-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kuas.ac.jp/news/23414/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D16-S2",
+      "role": "関連情報",
+      "url": "https://www.kuas.ac.jp/wp-content/uploads/2026/04/2f9190f781e54e69179694411a872aaf.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D17-S1",
+      "role": "本文掲載先",
+      "url": "https://www.tachibana-u.ac.jp/assets/img/mt/a842c582bae6c2827833726d963b40251517dcbf.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D17-S2",
+      "role": "関連情報",
+      "url": "https://www.tachibana-u.ac.jp/student/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D18-S1",
+      "role": "本文掲載先",
+      "url": "https://www.notredame.ac.jp/nd/instsec/class/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D18-S2",
+      "role": "関連情報",
+      "url": "https://www.notredame.ac.jp/blog/chatgpt_project/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D19-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyobi.ac.jp/img/pdf/2-8-2_2026.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D20-S1",
+      "role": "本文掲載先",
+      "url": "https://www.doshisha.ac.jp/students/learning_genai/index.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D21-S1",
+      "role": "本文掲載先",
+      "url": "https://www.doshisha.ac.jp/news/detail/001-Qmz3qe.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D21-S2",
+      "role": "関連情報",
+      "url": "https://www.doshisha.ac.jp/students/exam_type/index.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D22-S1",
+      "role": "本文掲載先",
+      "url": "https://www.dwc.doshisha.ac.jp/current/generative_AI",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D23-S1",
+      "role": "本文掲載先",
+      "url": "https://www.hanazono.ac.jp/for_student/test_grades/regular_exam/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D23-S2",
+      "role": "関連情報",
+      "url": "https://www.hanazono.ac.jp/wp/wp-content/uploads/2026/03/2026%E5%B1%A5%E4%BF%AE%E8%A6%81%E9%A0%85.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D24-S1",
+      "role": "本文掲載先",
+      "url": "https://www.bukkyo-u.ac.jp/news/info/20230728-26340.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D25-S1",
+      "role": "本文掲載先",
+      "url": "https://www.bukkyo-u.ac.jp/news/info/20230728-26337.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D25-S2",
+      "role": "関連情報",
+      "url": "https://www.bukkyo-u.ac.jp/uploads/students_studyguide_gakubu_2026.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D26-S1",
+      "role": "本文掲載先",
+      "url": "https://www.bukkyo-u.ac.jp/news/info/20230728-26336.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D27-S1",
+      "role": "本文掲載先",
+      "url": "https://www.heian.ac.jp/topics/20260930",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D28-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ritsumei.ac.jp/file.jsp?id=686918",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D28-S2",
+      "role": "関連情報",
+      "url": "https://www.ritsumei.ac.jp/pathways-future/course/ai_guideline.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D29-S1",
+      "role": "本文掲載先",
+      "url": "https://www.ryukoku.ac.jp/nc/news/entry-17641.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-D29-S2",
+      "role": "関連情報",
+      "url": "https://www.ryukoku.ac.jp/nc/media-download/1515/9251a94ef847cc36/",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -35846,6 +37525,17 @@
       "reason": "公開場所不明",
       "attempt": "入学式のお知らせに、積極的な利用を勧めながら、自制の心構えなどを述べてガイドラインを示したとある。式辞の本文は見つからない",
       "lastTriedOn": "2026-12-25"
+    },
+    {
+      "id": "KT-L01",
+      "universityId": "KT-U02",
+      "title": "利用可能な生成AIガイドライン",
+      "status": "学内限定",
+      "evidenceUrl": "https://www.kyokyo-u.ac.jp/c_ipc/news/349.html",
+      "checkedOn": "2026-12-25",
+      "reason": "学内限定",
+      "attempt": "情報処理センターの案内に、学内だけに公開しているガイドラインの名前がある",
+      "lastTriedOn": "2026-12-25"
     }
   ],
   "previousVersions": [
@@ -36498,6 +38188,48 @@
       "versionLabel": "2023年5月11日",
       "url": "https://www.usp.ac.jp/info2/chatgptai.html",
       "note": "副学長名の文書。今も公開されている。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "KT-D04",
+      "versionLabel": "2023年9月22日",
+      "url": "https://www.kit.ac.jp/wp/wp-content/uploads/2025/04/generativeAI.pdf",
+      "note": "今の通知のもとになった文書。文中に日付があるだけで、本文は確かめていない。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "KT-D13",
+      "versionLabel": "2024年4月",
+      "url": "https://www.kyoto-su.ac.jp/news/news-003245.html",
+      "note": "「生成AI（ChatGPTなど）の使用に関わる注意」。今のガイドラインのお知らせに書かれているだけで、本文は確かめていない。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "KT-D15",
+      "versionLabel": "2023年5月",
+      "url": "https://www.kyoto-seika.ac.jp/about/report/gjh1lq00000029dg-att/ai_guidelines.pdf",
+      "note": "「レポートや課題における生成系人工知能の利用について」。暫定の基準だったと今の版に書かれているだけで、本文は確かめていない。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "KT-D20",
+      "versionLabel": "2023年6月1日",
+      "url": "https://www.doshisha.ac.jp/news/2023/0601/news-detail-9625.html",
+      "note": "前の文書。ページは今は開けず、本文は確かめていない。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "KT-D24",
+      "versionLabel": "2023年4月25日（第1報）",
+      "url": "https://www.bukkyo-u.ac.jp/important/20230425/26044.html",
+      "note": "AIの文章をそのまま使うことは、他人の答案の丸写しと同じで不正行為にあたるとしていた。今も公開されている。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "KT-D29",
+      "versionLabel": "2023年4月20日",
+      "url": "https://www.ryukoku.ac.jp/nc/news/entry-12538.html",
+      "note": "「生成系AI（ChatGPT等）の活用について」。レポートに安易に使うと剽窃とみなす場合があるとし、慎重な対応を求めていた。今も公開されている。",
       "checkedOn": "2026-12-25"
     }
   ],
