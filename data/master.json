@@ -294,14 +294,26 @@
       "rosterUrls": [
         "https://search.keinet.ne.jp/search/pref_search?pref=40"
       ]
+    },
+    {
+      "id": "25",
+      "name": "佐賀県・長崎県",
+      "prefectures": [
+        "佐賀県",
+        "長崎県"
+      ],
+      "rosterUrls": [
+        "https://search.keinet.ne.jp/search/pref_search?pref=41",
+        "https://search.keinet.ne.jp/search/pref_search?pref=42"
+      ]
     }
   ],
   "nextBatch": {
-    "id": "25",
-    "name": "佐賀県・長崎県",
+    "id": "26",
+    "name": "熊本県・大分県",
     "prefectures": [
-      "佐賀県",
-      "長崎県"
+      "熊本県",
+      "大分県"
     ]
   },
   "notes": [
@@ -11955,6 +11967,176 @@
       "scopes": [
         "学内"
       ]
+    },
+    {
+      "id": "SA-U01",
+      "name": "佐賀大学",
+      "prefecture": "佐賀県",
+      "region": "九州・沖縄",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "saga-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "SA-U02",
+      "name": "武雄アジア大学",
+      "prefecture": "佐賀県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "ta-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "公開資料未発見",
+      "followUp": "2026年4月に開学した。本サイトの全214頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "SA-U03",
+      "name": "西九州大学",
+      "prefecture": "佐賀県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "nisikyu-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NS-U01",
+      "name": "長崎大学",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "nagasaki-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。25頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NS-U02",
+      "name": "長崎県立大学",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "sun.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NS-U03",
+      "name": "活水女子大学",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [
+        "活水大学"
+      ],
+      "domain": "kwassui.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "学内",
+      "followUp": "2027年4月に、活水大学へ名称を変える予定。本サイトの全153頁を自動で巡回し、生成AIの記載を探した。17頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NS-U04",
+      "name": "鎮西学院大学",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "wesleyan.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "文書名のみ確認",
+      "followUp": "本サイトの約1,190頁を自動で巡回し、生成AIの記載を探した。学内向けのお知らせに、制定したという記載だけがある。",
+      "scopes": []
+    },
+    {
+      "id": "NS-U05",
+      "name": "長崎外国語大学",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "nagasaki-gaigo.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "NS-U06",
+      "name": "長崎国際大学",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "niu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "学内",
+      "followUp": "本サイトの1,066頁を自動で巡回し、生成AIの記載を探した。文書のページは、今は開けない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NS-U07",
+      "name": "長崎純心大学",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "n-junshin.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "NS-U08",
+      "name": "長崎総合科学大学",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "nias.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。45頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
     }
   ],
   "documents": [
@@ -38756,6 +38938,319 @@
       "checkedOn": "2026-12-25",
       "batch": "24",
       "readScope": "全文"
+    },
+    {
+      "id": "SA-D01",
+      "universityIds": [
+        "SA-U01"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの留意事項",
+      "audience": "学生",
+      "title": "教育・学修におけるChatGPT等の生成AI利用について",
+      "dateLabel": "2023年7月4日",
+      "documentDate": "2023-07-04",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "積極的に活用するよう勧める。レポート、学位論文のほか、学修を振り返る記録（ラーニング・ポートフォリオ）でも、出力をそのまま使わない。授業によっては、使用を禁止したり限定したりする。",
+      "note": "理事（教育・学生担当）名の文書。学生センターのサイトに載っている。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "丸写し",
+        "不正行為",
+        "事前確認",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "SA-D01-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "readScope": "全文"
+    },
+    {
+      "id": "SA-D02",
+      "universityIds": [
+        "SA-U01"
+      ],
+      "scope": "学内",
+      "kind": "大学全体の基本方針",
+      "audience": "学生・教職員",
+      "title": "佐賀大学における生成AIを始めとするデジタル技術の利活用に関する基本方針について",
+      "dateLabel": "2023年6月29日",
+      "documentDate": "2023-06-29",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "新しい技術を積極的に活用する。学生と教職員の一人ひとりが高い倫理観を持ち、自律的に使うことを求める。",
+      "note": "大学名の文書。生成AIだけでなく、デジタル技術全体の方針として示す。",
+      "tags": [
+        "研究",
+        "業務",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "SA-D02-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "readScope": "全文"
+    },
+    {
+      "id": "SA-D03",
+      "universityIds": [
+        "SA-U03"
+      ],
+      "scope": "学内",
+      "kind": "教職員と学生のガイドライン",
+      "audience": "学生・教職員",
+      "title": "西九州大学・西九州大学短期大学部の学修及び教育における生成AI活用のガイドライン",
+      "dateLabel": "2025年3月21日",
+      "documentDate": "2025-03-21",
+      "year": 2025,
+      "academicYear": 2024,
+      "summary": "適切な使い方と不適切な使い方を、教育、研究、業務に分けて例示する。研究の着想やデータをAIから得ることや、論文の作成を任せること、事務全般を任せることは、してはならない。",
+      "note": "学部長会議で承認した文書（全3頁）。入力を学習に使わせない設定を必ず行うよう求める。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "研究",
+        "業務",
+        "丸写し",
+        "利用申告",
+        "プロンプト",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "SA-D03-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "readScope": "全文"
+    },
+    {
+      "id": "SA-D04",
+      "universityIds": [
+        "SA-U03"
+      ],
+      "scope": "学内",
+      "kind": "大学全体の基本方針",
+      "audience": "学生・教職員",
+      "title": "西九州大学・西九州大学短期大学部の生成AIについての基本方針",
+      "dateLabel": "2023年12月6日",
+      "documentDate": "2023-12-06",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "研究、教育、地域貢献で積極的に活用することを方針とする。課題や研究論文で、出力を自分の創作物として使うことは許されない。授業では、担当教員が利用を制限することもある。",
+      "note": "学長名の文書。",
+      "tags": [
+        "授業",
+        "論文",
+        "研究",
+        "丸写し",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "SA-D04-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "readScope": "全文"
+    },
+    {
+      "id": "NS-D01",
+      "universityIds": [
+        "NS-U01"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの対応方針",
+      "audience": "学生",
+      "title": "ChatGPT等生成系AIへの対応について",
+      "dateLabel": "2023年4月25日",
+      "documentDate": "2023-04-25",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "レポートや学位論文などに、AIから得た内容を流用することは認めない。違反した場合は、担当教員の判断で、成績評価を0点にするなど厳しく対応する。授業での使用は、担当教員の指示に従う。",
+      "note": "理事（教学担当）名の文書。英語版もある。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "丸写し",
+        "不正行為",
+        "評価",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "NS-D01-S1",
+        "NS-D01-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "readScope": "全文"
+    },
+    {
+      "id": "NS-D02",
+      "universityIds": [
+        "NS-U02"
+      ],
+      "scope": "学内",
+      "kind": "大学全体の取り扱い",
+      "audience": "学生・教職員",
+      "title": "長崎県立大学における生成AIの利活用について",
+      "dateLabel": "2023年9月12日",
+      "documentDate": "2023-09-12",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "授業で使ってよいかと使う条件は、担当教員、または学科や専攻の判断に任せる。提出物の一部に使ったら、名称と目的を書いて示す。そのまま使って作った成果物は、懲戒処分の対象となる可能性がある。",
+      "note": "学長名の文書（全4頁）。使ったことを示す文の例を載せる。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "丸写し",
+        "不正行為",
+        "評価",
+        "口頭試問",
+        "利用申告",
+        "引用・出典明示",
+        "教材作成",
+        "業務",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "NS-D02-S1",
+        "NS-D02-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "readScope": "全文"
+    },
+    {
+      "id": "NS-D03",
+      "universityIds": [
+        "NS-U03"
+      ],
+      "scope": "学内",
+      "kind": "大学全体の指針",
+      "audience": "学生・教職員",
+      "title": "活水女子大学教職員ならびに学生を対象とした生成AI利用指針",
+      "dateLabel": "2026年（ファイル名による）",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "一律には禁止しない。論文やレポートで使ったら、どのAIをどの部分に使ったかを書く。入力した内容、出力、使用条件などの記録を保存し、問い合わせに答えられるようにする。",
+      "note": "大学名の文書。日付の記載はない。AIが相談相手のような存在になりつつあるとして、学生生活への影響にも触れる。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "研究",
+        "利用申告",
+        "履歴保存",
+        "引用・出典明示",
+        "学生生活",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "NS-D03-S1",
+        "NS-D03-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "readScope": "全文"
+    },
+    {
+      "id": "NS-D04",
+      "universityIds": [
+        "NS-U06"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの対応方針",
+      "audience": "学生",
+      "title": "本学における生成AI（ChatGPT等）への対応について",
+      "dateLabel": "2023年7月26日",
+      "documentDate": "2023-07-26",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "一律には禁止しない。作られた内容をレポート、課題、論文などにそのまま使って提出すると、不正行為とみなし、成績評価を行わない。悪質な場合は懲戒の対象となることもある。",
+      "note": "学長名の文書。今はページを開くとトップページになるため、検索サイトに残る写しで確かめた。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "丸写し",
+        "不正行為",
+        "評価",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "NS-D04-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "readScope": "一部"
+    },
+    {
+      "id": "NS-D05",
+      "universityIds": [
+        "NS-U07"
+      ],
+      "scope": "学内",
+      "kind": "大学全体の基本方針",
+      "audience": "学生",
+      "title": "生成AIの利用に関する基本方針",
+      "dateLabel": "日付の記載なし",
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "出力を自分で主体的に作ったものとして提出することは、処罰の対象となる不正行為とする。科目担当者の許可を得てレポートなどに使うときは、種類と箇所を示す。",
+      "note": "大学名の文書。各種方針のページに載っている。就職活動の書類をAIで作っても、人柄や熱意は伝わらないと注意する。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "不正行為",
+        "利用申告",
+        "事前確認",
+        "就職活動",
+        "翻訳",
+        "プログラミング",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "NS-D05-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "25",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -45850,6 +46345,78 @@
       "role": "関連情報",
       "url": "https://www.rhs-u.ac.jp/news/2024/06/3211/",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SA-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sc.admin.saga-u.ac.jp/chatgpt.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SA-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://www.saga-u.ac.jp/koho/common/2023062930146",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SA-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.nisikyu-u.ac.jp/uploads/ck/root/files/aiguideline.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SA-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://www.nisikyu-u.ac.jp/uploads/ck/root/files/20231204_183011.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NS-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://www.nagasaki-u.ac.jp/ja/news/news3948.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NS-D01-S2",
+      "role": "関連情報",
+      "url": "https://www.nagasaki-u.ac.jp/ja/campuslife/course/AI/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NS-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://www.sun.ac.jp/cms_data/media/36550b9e796095b8ea17211261f9e9ac45e0f543.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NS-D02-S2",
+      "role": "関連情報",
+      "url": "https://www.sun.ac.jp/compliance/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NS-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kwassui.ac.jp/university/lib/pdf/jouhoukoukai/AIriyoushishin2026.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NS-D03-S2",
+      "role": "関連情報",
+      "url": "https://www.kwassui.ac.jp/university/jouhoukoukai.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NS-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://www1.niu.ac.jp/topics/important/2023/5660.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "NS-D05-S1",
+      "role": "本文掲載先",
+      "url": "https://www.n-junshin.ac.jp/univ/profile/principle/policy/",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -46797,6 +47364,17 @@
       "checkedOn": "2026-12-25",
       "reason": "学内限定",
       "attempt": "学内ネットワークのサイトに、本文へのリンクがある",
+      "lastTriedOn": "2026-12-25"
+    },
+    {
+      "id": "NS-L01",
+      "universityId": "NS-U04",
+      "title": "生成AIに関するガイドライン",
+      "status": "2024年12月5日",
+      "evidenceUrl": "https://portal.wesleyan.ac.jp/portal/news/search",
+      "checkedOn": "2026-12-25",
+      "reason": "公開場所不明",
+      "attempt": "学内ポータルサイトの公開されているお知らせの一覧に、学生と教員に向けて制定したとある。本文は見つからない",
       "lastTriedOn": "2026-12-25"
     }
   ],
