@@ -274,11 +274,21 @@
         "https://search.keinet.ne.jp/search/pref_search?pref=38",
         "https://search.keinet.ne.jp/search/pref_search?pref=39"
       ]
+    },
+    {
+      "id": "23",
+      "name": "福岡県（1）国公立と私立の前半",
+      "prefectures": [
+        "福岡県"
+      ],
+      "rosterUrls": [
+        "https://search.keinet.ne.jp/search/pref_search?pref=40"
+      ]
     }
   ],
   "nextBatch": {
-    "id": "23",
-    "name": "福岡県（1）国公立と私立の前半",
+    "id": "24",
+    "name": "福岡県（2）私立の後半",
     "prefectures": [
       "福岡県"
     ]
@@ -11396,6 +11406,270 @@
       "status": "公開資料未発見",
       "followUp": "本サイトの全467頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
       "scopes": []
+    },
+    {
+      "id": "FK-U01",
+      "name": "九州大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "kyushu-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。243頁は開けなかった。方針を載せている未来人材育成機構のサイトも、約250頁を巡回した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "FK-U02",
+      "name": "九州工業大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "kyutech.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。22頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "FK-U03",
+      "name": "福岡教育大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "fukuoka-edu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "学内",
+      "followUp": "本サイトの全276頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "FK-U04",
+      "name": "北九州市立大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "kitakyu-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。11頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U05",
+      "name": "九州歯科大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "kyu-dent.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全561頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U06",
+      "name": "福岡県立大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "fukuoka-pu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全940頁を自動で巡回し、生成AIの記載を探した。24頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U07",
+      "name": "福岡女子大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "fwu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "文書名のみ確認",
+      "followUp": "ブラウザからサイトに接続できないため、巡回していない。検索サイトで、方針を作ったという記載だけを見つけた。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U08",
+      "name": "九州栄養福祉大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "knwu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全480頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U09",
+      "name": "九州共立大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyukyo-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全645頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U10",
+      "name": "九州国際大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kiu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "FK-U11",
+      "name": "九州産業大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kyusan-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U12",
+      "name": "九州情報大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kiis.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "文書名のみ確認",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。43頁は開けなかった。在学生に注意を呼びかけているという記載だけがある。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U13",
+      "name": "九州女子大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kwuc.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全552頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U14",
+      "name": "久留米大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kurume-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U15",
+      "name": "久留米工業大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kurume-it.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。578頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U16",
+      "name": "産業医科大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "uoeh-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。16頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "FK-U17",
+      "name": "純真学園大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "junshin-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "学内",
+      "followUp": "本サイトの全722頁を自動で巡回し、生成AIの記載を探した。87頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "FK-U18",
+      "name": "西南学院大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "seinan-gu.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。19頁は開けなかった。",
+      "scopes": [
+        "学内"
+      ]
     }
   ],
   "documents": [
@@ -37507,6 +37781,316 @@
       "checkedOn": "2026-12-25",
       "batch": "22",
       "readScope": "一部"
+    },
+    {
+      "id": "FK-D01",
+      "universityIds": [
+        "FK-U01"
+      ],
+      "scope": "学内",
+      "kind": "大学全体の基本姿勢",
+      "audience": "学生・教職員",
+      "title": "九州大学の教育における生成AIの利活用に関する基本姿勢",
+      "dateLabel": "2023年8月23日",
+      "documentDate": "2023-08-23",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "まずは使ってみることが大切だとする。アイデア出し、語学の練習、プログラムの検証などでの活用を勧める。授業での使い方の規則は担当教員が決め、シラバスなどで学生に示す。",
+      "note": "未来人材育成機構の副機構長（教育担当理事）名の文書。",
+      "tags": [
+        "授業",
+        "レポート",
+        "アイデア出し",
+        "英語",
+        "プログラミング",
+        "利用申告",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D01-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D02",
+      "universityIds": [
+        "FK-U01"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの注意点",
+      "audience": "学生",
+      "title": "九州大学の教育における生成AI利活用の注意点～学生向け～",
+      "dateLabel": "2023年9月25日",
+      "documentDate": "2023-09-25",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "積極的な活用を勧める。使ったら、引用した箇所、サービスの名称、バージョンを示す。教員が使用を禁じているのに出力をそのまま出すと、カンニングや剽窃にあたり、重い処分を受けることがある。",
+      "note": "未来人材育成機構の資料（全13頁）。個人情報、著作権、利用の許可、正確性、心構えの5点にまとめる。",
+      "tags": [
+        "授業",
+        "レポート",
+        "論文",
+        "丸写し",
+        "不正行為",
+        "利用申告",
+        "引用・出典明示",
+        "事前確認",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D02-S1",
+        "FK-D02-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D03",
+      "universityIds": [
+        "FK-U01"
+      ],
+      "scope": "学内",
+      "kind": "教員向けの注意点",
+      "audience": "教員",
+      "title": "九州大学の教育における生成AI利活用の注意点～教員向け～",
+      "dateLabel": "2023年9月25日",
+      "documentDate": "2023-09-25",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "授業全体で一律に決めず、場面ごとに使用の可否を考え、目的、範囲、方法、罰則をシラバスで示す。AIが簡単に解ける課題を避け、口頭試問なども取り入れる。検出ソフトの結果は参考にとどめる。",
+      "note": "未来人材育成機構の文書。シラバスに書く使用規則を、自由、場面を限定、禁止、その他の4つに分けた資料が付く。",
+      "tags": [
+        "授業",
+        "評価",
+        "口頭試問",
+        "検出ツール",
+        "利用申告",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D03-S1",
+        "FK-D03-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D04",
+      "universityIds": [
+        "FK-U02"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの指針",
+      "audience": "学生",
+      "title": "学修における生成系人工知能の取り扱い",
+      "dateLabel": "2023年5月16日",
+      "documentDate": "2023-05-16",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "基本的に使用を禁止しない。レポートや課題、プログラミングで使ってよい範囲は、担当教員の指示に従う。卒業論文や修士論文、博士論文では、必ず指導教員と一緒に利用を検討する。",
+      "note": "教育高度化本部長名の文書。危険性を理解して使うことを、一つのリテラシーと位置づける。",
+      "tags": [
+        "授業",
+        "レポート",
+        "プログラミング",
+        "卒論・学位論文",
+        "不正行為",
+        "事前確認",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D04-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D05",
+      "universityIds": [
+        "FK-U03"
+      ],
+      "scope": "学内",
+      "kind": "学生向けの注意点",
+      "audience": "学生",
+      "title": "本学におけるChatGPT等の生成系AIの利用における注意点について",
+      "dateLabel": "2023年6月27日",
+      "documentDate": "2023-06-27",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "一律には規制しない。出力をそのままレポートとして出すことを禁じ、自分の考えのように転載すると剽窃とみなすことがある。未公開の論文や研究内容も入力しない。",
+      "note": "学長名の文書。",
+      "tags": [
+        "授業",
+        "レポート",
+        "丸写し",
+        "不正行為",
+        "引用・出典明示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D05-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D06",
+      "universityIds": [
+        "FK-U03"
+      ],
+      "scope": "学内",
+      "kind": "教職員向けの注意点",
+      "audience": "教職員",
+      "title": "福岡教育大学におけるChatGPT等の生成系AIの業務利用時での注意点について",
+      "dateLabel": "2023年10月23日",
+      "documentDate": "2023-10-23",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "教員を養成する大学として、授業での使用を禁止しない。授業の目標によって禁じる場合は、授業やシラバスで知らせる。課題などで認める場合は、種類、使用箇所、プロンプトを書くよう学生に指示する。",
+      "note": "学長名の文書。研究と業務での注意も示す。",
+      "tags": [
+        "授業",
+        "レポート",
+        "卒論・学位論文",
+        "研究",
+        "業務",
+        "評価",
+        "検出ツール",
+        "利用申告",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D06-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D07",
+      "universityIds": [
+        "FK-U10"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "生成AI利用ガイドライン",
+      "dateLabel": "2025年1月6日（初版）",
+      "documentDate": "2025-01-06",
+      "year": 2025,
+      "academicYear": 2024,
+      "summary": "AIが作った内容をそのまま提出することはできない。参考にしたら、その旨と出典を示す。生成AIに頼りすぎずに人として成長することと、使いこなす力をつけることの両立を求める。",
+      "note": "大学名の文書。研究倫理教育のページに載っている。ゼミ活動での注意も示す。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "利用申告",
+        "引用・出典明示",
+        "アイデア出し",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D07-S1",
+        "FK-D07-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D08",
+      "universityIds": [
+        "FK-U17"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "学生向け生成AI利活用ガイドライン",
+      "dateLabel": "2026年4月1日",
+      "documentDate": "2026-04-01",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "学修を補う目的に限って認める。教員の許可なく、試験や成績評価の対象となる課題に使わない。使ったら、名称、目的、箇所、確認や修正の方法を末尾に書く。患者や実習の情報は入力しない。",
+      "note": "大学名の文書。医療系の大学として、臨床実習での注意も定める。",
+      "tags": [
+        "授業",
+        "レポート",
+        "試験",
+        "評価",
+        "丸写し",
+        "利用申告",
+        "事前確認",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D08-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D09",
+      "universityIds": [
+        "FK-U18"
+      ],
+      "scope": "学内",
+      "kind": "大学全体のガイドライン",
+      "audience": "学生・教員",
+      "title": "西南学院大学の教育活動における生成AI利用ガイドライン",
+      "dateLabel": "2025年11月25日ごろ",
+      "documentDate": null,
+      "year": 2025,
+      "academicYear": 2025,
+      "summary": "教育活動で使うことができる。教員は、課題や試験での使用の可否、範囲、申告の方法を示す。指定された範囲や方法を超えて使うと不正な利用とされ、評価に反映される。",
+      "note": "教学マネジメント委員会が所管する文書（全8頁）。日付は、ファイル名から判断した。",
+      "tags": [
+        "授業",
+        "レポート",
+        "試験",
+        "評価",
+        "口頭試問",
+        "利用申告",
+        "教材作成",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D09-S1",
+        "FK-D09-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "23",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -44439,6 +45023,84 @@
       "role": "本文掲載先",
       "url": "https://www.kochi-u.ac.jp/wp-content/uploads/2026/06/2026binran.pdf",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://mirai.kyushu-u.ac.jp/topics/1463/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://mirai.kyushu-u.ac.jp/_cms_dir/uploads/2023/09/NotesForStudents.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D02-S2",
+      "role": "関連情報",
+      "url": "https://mirai.kyushu-u.ac.jp/topics/1514/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://mirai.kyushu-u.ac.jp/topics/1605/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D03-S2",
+      "role": "関連情報",
+      "url": "https://mirai.kyushu-u.ac.jp/_cms_dir/uploads/2023/09/syllabus_rule.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kyutech.ac.jp/campuslife/entry-9875.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D05-S1",
+      "role": "本文掲載先",
+      "url": "https://www.fukuoka-edu.ac.jp/information/u28vtn00000012lz-att/u28vtn00000012mv.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D06-S1",
+      "role": "本文掲載先",
+      "url": "https://www.fukuoka-edu.ac.jp/information/u28vtn00000020ym-att/u28vtn000000210z.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D07-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kiu.ac.jp/wp-content/uploads/2016/06/KIU_Generation_AI_usageGuidelines.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D07-S2",
+      "role": "関連情報",
+      "url": "https://www.kiu.ac.jp/academicpursuits/propulsion/ethics/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D08-S1",
+      "role": "本文掲載先",
+      "url": "https://www.junshin-u.ac.jp/assets/files/GenerativeAIGuidelines_forStudents.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D09-S1",
+      "role": "本文掲載先",
+      "url": "https://www.seinan-gu.ac.jp/campuslife/class/fo0flp0000005aj2-att/251125_seiseiaiguideline.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D09-S2",
+      "role": "関連情報",
+      "url": "https://www.seinan-gu.ac.jp/campuslife/class/16921.html",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -45354,6 +46016,28 @@
       "reason": "学内限定",
       "attempt": "利用方針のページに、学内限定のガイドラインへのリンクがある",
       "lastTriedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-L01",
+      "universityId": "FK-U07",
+      "title": "生成系AIの利用に関する基本方針",
+      "status": "2023年",
+      "evidenceUrl": "http://www.fwu.ac.jp/disclosure/pdf/2022/gyomu.pdf",
+      "checkedOn": "2026-12-25",
+      "reason": "公開場所不明",
+      "attempt": "令和4年度の業務実績報告書に、基本方針の作成に至ったとある。本文は見つからない",
+      "lastTriedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-L02",
+      "universityId": "FK-U12",
+      "title": "在学生への生成系AIの使用上の注意喚起",
+      "status": "2023年9月14日より前",
+      "evidenceUrl": "https://www.kiis.ac.jp/2023/53956/",
+      "checkedOn": "2026-12-25",
+      "reason": "公開場所不明",
+      "attempt": "受験生向けのお知らせに、在学生に使用上の注意喚起を行っているとある。本文は見つからない",
+      "lastTriedOn": "2026-12-25"
     }
   ],
   "previousVersions": [
@@ -46181,6 +46865,13 @@
       "versionLabel": "2023年6月30日",
       "url": "https://simone.lib.okayama-u.ac.jp/wp-content/uploads/2024/01/10_%E3%80%90%E5%85%AC%E9%96%8B%E7%94%A8%E3%80%9120231221_%E9%AB%98%E7%9F%A5%E5%A4%A7%E7%99%BA%E8%A1%A8%E8%B3%87%E6%96%99.pdf",
       "note": "本文は見つからない。高知大学の図書館の発表資料に題名があり、卒業論文やレポートなどでの使用を原則禁止としたとある。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "FK-D01",
+      "versionLabel": "2023年4月10日（第1報）",
+      "url": "https://mirai.kyushu-u.ac.jp/topics/1263/",
+      "note": "「ChatGPTなどの人工知能の講義・実習における活用について（第1報）」。学生向けの全学指針として出された。今も公開されている。",
       "checkedOn": "2026-12-25"
     }
   ],
