@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大学の生成AI方針くらべ</title>
+<meta name="claude:search" content="全国の大学が公表している生成AIの利用方針を、検索・分類・比較できる一覧。大学と高校の教員が、大学名、都道府県、方針の方向、ルールの特徴で絞り込み、要点と公式文書へのリンクを確かめ、最大4校を並べて見る。白地に、方針の方向を表す5色の大きな帯。大学AIガイドライン検索、データベース。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191817);--ink:light-dark(#1d1b19,#f3f0ea);--sub:light-dark(#5d5852,#b8b1a7);--line:light-dark(#dcd8d1,#3b3834);--soft:light-dark(#f5f3ee,#24221f);
+--A:#22a884;--C:light-dark(#e0a100,#cf9700);--T:#6f86f0;--P:#f0603f;--N:light-dark(#b9b3a9,#8f897f);--on:#1d1b19}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+.in{max-width:1160px;margin:auto;padding:0 max(16px,4vw)}
+h1,h2,h3{line-height:1.3;margin:0;font-weight:900;text-wrap:balance;word-break:auto-phrase}p{margin:0}
+a{color:inherit;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--T);outline-offset:2px}
+[hidden]{display:none!important}
+.sq{display:inline-block;width:14px;height:14px;border-radius:4px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:4px 20px;min-height:56px;flex-wrap:wrap}
+.top b{font-weight:900;margin-right:auto}.top b a{text-decoration:none;display:block;padding:9px 0}
+nav{display:flex;gap:2px;margin:0 -10px}nav a{padding:9px 10px;text-decoration:none;font-weight:700;font-size:15px;border-bottom:3px solid transparent;white-space:nowrap}
+nav a[aria-current]{border-color:var(--ink)}
+@media(max-width:600px){.top b{width:100%}.top b a{padding:8px 0 0;font-size:15px;line-height:1.4}nav{width:calc(100% + 20px);justify-content:space-between}nav a{font-size:14px;padding:9px 8px}}
+</style>
+<header class="top"><div class="in"><b><a href="#start">大学の生成AI方針くらべ</a></b>
+<nav aria-label="ページ"><a href="#start">さがす</a><a href="#trend">傾向</a><a href="#compare">くらべる<span id="ncmp"></span></a><a href="#about">ラベルの説明</a></nav></div></header>
+
+<main>
+<style>
+.hero{padding-top:clamp(24px,4vw,48px);padding-bottom:28px}
+.hero h1{font-size:clamp(27px,4.4vw,46px)}.hero>p{color:var(--sub);margin:12px 0 22px;max-width:46em}
+.bands{display:flex;gap:3px;height:clamp(300px,34vw,390px)}
+.bands button{border:0;border-radius:6px;color:var(--on);text-align:left;padding:16px 16px 14px;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden;flex:var(--v) 1 0;min-width:128px;transition:opacity .15s}
+.bands .n{white-space:nowrap;font-size:clamp(34px,5vw,68px);font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.bands .n small{font-size:16px;font-weight:700;margin-left:3px}
+.bands .t{font-weight:900;font-size:17px;line-height:1.35;margin-top:10px}
+.bands .e{font-size:14px;line-height:1.55;margin-top:6px}
+.bands.has button[aria-pressed=false]{opacity:.38}
+.hint{font-size:14px;color:var(--sub);margin-top:10px}
+@media(max-width:820px){.bands{flex-direction:column;height:auto}.bands button{min-width:0;flex:none;min-height:calc(var(--v)*.95px);display:grid;grid-template-columns:104px 1fr;column-gap:12px;align-content:center;padding:10px 14px}.bands .n{font-size:40px;grid-row:span 2}.bands .t{margin:0}.bands .e{margin:0;font-size:13.5px;line-height:1.45}}
+</style>
+<section id="v-start">
+<div class="in hero">
+<h1 id="ttl">生成AIを使ってよいかは「担当教員が決める」大学がいちばん多い</h1>
+<p id="lead">全国788校を調べ、大学としての方針を公開資料で確かめられた480校を、方針の方向で5つに分けました。2026年12月25日時点。</p>
+<div class="bands" id="bands" role="group" aria-label="方針の方向で絞り込む"></div>
+<p class="hint">帯の大きさは大学の数のめやすです。押すと、その方向の大学だけに絞れます。</p>
+</div>
+
+<style>
+.find{background:var(--soft);padding:26px 0}
+.row{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px}
+label.f{display:block;font-size:14px;font-weight:700}
+.f input,.f select{display:block;width:100%;height:48px;margin-top:4px;padding:0 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px;font-weight:400}
+.find h2{font-size:15px;margin:20px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:6px 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-size:15px;line-height:1.35;text-align:left}
+.chip i{font-style:normal;color:var(--sub);font-size:13px;margin-left:5px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip[aria-pressed=true] i{color:inherit}
+.chip[disabled]{opacity:.4;cursor:default}
+.ck{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:12px;font-size:15px}.ck input{width:22px;height:22px;accent-color:var(--ink);flex:none}
+@media(max-width:820px){.row{grid-template-columns:1fr 1fr}.row>:first-child{grid-column:1/-1}}
+</style>
+<div class="find"><div class="in">
+<div class="row">
+<label class="f">大学名・ことば<input id="q" type="search" placeholder="例：名古屋、翻訳、口頭試問" autocomplete="off"></label>
+<label class="f">都道府県<select id="pref"><option value="">すべて</option></select></label>
+<label class="f">設置<select id="sector"><option value="">すべて</option><option>国立</option><option>公立</option><option>私立</option></select></label>
+<label class="f">最新の文書<select id="year"><option value="">すべて</option><option value="2026">2026年以降</option><option value="2025">2025年以降</option><option value="2024">2024年以降</option><option value="old">2023年まで</option></select></label>
+</div>
+<h2 id="fh">ルールの特徴（いくつでも選べます。すべてに当てはまる大学が残ります）</h2>
+<div class="chips" id="feats" role="group" aria-labelledby="fh"></div>
+<button class="chip" id="more-f" style="margin-top:8px;border-style:dashed" aria-expanded="false">ほかの特徴も見る</button>
+<label class="ck"><input type="checkbox" id="none">大学としての方針が見つかっていない大学も表示する</label>
+</div></div>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:22px 0 10px}.bar strong{font-size:22px;font-weight:900}
+.txt{border:0;background:none;text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0 4px;font-size:15px}
+.bar select{height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:0 8px;font-size:16px}
+.bar label{margin-left:auto;font-size:14px}
+.u{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) auto;gap:6px 28px;align-items:start}
+.u h3{font-size:19px}.u h3 a{text-decoration:none}.u h3 a:hover{text-decoration:underline}
+.meta{font-size:14px;color:var(--sub)}
+.dir{display:flex;align-items:center;gap:7px;font-weight:700;font-size:15px;margin-top:4px;line-height:1.4}
+.fs{display:flex;flex-wrap:wrap;gap:3px 14px;font-size:14px;color:var(--sub);margin-top:6px}
+.fs span::before{content:"・"}
+.add{min-height:44px;padding:0 14px;border:1.5px solid var(--ink);border-radius:8px;background:none;font-size:14px;font-weight:700;white-space:nowrap}
+.add[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.big{display:block;margin:8px auto 48px;min-height:48px;padding:0 28px;border:1.5px solid var(--ink);border-radius:8px;background:none;font-weight:700}
+.empty{padding:28px 0 60px}
+@media(max-width:820px){.u{grid-template-columns:1fr}.add{justify-self:start;margin-top:4px}.bar label{margin-left:0}}
+</style>
+<div class="in">
+<div class="bar"><strong id="cnt" aria-live="polite">読み込み中…</strong><button class="txt" id="clear" hidden>条件を消す</button>
+<label>並べ方 <select id="sort"><option value="area">北から順</option><option value="new">文書が新しい順</option><option value="name">大学名順</option></select></label></div>
+<div id="list"></div><button class="big" id="more" hidden>続きを見る</button>
+</div>
+</section>
+
+<style>
+.page{padding-top:clamp(24px,4vw,44px);padding-bottom:64px}.page h1{font-size:clamp(26px,3.8vw,40px)}.page>p{max-width:44em;margin-top:12px}
+.page h2{font-size:22px;margin:44px 0 6px}.cap{color:var(--sub);font-size:15px;max-width:44em}
+.sb{display:grid;grid-template-columns:8.5em 1fr;gap:4px 14px;align-items:center;margin-top:12px}
+.sb>b{font-size:15px;line-height:1.35}.sb>b small{display:block;font-weight:400;color:var(--sub);font-size:13px}
+.st{display:flex;gap:2px;height:40px}.st span{border-radius:4px;color:var(--on);font-weight:700;font-size:14px;display:grid;place-items:center;overflow:hidden}
+.lg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin-top:14px}.lg span{display:flex;align-items:center;gap:6px}
+.hb{display:grid;grid-template-columns:minmax(0,17em) 1fr;gap:4px 14px;align-items:center;width:100%;border:0;background:none;text-align:left;padding:6px 0;min-height:44px;font-size:15px;line-height:1.4}
+.hb:hover .nm{text-decoration:underline}.hb .tr{display:flex;align-items:center;gap:8px;font-weight:700;font-variant-numeric:tabular-nums}.hb .tr i{display:block;height:20px;background:var(--ink);border-radius:0 4px 4px 0;flex:none}
+#tip{position:fixed;z-index:9;background:var(--ink);color:var(--bg);font-size:14px;padding:6px 10px;border-radius:6px;pointer-events:none;max-width:260px}
+@media(max-width:600px){.sb{grid-template-columns:1fr}.sb>b small{display:inline;margin-left:8px}.hb{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="v-trend" class="in page" hidden>
+<h1 id="th">「担当教員が決める」が約4割。文書の新しさでは大きく変わらない</h1>
+<p class="cap">大学としての方針を確かめられた大学だけを数えています。割合は、その行の大学数を100%としたものです。</p>
+<div class="lg" id="lg"></div>
+<h2>最新の文書の年</h2><p class="cap">いちばん新しい学内向けの文書の年で分けました。日付を確かめられない大学は「不明」です。</p><div id="s-year"></div>
+<h2>設置</h2><div id="s-sector"></div>
+<h2>地方</h2><div id="s-region"></div>
+<h2>ルールの特徴</h2><p class="cap">文書の要点にその話題がある大学の数です。ないことは、認めていないことを意味しません。押すと、その大学の一覧に移ります。</p><div id="s-feat" style="margin-top:12px"></div>
+</section>
+
+<style>
+.dh{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+.lab{margin-top:22px;padding:18px 20px;border-radius:8px;color:var(--on)}.lab b{font-size:22px;font-weight:900;display:block;line-height:1.35}
+.lab p{max-width:48em}
+.d{border-top:1px solid var(--line);padding:20px 0;max-width:52em}.d h3{font-size:18px}.d .meta{margin:4px 0 8px}
+.d .note{color:var(--sub);font-size:15px;margin-top:6px}
+.go{display:inline-flex;align-items:center;min-height:44px;font-weight:700;margin-right:18px;overflow-wrap:anywhere}
+.base{display:inline-block;font-size:13px;font-weight:700;border:1.5px solid currentColor;border-radius:4px;padding:0 6px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;text-decoration:underline;text-underline-offset:3px;font-size:15px}
+</style>
+<section id="v-uni" class="in page" hidden></section>
+
+<style>
+.cg{overflow-x:auto;margin-top:22px;-webkit-overflow-scrolling:touch}.cg table{border-collapse:collapse;width:100%;min-width:calc(var(--k)*250px);table-layout:fixed}
+.cg th,.cg td{vertical-align:top;text-align:left;padding:14px 18px 14px 0;border-top:1px solid var(--line);font-size:15px}.cg thead th{border:0;font-size:19px;line-height:1.35}
+.cg .rh{padding:18px 0 0;border-top:1px solid var(--line);font-size:14px;font-weight:700;color:var(--sub)}.cg .rh+*{border:0}.cg tr.nb td{border:0;padding-top:4px}
+.yes{font-weight:700}.no{color:var(--sub)}
+.def{display:grid;grid-template-columns:minmax(0,15em) 1fr;gap:4px 24px;border-top:1px solid var(--line);padding:16px 0;max-width:58em}.def dt{font-weight:700;display:flex;gap:8px;line-height:1.5}.def dt .sq{margin-top:5px}.def dd{margin:0}
+.ls{padding-left:1.3em;max-width:46em}.ls li{margin:8px 0}
+@media(max-width:600px){.def{grid-template-columns:1fr}}
+</style>
+<section id="v-compare" class="in page" hidden><h1>並べてくらべる</h1><div id="cmp"></div></section>
+
+<section id="v-about" class="in page" hidden>
+<h1>ラベルの説明</h1>
+<p>大学の文書は、名前も長さも書き方も違います。横断して見られるように、2種類のラベルを付けました。どちらもこのサイトが付けた分類で、大学が名乗っているものではありません。</p>
+<h2>方針の方向（1校に1つ）</h2>
+<p class="cap">「教員が何も言わないとき、学生はAIを使ってよいのか」を軸に、文書の要点を読んで分けました。複数の文書があるときは、大学全体の新しいものを優先しています。</p>
+<dl id="dd" style="margin-top:14px"></dl>
+<p class="cap">境目ははっきりしません。たとえば、使うことを勧める大学の多くも、授業では担当教員の指示を優先します。迷うときは「担当教員が決める」という特徴でも探してください。</p>
+<h2>ルールの特徴（いくつでも）</h2>
+<p class="cap">学内向けの文書の要点に、その話題があるかどうかです。要点に付けた話題のタグと、文中のことばから機械的に付けています。</p>
+<dl id="fd" style="margin-top:14px"></dl>
+<h2>使うときの注意</h2>
+<ul class="ls">
+<li><b>「見つからない」は「ない」ではありません。</b>学内限定の文書や、見つけられなかった文書がありえます。</li>
+<li><b>要点は、こちらでまとめた文です。</b>引用や学生への案内に使うときは、必ず公式の文書を開いて確かめてください。</li>
+<li><b>授業ごとの条件が優先します。</b>同じ大学でも、学部、授業、課題によって扱いは変わります。</li>
+<li><b>入試の条件は網羅していません。</b>出願書類の扱いは途中で集めるのをやめたため、記録があるのは北海道・東北・関東の大学だけです。受験では、その年度の募集要項を確かめてください。</li>
+<li><b>長い便覧や要項は、「AI」などのことばを含む箇所を読んでいます。</b>一部だけを読んだ文書には、その旨を書いています。</li>
+</ul>
+<h2>調べた範囲</h2>
+<p>学部を置く大学（専門職大学を含む）788校が対象です。大学院だけの大学と、短期大学だけの資料は含みません。各校の調査日は、大学のページに載せています。</p>
+</section>
+</main>
+<div id="tip" hidden></div>
+<noscript><p class="in">一覧の表示にはJavaScriptが必要です。</p></noscript>
+
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const D={A:['積極的に使う','大学として活用を勧め、使いこなす力を求める。','大学の文書が、学習や教育での活用をはっきり勧めている。丸写しの禁止や、教員の指示に従うといった条件が付いていることも多い。'],
+C:['条件を守れば使える','一律には禁止せず、守ることを示す。','一律には禁止しない、または補助として使うことを認め、使った箇所の明記や丸写しの禁止などの条件を示している。'],
+T:['担当教員が決める','授業ごとに違うので、教員の指示に従う。','使ってよいかどうかを、授業や課題ごとに担当教員が決めるとしている。学生には、指示を確かめて従うよう求める。'],
+P:['許可がなければ使えない','教員が認めたときだけ使える。','成績に関わる課題などでの利用を原則として認めず、教員の許可や指示がある場合だけ使えるとしている。'],
+N:['注意点を示す','可否は決めず、丸写しや情報入力に注意。','使ってよいかの基準にはふれず、丸写しは不正になること、誤りや情報漏れに気をつけることなどを伝えている。']};
+const O='ACTPN';
+const F={declare:['使ったら明記する','使ったこと、AIの名前、箇所などを書くよう求める。'],
+teacher:['教員の指示を優先','可否や使い方について、担当教員や授業ごとの指示に従うとしている。'],
+level:['許可の程度を段階で示す','「使えない」から「自由に使える」までの段階や型を決め、授業ごとに選んで示す。'],
+syllabus:['シラバスに書く','授業での扱いをシラバスで示す、またはシラバスで確かめるとしている。'],
+oral:['口頭や小テストで確かめる','口頭試問や口述試験、小テストなどで、本人の理解を確かめる。'],
+nodetect:['判定ツールを過信しない','AIが書いたかを判定するツールの結果だけで決めないよう注意している。'],
+log:['やりとりを残す','指示文や出力、作業の過程を保存するよう求める、または勧める。'],
+penalty:['処分にふれる','懲戒や処分の対象になりうることを書いている。'],
+nocopy:['丸写しを認めない','出力をそのまま提出することや、全文を作らせることを認めない。'],
+examples:['よい使い方の例がある','アイデア出し、校正、学習の補助など、使い方の例を挙げている。'],
+exam:['試験での扱い','試験や小テストでの扱いにふれている。'],
+thesis:['卒論・学位論文','卒業論文や学位論文での扱いにふれている。'],
+translate:['翻訳にふれる','翻訳での利用にふれている。'],
+input:['個人情報を入力しない','個人情報などの入力について注意している。'],
+clinic:['実習・患者の情報','実習や患者の情報の扱いにふれている。'],
+contract:['大学のAIを案内','大学が契約または用意したAIを案内している。'],
+research:['研究での扱い','研究での利用にふれている。'],
+work:['業務での扱い','教職員の業務での利用にふれている。'],
+staff:['教職員に向けた文書','教員や職員を対象に含む文書がある。'],
+entry:['入試の記録あり','出願書類など、入試での扱いを記録した文書がある。全国を網羅したものではない。']};
+const FK=Object.keys(F),MAIN=8;
+const S=Object.assign({q:'',pref:'',sector:'',year:'',sort:'area',none:false,dirs:[],fs:[],cmp:[],n:30,open:false});
+try{Object.assign(S,{cmp:JSON.parse(localStorage.getItem('cmp')||'[]')})}catch{}
+let U=[],M=new Map();
+const col=k=>k?`var(--${k})`:'transparent';
+const dirL=u=>u.dir?`<span class="dir"><i class="sq" style="background:${col(u.dir)}"></i>${D[u.dir][0]}</span>`:`<span class="dir"><i class="sq" style="border:1.5px dashed var(--sub)"></i>方針は見つかっていない</span>`;
+const base=u=>u.docs.find(d=>d.id===u.b);
+const cat=a=>a.join('');
+const norm=s=>s.normalize('NFKC').toLowerCase();
+const addB=u=>`<button class="add" data-cmp="${E(u.id)}" aria-pressed="${S.cmp.includes(u.id)}">${S.cmp.includes(u.id)?'くらべる候補から外す':'くらべる候補に入れる'}</button>`;
+
+const pass=(u,skip)=>{
+ if(!u.dir&&!(S.none||(S.fs.includes('entry')&&u.f.includes('entry'))))return false;
+ if(skip!=='dir'&&S.dirs.length&&!S.dirs.includes(u.dir))return false;
+ if(S.pref&&(S.pref[0]==='@'?u.g!==S.pref.slice(1):u.p!==S.pref))return false;
+ if(S.sector&&u.s!==S.sector)return false;
+ if(S.year&&(!u.y||(S.year==='old'?u.y>2023:u.y<+S.year)))return false;
+ if(!S.fs.every(f=>u.f.includes(f)))return false;
+ return norm(S.q).split(/\s+/).every(w=>!w||u.x.includes(w));
+};
+function bands(){
+ const c={};U.forEach(u=>{if(u.dir&&pass(u,'dir'))c[u.dir]=(c[u.dir]||0)+1});
+ const b=$('bands');b.classList.toggle('has',S.dirs.length>0);
+ b.innerHTML=cat([...O].map(k=>`<button data-dir="${k}" aria-pressed="${S.dirs.includes(k)}" style="--v:${tot[k]};background:${col(k)}"><span class="n">${c[k]||0}<small>校</small></span><span class="t">${D[k][0]}</span><span class="e">${D[k][1]}</span></button>`));
+}
+const tot={A:0,C:0,T:0,P:0,N:0};
+function feats(){
+ const now=U.filter(u=>pass(u));
+ $('feats').innerHTML=cat(FK.filter((k,i)=>S.open||i<MAIN||S.fs.includes(k)).map(k=>{const n=now.filter(u=>u.f.includes(k)).length,on=S.fs.includes(k);
+  return `<button class="chip" data-f="${k}" aria-pressed="${on}" ${!n&&!on&&k!=='entry'?'disabled':''}>${F[k][0]}<i>${n}</i></button>`}));
+ $('more-f').textContent=S.open?'特徴を少なく表示':'ほかの特徴も見る';$('more-f').setAttribute('aria-expanded',S.open);
+}
+function list(){
+ let r=U.filter(u=>pass(u));
+ if(S.sort==='new')r=[...r].sort((a,b)=>(b.nd>a.nd)-(b.nd<a.nd));
+ if(S.sort==='name')r=[...r].sort((a,b)=>a.n.localeCompare(b.n,'ja'));
+ $('cnt').textContent=r.length+'校';
+ $('clear').hidden=!(S.q||S.pref||S.sector||S.year||S.dirs.length||S.fs.length);
+ $('list').innerHTML=r.length?cat(r.slice(0,S.n).map(u=>{const d=base(u)||u.docs[0];
+  return `<article class="u"><div><h3><a href="#${u.h}">${E(u.n)}</a></h3><p class="meta">${E(u.p)}・${E(u.s)}</p>${dirL(u)}</div>
+  <div><p>${d?E(d.s):u.leads.length?'文書があることは分かっていますが、本文は公開されていないか、確かめられていません。':'公開資料では見つかっていません。'}</p>${u.dir?`<p class="fs">${cat(u.f.filter(k=>!['nocopy','input','staff'].includes(k)).slice(0,6).map(k=>`<span>${F[k][0]}</span>`))}</p>`:''}</div>${addB(u)}</article>`}))
+  :'<p class="empty">条件に合う大学がありません。特徴を減らすか、「方針が見つかっていない大学も表示する」を選んでください。</p>';
+ $('more').hidden=r.length<=S.n;$('more').textContent=`続きを見る（残り${r.length-S.n}校）`;
+}
+function draw(){bands();feats();list();ncmp()}
+function ncmp(){$('ncmp').textContent=S.cmp.length?`（${S.cmp.length}）`:''}
+
+function stack(id,rows){$(id).innerHTML=cat(rows.map(([l,us])=>{const n=us.length;return `<div class="sb"><b>${l}<small>${n}校</small></b><div class="st">${cat([...O].map(k=>{const c=us.filter(u=>u.dir===k).length,p=c/n*100;return c?`<span style="flex:${c} 1 0;background:${col(k)}" data-tip="${E(l)}：${D[k][0]} ${c}校（${Math.round(p)}%）" tabindex="0">${p>=7?Math.round(p)+'%':''}</span>`:''}))}</div></div>`}))}
+function trend(){
+ const K=U.filter(u=>u.dir),by=(f,ks)=>ks.map(([l,t])=>[l,K.filter(u=>t(f(u)))]).filter(r=>r[1].length);
+ $('lg').innerHTML=cat([...O].map(k=>`<span><i class="sq" style="background:${col(k)}"></i>${D[k][0]}</span>`));
+ stack('s-year',by(u=>u.y,[['2026年以降',y=>y>=2026],['2024〜2025年',y=>y===2024||y===2025],['2023年まで',y=>y&&y<=2023],['不明',y=>!y]]));
+ stack('s-sector',by(u=>u.s,['国立','公立','私立'].map(s=>[s,x=>x===s])));
+ stack('s-region',by(u=>u.g,[...new Set(U.map(u=>u.g))].map(s=>[s,x=>x===s])));
+ const c=FK.filter(k=>k!=='entry').map(k=>[k,K.filter(u=>u.f.includes(k)).length]).sort((a,b)=>b[1]-a[1]);
+ $('s-feat').innerHTML=cat(c.map(([k,n])=>`<button class="hb" data-only="${k}"><span class="nm">${F[k][0]}</span><span class="tr"><i style="width:${n/c[0][1]*82}%"></i>${n}</span></button>`));
+}
+const dt=d=>{const m=/^(\d{4})-(\d\d)(?:-(\d\d))?$/.exec(d);return m?`${m[1]}年${+m[2]}月${m[3]?+m[3]+'日':''}`:d||'日付の記載なし'};
+const web=u=>/^https?:\/\//.test(u)?E(u):'#start';
+function docH(d,b){return `<article class="d"><h3>${E(d.t)}${b===d.id?'<span class="base">分類の根拠</span>':''}</h3><p class="meta">${E(d.a)}向け・${E(dt(d.d))}${d.r==='一部'?'・一部だけを読んだ文書':d.r==='記録なし'?'・読んだ範囲の記録なし':''}</p><p>${E(d.s)}</p>${d.n?`<p class="note">${E(d.n)}</p>`:''}
+ <p>${cat(d.l.map(l=>`<a class="go" href="${web(l.u)}" target="_blank" rel="noopener">${l.r==='本文掲載先'?'公式の文書を開く':'関連する公式ページ'}</a>`))}${cat((d.p||[]).map(p=>`<a class="go" style="font-weight:400" href="${web(p.u)}" target="_blank" rel="noopener">以前の版：${E(p.l)}</a>`))}</p></article>`}
+function uni(u){
+ const own=u.docs.filter(d=>d.sc==='学内'),oth=u.docs.filter(d=>d.sc!=='学内'),g={};oth.forEach(d=>(g[d.sc]??=[]).push(d));
+ const N={'入試':'入試での扱い','授業限定':'授業ごとの条件（一部の授業だけ）','公募限定':'作品などの公募での条件','投稿限定':'論文集などへの投稿の条件','学習支援限定':'学習支援の資料'};
+ $('v-uni').innerHTML=`<p><a href="#start" class="go">一覧にもどる</a></p><div class="dh"><div><h1>${E(u.n)}</h1><p class="meta">${E(u.p)}・${E(u.s)}・${E(dt(u.c))}に調査</p></div>${addB(u)}</div>
+ ${u.dir?`<div class="lab" style="background:${col(u.dir)}"><b>${D[u.dir][0]}</b><p>${E(base(u).s)}</p></div>
+ <h2>ルールの特徴</h2><p class="fs" style="font-size:16px;color:inherit">${cat(u.f.map(k=>`<span>${F[k][0]}</span>`))}</p>
+ <h2>大学としての方針（${own.length}件）</h2>${cat(own.map(d=>docH(d,u.b)))}`
+ :`<div class="lab" style="border:1.5px dashed var(--sub);color:inherit"><b>大学としての方針は見つかっていません</b><p>公開資料を調べた結果です。学内限定の文書がある場合など、方針がないとは言い切れません。</p></div>`}
+ ${cat(Object.entries(g).map(([k,v])=>{const h=cat(v.map(d=>docH(d)));return `<h2>${N[k]||E(k)}（${v.length}件）</h2>${v.length>3?`<details><summary>${v.length}件を開く</summary>${h}</details>`:h}`}))}
+ ${u.leads.length?`<h2>名前だけ分かっている文書（${u.leads.length}件）</h2>${cat(u.leads.map(l=>`<article class="d"><h3>${E(l.t)}</h3><p class="note">${E(l.s)}</p>${l.u?`<a class="go" href="${web(l.u)}" target="_blank" rel="noopener">手掛かりのページを開く</a>`:''}</article>`))}`:''}`;
+}
+function cmp(){
+ const us=S.cmp.map(i=>M.get(i)).filter(Boolean),k=us.length;
+ if(!k){$('cmp').innerHTML='<p style="margin-top:12px">大学の一覧で「くらべる候補に入れる」を押すと、4校まで並べられます。</p><button class="big" data-ex style="margin-left:0">例として4校を並べる</button>';return}
+ const row=(t,f,c)=>`<tr><td class="rh" colspan="${k}">${t}</td></tr><tr class="nb">${cat(us.map(u=>`<td>${f(u)}</td>`))}</tr>`;
+ const fk=FK.filter(f=>us.some(u=>u.f.includes(f)));
+ $('cmp').innerHTML=`<div class="cg" style="--k:${k}" tabindex="0"><table><thead><tr>${cat(us.map(u=>`<th scope="col"><a href="#${u.h}">${E(u.n)}</a><p class="meta" style="font-weight:400">${E(u.p)}・${E(u.s)}</p><button class="txt" data-cmp="${E(u.id)}" style="font-weight:400;padding:0">外す</button></th>`))}</tr></thead><tbody>
+ ${row('方針の方向',dirL)}${row('要点',u=>base(u)?E(base(u).s):'―')}${row('補足',u=>base(u)?E(base(u).n)||'―':'―')}${row('根拠の文書',u=>{const d=base(u);return d?`<a href="${web(d.l[0]?.u)}" target="_blank" rel="noopener">${E(d.t)}</a><br><span class="meta">${E(d.a)}向け・${E(dt(d.d))}</span>`:'―'})}
+ ${cat(fk.map(f=>row(F[f][0],u=>u.f.includes(f)?'<span class="yes">記載あり</span>':'<span class="no">要点には見当たらない</span>')))}</tbody></table></div>${k<4?`<p class="cap" style="margin-top:16px">あと${4-k}校まで足せます。<a href="#start">一覧で選ぶ</a></p>`:''}`;
+}
+const V=['start','trend','compare','about','uni'];let pos=0,cur='';
+function route(){
+ const h=location.hash.slice(1),u=U.find(x=>x.h===h),v=u?'uni':V.includes(h)&&h!=='uni'?h:'start';
+ if(cur==='start'&&v!=='start')pos=scrollY;
+ V.forEach(x=>$('v-'+x).hidden=x!==v);
+ document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+(u?'start':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(U.length){if(u)uni(u);if(v==='compare')cmp();if(v==='start')draw()}
+ if(cur!==v||u)scrollTo(0,v==='start'&&cur?pos:0);cur=v;
+}
+const save=()=>{try{localStorage.setItem('cmp',JSON.stringify(S.cmp))}catch{}};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const t=b.dataset,tg=(a,x)=>a.includes(x)?a.filter(y=>y!==x):[...a,x];
+ if(t.dir){S.dirs=tg(S.dirs,t.dir);S.n=30;draw()}
+ else if(t.f){S.fs=tg(S.fs,t.f);S.n=30;draw()}
+ else if(t.only){clear();S.fs=[t.only];S.open=FK.indexOf(t.only)>=MAIN;pos=$('bands').offsetTop+$('bands').offsetHeight;location.hash='start'}
+ else if(t.cmp){if(!S.cmp.includes(t.cmp)&&S.cmp.length>=4){b.textContent='4校までです';return}
+  S.cmp=tg(S.cmp,t.cmp);save();ncmp();if(cur==='compare')cmp();else{const on=S.cmp.includes(t.cmp);b.setAttribute('aria-pressed',on);b.textContent=on?'くらべる候補から外す':'くらべる候補に入れる'}}
+ else if('ex' in t){S.cmp=['TK-U01','KT-U32','AI-U16','TY-U01'].filter(i=>M.has(i));save();ncmp();cmp()}
+ else if(b.id==='more'){S.n+=30;list()}
+ else if(b.id==='more-f'){S.open=!S.open;feats()}
+ else if(b.id==='clear'){clear();draw()}
+});
+function clear(){Object.assign(S,{q:'',pref:'',sector:'',year:'',dirs:[],fs:[],n:30});sync()}
+const IDS=['q','pref','sector','year','sort'];
+function sync(){IDS.forEach(i=>$(i).value=S[i]);$('none').checked=S.none}
+IDS.forEach(i=>$(i).addEventListener('input',e=>{S[i]=e.target.value;S.n=30;U.length&&draw()}));
+$('none').addEventListener('change',e=>{S.none=e.target.checked;draw()});
+const tip=$('tip'),show=e=>{const s=e.target.closest?.('[data-tip]');tip.hidden=!s;if(!s)return;tip.textContent=s.dataset.tip;const r=s.getBoundingClientRect();tip.style.top=Math.max(4,r.top-42)+'px';tip.style.left=Math.max(8,Math.min(innerWidth-tip.offsetWidth-8,r.left+r.width/2-tip.offsetWidth/2))+'px'};
+['pointerover','focusin','pointerdown'].forEach(x=>document.addEventListener(x,show));addEventListener('scroll',()=>tip.hidden=true,{passive:true});
+addEventListener('hashchange',route);
+window.claude?.hot?.snapshot(()=>({...S}));
+async function start(d){
+ if(d&&Array.isArray(d.dirs))Object.assign(S,d);
+ $('v-start').hidden=false;
+ try{const r=await fetch('data.json');if(!r.ok)throw r.status;U=await r.json()}
+ catch{$('cnt').textContent='一覧を読み込めませんでした。ページを開き直してください。';return}
+ U.forEach(u=>{M.set(u.id,u);u.h='u-'+u.id.toLowerCase();if(u.dir)tot[u.dir]++;const o=u.docs.filter(x=>x.sc==='学内');u.nd=o.map(x=>/^\d{4}/.exec(x.d)?x.d.replace(/[年月]/g,'-').slice(0,10):x.y?String(x.y):'').sort().pop()||'';
+  u.x=norm([u.n,...u.al,u.p,u.g,...u.docs.flatMap(x=>[x.t,x.s,x.n]),...u.leads.map(l=>l.t),...u.f.map(f=>F[f][0])].join(' '))});
+ S.cmp=S.cmp.filter(i=>M.has(i));
+ const g=new Map();U.forEach(u=>{g.has(u.g)||g.set(u.g,new Set());g.get(u.g).add(u.p)});
+ $('pref').insertAdjacentHTML('beforeend',cat([...g].map(([r,p])=>`<optgroup label="${E(r)}">${p.size>1?`<option value="@${E(r)}">${E(r)}すべて</option>`:''}${cat([...p].map(x=>`<option>${E(x)}</option>`))}</optgroup>`)));
+ const n=U.filter(u=>u.dir).length;$('lead').textContent=`全国${U.length}校を調べ、大学としての方針を公開資料で確かめられた${n}校を、方針の方向で5つに分けました。2026年12月25日時点。`;
+ $('dd').innerHTML=cat([...O].map(k=>`<div class="def"><dt><i class="sq" style="background:${col(k)}"></i>${D[k][0]}</dt><dd>${D[k][2]}（${tot[k]}校）</dd></div>`));
+ $('fd').innerHTML=cat(FK.map(k=>`<div class="def"><dt>${F[k][0]}</dt><dd>${F[k][1]}</dd></div>`));
+ sync();trend();route();
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script>
+</body></html>
