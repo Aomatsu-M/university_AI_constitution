@@ -332,6 +332,20 @@
         "https://search.keinet.ne.jp/search/pref_search?pref=46",
         "https://search.keinet.ne.jp/search/pref_search?pref=47"
       ]
+    },
+    {
+      "id": "28",
+      "name": "追加調査（通信制の大学など）",
+      "prefectures": [
+        "山形県",
+        "東京都",
+        "神奈川県",
+        "福岡県"
+      ],
+      "rosterUrls": [
+        "https://www.mext.go.jp/b_menu/toukei/mext_01087.html",
+        "https://daigaku.ks-product.com/school/"
+      ]
     }
   ],
   "nextBatch": {
@@ -4176,9 +4190,11 @@
       "domain": "kitasato-u.ac.jp",
       "checkedOn": "2026-12-25",
       "batch": "08",
-      "status": "文書名のみ確認",
-      "followUp": "学生向けのガイドラインが公開されているが、大学のサイトが自動の読み込みを断る設定のため、本文を取得していない。目視で確かめる。",
-      "scopes": []
+      "status": "学内",
+      "followUp": "大学のサイトは自動の読み込みを断る設定（robots.txt）のため、巡回はしていない。2026年12月25日に、公開されているガイドラインを1件だけブラウザで開いて読んだ。2023年4月14日と2024年3月1日にも通知があるが、本文は確かめていない。",
+      "scopes": [
+        "学内"
+      ]
     },
     {
       "id": "TK-U20",
@@ -12675,6 +12691,82 @@
       "batch": "27",
       "status": "学内",
       "followUp": "応答が遅いため、本サイトの約260頁を自動で巡回したところで止めた。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "TS-U31",
+      "name": "電動モビリティシステム専門職大学",
+      "prefecture": "山形県",
+      "region": "東北",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "mobility-ac.com",
+      "checkedOn": "2026-12-25",
+      "batch": "28",
+      "status": "公開資料未発見",
+      "followUp": "河合塾の大学一覧に載っておらず、2026年12月25日に、文部科学省の学校コードをもとにした名簿と照合して見つけた。2025年度から学生を募集していない。大学は2027年4月の募集再開を目指すと告知していたが、引き継ぐ法人が見つからず2027年3月に閉校する見込みだという報道がある（2026年9月）。生成AIの方針は検索サイトで見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "TK-U131",
+      "name": "ビジネス・ブレークスルー大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [
+        "BBT大学"
+      ],
+      "domain": "bbt.ac",
+      "checkedOn": "2026-12-25",
+      "batch": "28",
+      "status": "公開資料未発見",
+      "followUp": "河合塾の大学一覧に載っておらず、2026年12月25日に、文部科学省の学校コードをもとにした名簿と照合して見つけた。通信制。生成AIを使う講座や授業の紹介は多いが、学生の利用についての大学の方針は、大学概要のページと検索サイトでは見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "TK-U132",
+      "name": "東京経営大学",
+      "prefecture": "東京都",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "",
+      "checkedOn": "2026-12-25",
+      "batch": "28",
+      "status": "公開資料未発見",
+      "followUp": "河合塾の大学一覧に載っておらず、2026年12月25日に、文部科学省の学校コードをもとにした名簿と照合して見つけた。2025年4月に開学した通信制の大学（大原学園）。生成AIの方針は検索サイトで見つからない。大学のサイト内の巡回はしていない。",
+      "scopes": []
+    },
+    {
+      "id": "KN-U33",
+      "name": "ZEN大学",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "zen.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "28",
+      "status": "学内",
+      "followUp": "河合塾の大学一覧に載っておらず、2026年12月25日に、文部科学省の学校コードをもとにした名簿と照合して見つけた。2025年4月に開学した通信制の大学。情報公開のページに「生成AIの取り扱いについて」として載っている。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "FK-U37",
+      "name": "サイバー大学",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "cyber-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "28",
+      "status": "学内",
+      "followUp": "河合塾の大学一覧に載っておらず、2026年12月25日に、文部科学省の学校コードをもとにした名簿と照合して見つけた。通信制。",
       "scopes": [
         "学内"
       ]
@@ -41018,6 +41110,148 @@
       "checkedOn": "2026-12-25",
       "batch": "27",
       "readScope": "全文"
+    },
+    {
+      "id": "KN-D80",
+      "universityIds": [
+        "KN-U33"
+      ],
+      "scope": "学内",
+      "kind": "学生向けのガイドライン",
+      "audience": "学生",
+      "title": "生成AI活用ガイドライン（学生向け）",
+      "dateLabel": "日付の記載なし",
+      "documentDate": null,
+      "year": null,
+      "academicYear": null,
+      "summary": "日々の学修で使い、学びを深めたり、能力を補い広げる技能を磨いたりすることを推奨する。単位認定試験、自分の経験を振り返る活動や感情を表現する活動、教員が不適切と認めた場合は使えない。",
+      "note": "出力を引用する場合は、サービス名とプロンプトを示す。確かめずにそのまま提出することは慎む。既存の作家や作品に似せた出力を求めない。全2頁。2025年4月の開学後に作られたとみられる。",
+      "tags": [
+        "レポート",
+        "利用申告",
+        "プロンプト",
+        "試験",
+        "教員の指示",
+        "個人情報",
+        "著作権",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "KN-D80-S1",
+        "KN-D80-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "28",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D21",
+      "universityIds": [
+        "FK-U37"
+      ],
+      "scope": "学内",
+      "kind": "学生向けのガイドライン",
+      "audience": "学生",
+      "title": "サイバー大学におけるAI共創型の学びのための生成AI活用ガイドライン（学生向け）",
+      "dateLabel": "2026年4月20日（第2版）",
+      "documentDate": "2026-04-20",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "「思考を深めるパートナー」として積極的に活用することを推奨する。論点の漏れの確認や反論の練習など「思考の補助・発展」は勧め、出力の写しや考察のない提出など「思考の代行」は不正行為とみなしうる。",
+      "note": "教員の指示がなければ、このガイドラインに従って使える。使った過程の報告は原則として任意だが勧める。適切に使えば高く評価されることがある。授業の動画や設問文を入力してはならない。初版は2024年4月4日。全4頁。",
+      "tags": [
+        "レポート",
+        "評価",
+        "丸写し",
+        "不正行為",
+        "利用申告",
+        "学習過程",
+        "教員の指示",
+        "情報検証",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "FK-D21-S1",
+        "FK-D21-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "28",
+      "readScope": "全文"
+    },
+    {
+      "id": "FK-D22",
+      "universityIds": [
+        "FK-U37"
+      ],
+      "scope": "学内",
+      "kind": "教職員向けのガイドライン",
+      "audience": "教職員",
+      "title": "サイバー大学におけるAI共創型の学びのための生成AI活用ガイドライン（教職員向け）",
+      "dateLabel": "2026年4月20日（第1版）",
+      "documentDate": "2026-04-20",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "教員の裁量を尊重しつつ、評価と教材の品質には教員が責任を持つ。特に条件を示さない科目では、学生向けの方針がそのまま当てはまる。採点や講評をAIに全面的に任せることは認めない。",
+      "note": "AIと対話した過程も評価の対象に含めるよう勧める。不正が疑われても教員だけで断定せず、面談で事実を確かめ、組織として対応する。学生の情報は、大学が指定するAIだけに入力できる。全3頁。",
+      "tags": [
+        "授業",
+        "評価",
+        "学習過程",
+        "教員の指示",
+        "教材作成",
+        "業務",
+        "個人情報",
+        "著作権",
+        "不正行為",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "FK-D22-S1",
+        "FK-D22-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "28",
+      "readScope": "全文"
+    },
+    {
+      "id": "TK-D127",
+      "universityIds": [
+        "TK-U19"
+      ],
+      "scope": "学内",
+      "kind": "学生向けのガイドライン",
+      "audience": "学生",
+      "title": "北里大学における生成AIの利用に関する学生向けガイドライン Ver.1.0",
+      "dateLabel": "2026年4月1日",
+      "documentDate": "2026-04-01",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "学修の代わりではなく補助として使い、学びの質を高める。授業、レポート、試験、研究では、科目ごとに担当教員に確かめて指示に従う。禁止や制限に反して使うと、不正行為と判断されることがある。",
+      "note": "高等教育開発センターが掲載。良い指示文と悪い指示文を対にして示す。学生の間で使える条件が違うと、成績評価の公平性を損なうおそれがあるとする。患者の情報を入力しない。全6頁。",
+      "tags": [
+        "レポート",
+        "授業",
+        "試験",
+        "教員の指示",
+        "不正行為",
+        "評価",
+        "プロンプト",
+        "アイデア出し",
+        "学習支援",
+        "翻訳",
+        "研究",
+        "個人情報",
+        "著作権",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "TK-D127-S1",
+        "TK-D127-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "08",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -48454,6 +48688,54 @@
       "role": "関連情報",
       "url": "https://www.okiu.ac.jp/about/generative_ai",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KN-D80-S1",
+      "role": "本文掲載先",
+      "url": "https://img.zen-univ.jp/disclosure/10_disclosure-seiseiai.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "KN-D80-S2",
+      "role": "関連情報",
+      "url": "https://zen.ac.jp/about/disclosures",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D21-S1",
+      "role": "本文掲載先",
+      "url": "https://www.cyber-u.ac.jp/pdf/about/generative-ai_guideline_std.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D21-S2",
+      "role": "関連情報",
+      "url": "https://www.cyber-u.ac.jp/information/y260428.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D22-S1",
+      "role": "本文掲載先",
+      "url": "https://www.cyber-u.ac.jp/pdf/about/generative-ai_guideline_fac.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "FK-D22-S2",
+      "role": "関連情報",
+      "url": "https://www.cyber-u.ac.jp/information/y260428.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D127-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kitasato-u.ac.jp/cdhe/news/download/gen_ai_guidelines_document.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "TK-D127-S2",
+      "role": "関連情報",
+      "url": "https://www.kitasato-u.ac.jp/cdhe/news/20260406_info.html",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -48939,17 +49221,6 @@
       "checkedOn": "2026-12-25",
       "reason": "学内限定",
       "attempt": "2026年11月13日のお知らせで、情報教育ビジョンに基づいて作成し、学内ポータルに載せたと案内している",
-      "lastTriedOn": "2026-12-25"
-    },
-    {
-      "id": "TK-L03",
-      "universityId": "TK-U19",
-      "title": "学生向け生成AI利用ガイドライン Ver.1.0（2026年4月1日）",
-      "status": "公開されているが、本文を取得していない",
-      "evidenceUrl": "https://www.kitasato-u.ac.jp/cdhe/news/20260406_info.html",
-      "checkedOn": "2026-12-25",
-      "reason": "取得失敗",
-      "attempt": "サイトの設定（robots.txt）が自動の読み込みを断っているため、開かずに記録した。2023年4月14日と2024年3月1日にも通知がある",
       "lastTriedOn": "2026-12-25"
     },
     {
@@ -50436,6 +50707,14 @@
       "title": "卒業論文・レポート等における生成AI（生成系AI）の使用について",
       "documentId": "KC-D04",
       "cause": "2026年度の学生便覧に、内容を改めたものが載っていた",
+      "resolvedOn": "2026-12-25"
+    },
+    {
+      "leadId": "TK-L03",
+      "universityId": "TK-U19",
+      "title": "学生向け生成AI利用ガイドライン Ver.1.0（2026年4月1日）",
+      "documentId": "TK-D127",
+      "cause": "ユーザーのブラウザで、公開されている文書を1件だけ開いて読んだ",
       "resolvedOn": "2026-12-25"
     }
   ]
