@@ -168,14 +168,25 @@
       "rosterUrls": [
         "https://search.keinet.ne.jp/search/pref_search?pref=23"
       ]
+    },
+    {
+      "id": "14",
+      "name": "三重・滋賀",
+      "prefectures": [
+        "三重県",
+        "滋賀県"
+      ],
+      "rosterUrls": [
+        "https://search.keinet.ne.jp/search/pref_search?pref=24",
+        "https://search.keinet.ne.jp/search/pref_search?pref=25"
+      ]
     }
   ],
   "nextBatch": {
-    "id": "14",
-    "name": "三重県・滋賀県",
+    "id": "15",
+    "name": "京都府",
     "prefectures": [
-      "三重県",
-      "滋賀県"
+      "京都府"
     ]
   },
   "notes": [
@@ -7883,6 +7894,250 @@
       "scopes": [
         "学内"
       ]
+    },
+    {
+      "id": "ME-U01",
+      "name": "三重大学",
+      "prefecture": "三重県",
+      "region": "近畿",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "mie-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。2023年のあとに改めた版がないか確かめる。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "ME-U02",
+      "name": "三重県立看護大学",
+      "prefecture": "三重県",
+      "region": "近畿",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "mcn.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "ME-U03",
+      "name": "皇學館大学",
+      "prefecture": "三重県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "kogakkan-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "ME-U04",
+      "name": "鈴鹿大学",
+      "prefecture": "三重県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "suzuka.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "ME-U05",
+      "name": "鈴鹿医療科学大学",
+      "prefecture": "三重県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "suzuka-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "ME-U06",
+      "name": "四日市大学",
+      "prefecture": "三重県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "yokkaichi-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。43頁は開けなかった。第1版は見つかっていない。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "ME-U07",
+      "name": "四日市看護医療大学",
+      "prefecture": "三重県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "y-nm.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの全303頁を自動で巡回し、生成AIの記載を探した。検索サイトでは見つからず、巡回で見つかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "SG-U01",
+      "name": "滋賀大学",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "shiga-u.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。190頁は開けなかった。2025年にChatGPT Edu、2026年4月からPLaMoを学生と教職員に提供している。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "SG-U02",
+      "name": "滋賀医科大学",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "sector": "国立",
+      "aliases": [],
+      "domain": "shiga-med.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "SG-U03",
+      "name": "滋賀県立大学",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "sector": "公立",
+      "aliases": [],
+      "domain": "usp.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "SG-U04",
+      "name": "成安造形大学",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "seian.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。検索サイトでは見つからず、巡回で見つかった。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "SG-U05",
+      "name": "聖泉大学",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "seisen.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの1,200頁を自動で巡回したが、297頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "SG-U06",
+      "name": "長浜バイオ大学",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "nagahama-i-bio.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの全538頁を自動で巡回したが、方針を載せたページは見つからない。学内の原文を探す。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "SG-U07",
+      "name": "びわこ学院大学",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "biwakogakuin.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全573頁を自動で巡回したが、79頁は開けなかった。検索サイトでも見つからない。",
+      "scopes": []
+    },
+    {
+      "id": "SG-U08",
+      "name": "びわこ成蹊スポーツ大学",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "biwako-seikei.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "学内",
+      "followUp": "本サイトの1,200頁を自動で巡回し、生成AIの記載を探した。",
+      "scopes": [
+        "学内"
+      ]
+    },
+    {
+      "id": "SG-U09",
+      "name": "びわこリハビリテーション専門職大学",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "sector": "私立",
+      "aliases": [],
+      "domain": "bpur.aino.ac.jp",
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "status": "公開資料未発見",
+      "followUp": "本サイトの全202頁を自動で巡回した。2026年度の学生便覧（画像142頁）は文字認識で140頁まで読み、生成AIの記載はなかった。検索サイトでも見つからない。",
+      "scopes": []
     }
   ],
   "documents": [
@@ -28776,6 +29031,439 @@
       "checkedOn": "2026-12-25",
       "batch": "13",
       "readScope": "全文"
+    },
+    {
+      "id": "ME-D01",
+      "universityIds": [
+        "ME-U01"
+      ],
+      "scope": "学内",
+      "kind": "学生向け留意事項",
+      "audience": "学生",
+      "title": "『生成系AI』（ChatGPT等）の利用に関する学修上の留意事項について【学生向け】",
+      "dateLabel": "2023年5月30日",
+      "documentDate": "2023-05-30",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "使ったら、参考文献と同じように、何をどう使ったかを必ず書く。サービスのURL、質問文、使った日を含める。書かずに使うと不正行為とみなし、懲戒の対象になることがある。",
+      "note": "理事と副学長2名の連名。",
+      "tags": [
+        "レポート",
+        "引用・出典明示",
+        "利用申告",
+        "プロンプト",
+        "不正行為"
+      ],
+      "sourceIds": [
+        "ME-D01-S1",
+        "ME-D01-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "ME-D02",
+      "universityIds": [
+        "ME-U03"
+      ],
+      "scope": "学内",
+      "kind": "全学の指針",
+      "audience": "学生",
+      "title": "生成AIの教学面の取扱いに関する指針 Ver.1.1",
+      "dateLabel": "2025年8月26日",
+      "documentDate": "2025-08-26",
+      "year": 2025,
+      "academicYear": 2025,
+      "summary": "出力をそのまま学修の成果として出すと、不正行為になる。出典を「ChatGPT」と書いても認めない。一方で、新しい技術は積極的に使いこなすよう勧める。",
+      "note": "学長名の指針。2026年度の履修要項にも載っている。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "不正行為",
+        "引用・出典明示",
+        "学習支援"
+      ],
+      "sourceIds": [
+        "ME-D02-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "ME-D03",
+      "universityIds": [
+        "ME-U06"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "生成AI利用ガイドライン【学生向け】第2版",
+      "dateLabel": "2026年6月24日制定",
+      "documentDate": "2026-06-24",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "担当教員の指示を何より優先する。自分で確かめられる範囲で使い、責任は自分が負う。課題を丸ごと任せることや、コピーして貼ることは不正行為になる。「ChatGPTによれば」という引用は適切でない。どこでどう使ったかを明記し、授業資料は入力しない。",
+      "note": "書き方の例が載っている。",
+      "tags": [
+        "レポート",
+        "教員の指示",
+        "丸写し",
+        "不正行為",
+        "引用・出典明示",
+        "利用申告",
+        "著作権"
+      ],
+      "sourceIds": [
+        "ME-D03-S1",
+        "ME-D03-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "ME-D04",
+      "universityIds": [
+        "ME-U07"
+      ],
+      "scope": "学内",
+      "kind": "全学の基本的な考え方",
+      "audience": "学生",
+      "title": "本学学生教育におけるAI利用に関する基本的な考え方",
+      "dateLabel": "2026年3月",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2025,
+      "summary": "一律には禁止しない。目的をはっきりさせ、注意深く使う。知的な訓練の機会を奪うおそれがあることに気をつける。",
+      "note": "学長名の文書。",
+      "tags": [
+        "授業",
+        "学習支援",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "ME-D04-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D01",
+      "universityIds": [
+        "SG-U01"
+      ],
+      "scope": "学内",
+      "kind": "全学の基本的な考え方",
+      "audience": "教職員",
+      "title": "滋賀大学における生成AIの利活用に対する基本的な考え方",
+      "dateLabel": "2023年7月14日制定、2024年4月26日改訂",
+      "documentDate": "2024-04-26",
+      "year": 2024,
+      "academicYear": 2024,
+      "summary": "一律には禁止せず、大胆な活用を期待する。授業の特性に応じて制限してよい。課題で使ったら明記するよう学生に指示し、課題の作り方も工夫する。機密情報は、保護された環境を除いて入力しない。",
+      "note": "学長名の文書。業務では補助として使う。",
+      "tags": [
+        "授業",
+        "レポート",
+        "利用申告",
+        "評価",
+        "業務",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "SG-D01-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D02",
+      "universityIds": [
+        "SG-U01"
+      ],
+      "scope": "学内",
+      "kind": "学生向け留意事項",
+      "audience": "学生",
+      "title": "学生の生成AI利活用について",
+      "dateLabel": "2023年7月14日",
+      "documentDate": "2023-07-14",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "活用を勧める。授業では教員の指示に従う。書き写しが確認されると、盗用や不正行為と判断することがある。",
+      "note": "学長名の文書。",
+      "tags": [
+        "授業",
+        "教員の指示",
+        "丸写し",
+        "不正行為"
+      ],
+      "sourceIds": [
+        "SG-D02-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D03",
+      "universityIds": [
+        "SG-U02"
+      ],
+      "scope": "学内",
+      "kind": "全学の方針",
+      "audience": "学生・教職員",
+      "title": "滋賀医科大学における生成AIの利活用と向き合い方",
+      "dateLabel": "2026年11月18日",
+      "documentDate": "2026-11-18",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "患者の情報を診療のために入力することや、診断の提案を得ることなどを、禁止の例に挙げる。学内の全構成員が対象になる。",
+      "note": "理事と副理事の文書。2023年と2025年の2つの文書をまとめたもの。",
+      "tags": [
+        "業務",
+        "個人情報",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "SG-D03-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D04",
+      "universityIds": [
+        "SG-U02"
+      ],
+      "scope": "学内",
+      "kind": "学生向け通知",
+      "audience": "学生",
+      "title": "生成AIの適切な利活用と情報管理について",
+      "dateLabel": "2026年11月18日",
+      "documentDate": "2026-11-18",
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "代筆させることや、一部だけ変えて提出することは禁止する。大学のアカウントで使うGeminiとCopilotを勧める。匿名にした情報も、安易に入力しない。講義資料、録音、試験問題を無断で入力することも禁止する。",
+      "note": "反省文なども対象に含む。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "全文生成",
+        "個人情報",
+        "著作権"
+      ],
+      "sourceIds": [
+        "SG-D04-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D05",
+      "universityIds": [
+        "SG-U02"
+      ],
+      "scope": "学内",
+      "kind": "試験の規定",
+      "audience": "学生",
+      "title": "試験・成績評価の取扱い（生成AIの生成物の提出）",
+      "dateLabel": "2026年12月に確認",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "生成AIの生成物をそのまま提出することを、不正行為として明記する。",
+      "note": "",
+      "tags": [
+        "試験",
+        "不正行為",
+        "丸写し",
+        "評価"
+      ],
+      "sourceIds": [
+        "SG-D05-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D06",
+      "universityIds": [
+        "SG-U03"
+      ],
+      "scope": "学内",
+      "kind": "学生向けガイドライン",
+      "audience": "学生",
+      "title": "滋賀県立大学 生成AI利用ガイドライン（学生向け）",
+      "dateLabel": "2026年3月17日決定",
+      "documentDate": "2026-03-17",
+      "year": 2026,
+      "academicYear": 2025,
+      "summary": "出力をそのまま使ってはいけない。使ったら、AIの名前、使った日、目的、箇所を明記する。授業の指示に従う。",
+      "note": "内部質保証推進委員会が決め、4月3日に公開した。",
+      "tags": [
+        "レポート",
+        "丸写し",
+        "利用申告",
+        "教員の指示"
+      ],
+      "sourceIds": [
+        "SG-D06-S1",
+        "SG-D06-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D07",
+      "universityIds": [
+        "SG-U03"
+      ],
+      "scope": "学内",
+      "kind": "教員向けガイドライン",
+      "audience": "教員",
+      "title": "滋賀県立大学 生成AI利用ガイドライン（教員向け）",
+      "dateLabel": "2026年3月17日決定",
+      "documentDate": "2026-03-17",
+      "year": 2026,
+      "academicYear": 2025,
+      "summary": "初回の授業で、使ってよいか、使える場面、書き方を学生に示す。口述試験を取り入れるなど、評価の方法を工夫する。",
+      "note": "",
+      "tags": [
+        "授業",
+        "評価",
+        "口頭試問",
+        "利用申告"
+      ],
+      "sourceIds": [
+        "SG-D07-S1",
+        "SG-D07-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D08",
+      "universityIds": [
+        "SG-U04"
+      ],
+      "scope": "学内",
+      "kind": "全学の基本方針",
+      "audience": "学生・教職員",
+      "title": "教学面での生成AI取扱い基本方針",
+      "dateLabel": "2025年3月1日",
+      "documentDate": "2025-03-01",
+      "year": 2025,
+      "academicYear": 2024,
+      "summary": "教職員が、授業の到達目標をもとに、使うことを認めるか禁止するかを決める。危険性や倫理の課題を理解したうえで使う。",
+      "note": "学長名の方針。",
+      "tags": [
+        "授業",
+        "教員の指示",
+        "情報検証"
+      ],
+      "sourceIds": [
+        "SG-D08-S1",
+        "SG-D08-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D09",
+      "universityIds": [
+        "SG-U06"
+      ],
+      "scope": "学内",
+      "kind": "学長の方針",
+      "audience": "学生",
+      "title": "ChatGPT等の生成AIの利用に関する本学の方針",
+      "dateLabel": "2023年5月15日",
+      "documentDate": "2023-05-15",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "レポートなどに使うことを制限せず、奨励する。教員の指示があれば従う。すべての責任は提出した人が負う。自分で考えて書くことも大切にする。定期試験は、インターネットを制限して行う。",
+      "note": "大学が2023年7月14日に出した発表で確認した。",
+      "tags": [
+        "レポート",
+        "教員の指示",
+        "試験",
+        "学習支援"
+      ],
+      "sourceIds": [
+        "SG-D09-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "一部"
+    },
+    {
+      "id": "SG-D10",
+      "universityIds": [
+        "SG-U08"
+      ],
+      "scope": "学内",
+      "kind": "学長と学部長の通知",
+      "audience": "学生・教職員",
+      "title": "チャットGPT等における生成AI（人工知能）の利用について",
+      "dateLabel": "2023年7月20日",
+      "documentDate": "2023-07-20",
+      "year": 2023,
+      "academicYear": 2023,
+      "summary": "AIだけで作ったレポートや課題は、評価の対象にしない。不正行為とみなすこともある。",
+      "note": "学長と学部長の連名。",
+      "tags": [
+        "レポート",
+        "全文生成",
+        "評価",
+        "不正行為"
+      ],
+      "sourceIds": [
+        "SG-D10-S1",
+        "SG-D10-S2"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
+    },
+    {
+      "id": "SG-D11",
+      "universityIds": [
+        "SG-U08"
+      ],
+      "scope": "学内",
+      "kind": "履修の手引の規定",
+      "audience": "学生",
+      "title": "生成AIの利用について（学部 履修の手引き2026）",
+      "dateLabel": "2026年度",
+      "documentDate": null,
+      "year": 2026,
+      "academicYear": 2026,
+      "summary": "担当教員が認める場合を除き、AIの文章をそのまま自分の文章として提出すると不正行為になる。内容を確かめ、直して使う。機密、個人情報、未発表の情報は原則として入力しない。",
+      "note": "16頁と49頁に掲載。",
+      "tags": [
+        "レポート",
+        "教員の指示",
+        "丸写し",
+        "不正行為",
+        "情報検証",
+        "個人情報"
+      ],
+      "sourceIds": [
+        "SG-D11-S1"
+      ],
+      "checkedOn": "2026-12-25",
+      "batch": "14",
+      "readScope": "全文"
     }
   ],
   "sources": [
@@ -34304,6 +34992,132 @@
       "role": "本文掲載先",
       "url": "https://wwwecono.meijo-u.ac.jp/top_news/20251009/ai.pdf",
       "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "ME-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://www.mie-u.ac.jp/students/20230530AIryuuijikou.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "ME-D01-S2",
+      "role": "関連情報",
+      "url": "https://www.mie-u.ac.jp/students/rules/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "ME-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://www.kogakkan-u.ac.jp/about/pdf/AI_guidelines.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "ME-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.yokkaichi-u.ac.jp/yokkaichi-info/wp-content/uploads/2026/07/GenerativeAI_guidelines_v2.0_2026.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "ME-D03-S2",
+      "role": "関連情報",
+      "url": "https://www.yokkaichi-u.ac.jp/guidance/data.php",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "ME-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://www.y-nm.ac.jp/main/wp-content/themes/y-nm/assets/pdf/campuslife/ai.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D01-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shiga-u.ac.jp/information/cooperation-plannin/generative_ai/ai_basic-concept/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D02-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shiga-u.ac.jp/life/courses/ai_utilization_students/",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D03-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shiga-med.ac.jp/introduction/ai",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D04-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shiga-med.ac.jp/education-and-support/education/chatgpt",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D05-S1",
+      "role": "本文掲載先",
+      "url": "https://www.shiga-med.ac.jp/education-and-support/education/examinations",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D06-S1",
+      "role": "本文掲載先",
+      "url": "https://www.usp.ac.jp/info2/items/AIguideline_students_3.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D06-S2",
+      "role": "関連情報",
+      "url": "https://www.usp.ac.jp/info2/ai.html",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D07-S1",
+      "role": "本文掲載先",
+      "url": "https://www.usp.ac.jp/info2/items/AIguideline_faculties_1.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D07-S2",
+      "role": "関連情報",
+      "url": "https://www.usp.ac.jp/gakubu/edu/items/AIguideline.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D08-S1",
+      "role": "本文掲載先",
+      "url": "https://www.seian.ac.jp/wp/wp-content/uploads/2025/02/45ba2c3e197677eb4b7007c2d4441b31.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D08-S2",
+      "role": "関連情報",
+      "url": "https://www.seian.ac.jp/news/univ/44932.php",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D09-S1",
+      "role": "本文掲載先",
+      "url": "https://www.u-presscenter.jp/article/25719",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D10-S1",
+      "role": "本文掲載先",
+      "url": "https://biwako-seikei.jp/target/students/pdf/generative_ai.pdf",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D10-S2",
+      "role": "関連情報",
+      "url": "https://biwako-seikei.jp/news/1279",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "id": "SG-D11-S1",
+      "role": "本文掲載先",
+      "url": "https://biwako-seikei.jp/department/curriculum/pdf/guide_2026_gakubu.pdf",
+      "checkedOn": "2026-12-25"
     }
   ],
   "unverifiedDocuments": [
@@ -35663,6 +36477,27 @@
       "versionLabel": "2023年9月18日",
       "url": "https://office.nanzan-u.ac.jp/KYOUMU/news/index_2.html",
       "note": "「生成AIの利活用と留意点について」。今の版の文中に出てくるだけで、本文は確かめていない。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "ME-D02",
+      "versionLabel": "Ver.1（2024年度の履修要項）",
+      "url": "https://sp.kogakkan-u.ac.jp/files/upload/66039ae2bae922.42963625.pdf",
+      "note": "Ver.1.1に改める前の指針。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "SG-D03",
+      "versionLabel": "2023年7月、2025年9月",
+      "url": "https://www.shiga-med.ac.jp/introduction/ai",
+      "note": "「本学の教育現場における生成AIへの向き合い方」と「本学アカウントによる生成AIの利用に際して」。今の版にまとめられ、本文は今は読めない。",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "documentId": "SG-D06",
+      "versionLabel": "2023年5月11日",
+      "url": "https://www.usp.ac.jp/info2/chatgptai.html",
+      "note": "副学長名の文書。今も公開されている。",
       "checkedOn": "2026-12-25"
     }
   ],
