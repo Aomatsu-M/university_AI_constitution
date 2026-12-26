@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""data/master.json と data/direction.csv から、サイト用の site/data.json を作る。
+"""大学マスター、旧分類と大学別の短文記録 から、サイト用の site/data.json を作る。
 
 方向（1校に1つ）は direction.csv に人手で記録したものを使う。
 特徴（複数）は、学内向けの文書のタグと要点・補足の文から、下の規則で付ける。
@@ -51,6 +51,20 @@ def doc(x):
          'l':[{'r':src[i]['role'],'u':src[i]['url']} for i in x['sourceIds']]}
     if prev[x['id']]: o['p'] = prev[x['id']]
     return o
+# 短文は大学単位の記録。配列の位置を変えず、個々の文書とは結び付けない。
+reviews = {}
+for path in sorted((ROOT/'data/review').glob('*.json')):
+    for record in json.loads(path.read_text(encoding='utf-8')):
+        uid = record['id']
+        if uid in reviews:
+            raise ValueError(f'短文記録の大学ID重複 {uid}')
+        reviews[uid] = record
+
+ids = {u['id'] for u in M['universities']}
+expected = {u['id'] for u in M['universities'] if u['status'] in ('学内', '学内・入試', '法人共通')}
+if len(ids) != len(M['universities']) or expected != reviews.keys():
+    raise ValueError(f'大学IDの重複または短文の結合漏れ {expected ^ reviews.keys()}')
+
 out = []
 for u in M['universities']:
     ds = sorted(by[u['id']], key=lambda x: str(x['documentDate'] or x['year'] or ''), reverse=True)
@@ -62,9 +76,19 @@ for u in M['universities']:
          'dir':DIR[r['方向']] if r else '', 'b':r['根拠の文書ID'] if r else '',
          'f':(feats(u['id'],own) if own else []) + (['entry'] if any(x['scope']=='入試' for x in ds) else []),
          'docs':[doc(x) for x in ds], 'leads':leads[u['id']]}
+    review = reviews.get(u['id'])
+    if review and (review['name'] != u['name'] or not review['points']
+                   or not set(review['docs']) <= {x['id'] for x in own}):
+        raise ValueError(f"短文記録の大学名・短文・文書IDを確認 {u['id']}")
+    o.update(status=u['status'], points=review['points'] if review else [],
+             read=review['read'] if review else '', reviewDocs=review['docs'] if review else [])
     ys = [x['year'] for x in own if x['year']]
     o['y'] = max(ys) if ys else None
     out.append(o)
+counts = (len(out), sum(bool(o['points']) for o in out), sum(len(o['points']) for o in out))
+if counts != (793, 483, 3032):
+    raise ValueError(f'対象校・短文のある大学・短文件数が想定と異なります {counts}')
+print('対象校・短文のある大学・短文件数', counts)
 (ROOT/'site/data.json').write_text('[\n'+',\n'.join(json.dumps(o,ensure_ascii=False,separators=(',',':')) for o in out)+'\n]\n',encoding='utf-8')
 print(len(out),'校', collections.Counter(o['dir'] for o in out))
 print(collections.Counter(f for o in out for f in o['f']).most_common())
