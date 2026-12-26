@@ -22,7 +22,7 @@
 
 ## B3　まず自分で考え、AIと比べる
 
-[園田学園大学](https://www.sonoda-u.ac.jp/campuslife/ai-guidelines)　活用方法（2）
+[園田学園大学](https://www.sonoda-u.ac.jp/campuslife/ai-guidelines)　「３．教育研究活動での活用」（２）
 
 先に本人が考え、それからAIの案と比較して判断する。
 
