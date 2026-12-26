@@ -48,6 +48,46 @@ def build():
 
     if any('第1軸' not in school['drafts'] for school in schools.values()):
         raise ValueError('第1軸の検討記録が不足しています')
+    # 既存20候補に当てはめなかった場合も、その理由と参照文を別に保存する。
+    notes = {}
+    with (ROOT/'docs/phase4-unassigned.tsv').open(encoding='utf-8') as stream:
+        for uid, num, focus, reason in list(csv.reader(stream, delimiter='\t'))[1:]:
+            if uid in notes or int(num) not in schools[uid]['points'] or not focus or not reason:
+                raise ValueError((uid, num, focus))
+            notes[uid] = dict(num=int(num), focus=focus, reason=reason)
+    if notes.keys() != {uid for uid, s in schools.items() if len(s['drafts']) == 1}:
+        raise ValueError('第2軸の候補別記録と確認メモの重複・欠落')
+    options = {}
+    with (ROOT/'docs/phase4-options.tsv').open(encoding='utf-8') as stream:
+        for code, title, other, note in list(csv.reader(stream, delimiter='\t'))[1:]:
+            if code in options or code == other or other not in IDEAS or not title or not note:
+                raise ValueError(code)
+            options[code] = dict(title=title, other=other, note=note)
+    if list(options) != list(IDEAS):
+        raise ValueError('見直し案の候補記号を確認')
+    evidence = io.StringIO()
+    summary = csv.writer(evidence, lineterminator='\n')
+    summary.writerow(['大学ID','大学名','読解範囲','候補','現行案','状態','着目点・保留理由の区分','検討理由','短文番号','整理した短文','ローカル詳細'])
+    titles = descriptions()
+    for uid, school in schools.items():
+        for code in list(IDEAS) + ['']:
+            if code and code in school['drafts']:
+                d = school['drafts'][code]
+                fields = [code,titles[code]['title'],d['state'],d['issue'],d['reason']]
+                refs = sorted(d['refs'])
+            elif not code and uid in notes:
+                m = notes[uid]
+                fields = ['', '', '候補への適用を見送り', m['focus'], m['reason']]
+                refs = [m['num']]
+            else:
+                continue
+            summary.writerow([uid,school['name'],school['read'],*fields,' '.join(map(str,refs)),
+                              '\n'.join(f'短文{n}　{school["points"][n]}' for n in refs),
+                              f'http://127.0.0.1:8000/#u-{uid.lower()}/p{refs[0]}'])
+    records = list(csv.reader(io.StringIO(evidence.getvalue())))[1:]
+    if len(records) != len(notes)+sum(len(s['drafts'])-1 for s in schools.values()) or {r[0] for r in records} != schools.keys():
+        raise ValueError('第2軸の参照表の件数不一致')
+    print('第2軸',len(schools),'校',len(records),'行、うち確認メモ',len(notes),'校')
     output = io.StringIO()
     writer = csv.writer(output, lineterminator='\n')
     writer.writerow(['大学ID','大学名','読解範囲'] +
@@ -71,8 +111,10 @@ def build():
     for t in TOPICS:
         print(t, dict(Counter(d[t]['state'] if t in d else '未判定' for d in drafts.values())))
     return {ROOT/'docs/phase4-schools.csv': output.getvalue().encode('utf-8-sig'),
+            ROOT/'docs/phase4-ideas.csv': evidence.getvalue().encode('utf-8-sig'),
+            ROOT/'site/ideas.json': (json.dumps(dict(notes=notes, options=options), ensure_ascii=False, indent=1)+'\n').encode(),
             ROOT/'site/review.json': payload.encode(),
-            ROOT/'site/topics.json': (json.dumps(descriptions(), ensure_ascii=False, indent=1)+'\n').encode()}
+            ROOT/'site/topics.json': (json.dumps(titles, ensure_ascii=False, indent=1)+'\n').encode()}
 
 
 if __name__ == '__main__':

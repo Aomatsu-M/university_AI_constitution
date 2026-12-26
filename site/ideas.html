@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>教育思想の候補を見直す｜大学の生成AI利用方針</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1320px;padding:18px clamp(12px,3vw,38px);font:15px/1.65 system-ui,sans-serif;color:#202941}
+a{color:#353bb2;text-underline-offset:3px}
+h1{font-size:21px;margin:10px 0 2px}
+small{font-size:13px;color:#566177;display:block}
+h2,p{margin:0 0 5px;font-size:15px}
+button,select{font:inherit;font-size:14px;max-width:100%;padding:7px;border:1px solid #bbc4d6;border-radius:5px;background:white;color:inherit;cursor:pointer}
+button:hover{border-color:#353bb2}
+[aria-pressed=true]{background:#3938aa;color:white;border-color:transparent}
+nav,#bars{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+#bars [aria-pressed=true]{background:#006a62}
+.pair,article{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+.pair{padding:12px;background:#eef1fa;margin-bottom:10px}
+.pair>*,article>*{min-width:0}
+select{width:100%;margin-bottom:6px;font-weight:bold;color:#353bb2}
+#focus{width:auto}
+b{color:#006a62}
+strong{background:#ffea9c;padding:2px 7px;font-size:14px;vertical-align:middle}
+article{border-top:1px solid #cdd4e1;grid-template-columns:18% 30% 1fr;padding:12px 6px;overflow-wrap:anywhere}
+article:nth-child(odd){background:#f6f8fc}
+#count{margin:12px 0 5px;font-weight:bold}
+@media(max-width:760px){article,.pair{grid-template-columns:1fr;gap:6px}select{font-size:16px}article{padding:10px 3px}}
+</style>
+<a href="./review.html">← ラベル案の集計へ</a>　<a href="./">大学検索へ</a>
+<h1>大学の教育思想を読み比べる <strong>検討中</strong></h1>
+<small id="summary">読み込み中…</small>
+<nav aria-label="表示の切り替え">
+<button id="compare">20候補の名称・統合・分割</button>
+<button id="notes">適用を見送った理由</button>
+</nav>
+<section id="pair">
+<div class="pair">
+<div><label>① 現行案<select id="left"></select></label><div id="leftNote"></div></div>
+<div><label>② 比較する現行案<select id="right"></select></label><div id="rightNote"></div></div>
+</div>
+<small>①を変えると関連する②を選びます。②は自由に変更できます。統合後の校数は、どちらかに適用候補がある大学を重複なく数えた試算です。「①のみ」「②のみ」は他方に適用候補の記録がないことを示します。</small>
+<div id="bars"></div>
+<p id="split"></p>
+</section>
+<section id="memo" hidden>
+<label>着目点 <select id="focus"></select></label>
+<small>20候補への適用案を置かなかった大学の確認メモです。着目点は再検討用の見出しで、大学のラベルではありません。原文未確認の大学は登録済みの要点に限ります。</small>
+</section>
+<div role="status" id="count"></div>
+<small>短文は調査時に整理した要点です。大学名・短文番号から別タブで大学詳細と大学単位の参考資料を確認できます。</small>
+<main></main>
+<script type="module" src="./ideas.js"></script>
+</html>

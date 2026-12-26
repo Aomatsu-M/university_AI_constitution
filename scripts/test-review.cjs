@@ -74,9 +74,9 @@ async function checkReview(p,width){
  await p.fill('#q','該当なしxxxxx');
  await count(0);
  await p.click('button[type=reset]');
- await count(10);
+ await count(Object.values(drafts).filter(r=>r.B2).length);
  await p.click('button[value=未判定]');
- await count(473);
+ await count(Object.values(drafts).filter(r=>!r.B2).length);
  await p.click('button[value=全校]');
  await count(483);
  await fit();
@@ -128,7 +128,8 @@ async function checkAnalysis(p){
  assert(!new URL(p.url()).searchParams.has('pool'));
  await p.goto(url+'?preview=1&code=B2&decision=適用候補');
  await p.waitForSelector('#list .draft');
- assert.equal(await p.locator('#list article').count(),9);
+ await p.click('#more');
+ assert.equal(await p.locator('#list article').count(),Object.values(drafts).filter(r=>r.B2?.state==='適用候補').length);
  await fit();
  await p.fill('#q','試行錯誤');
  await p.click('#list .add');
@@ -148,6 +149,50 @@ async function checkAnalysis(p){
  await p.waitForSelector('#v-uni .selected');
 }
 
+async function checkIdeas(p){
+ const {notes,options}=require('../site/ideas.json');
+ await p.goto(url+'review.html');
+ await p.click('a[href="./ideas.html"]');
+ await p.waitForSelector('#bars button');
+ const fit=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ const rows=p.locator('article');
+ const count=async n=>assert.equal(await rows.count(),n);
+ for(const [code,{other}] of Object.entries(options)){
+   if(await p.inputValue('#left')!==code)await p.selectOption('#left',code);
+   assert.equal(await p.inputValue('#right'),other);
+   const match=c=>Object.keys(drafts).filter(uid=>drafts[uid][c]?.state==='適用候補');
+   const a=match(code),b=match(other);
+   await count(new Set([...a,...b]).size);
+   await fit();
+   await p.click('#bars button[value=both]');
+   await count(a.filter(uid=>b.includes(uid)).length);
+ }
+ await p.selectOption('#left','B2');
+ await p.click('#bars button[value=trial]');
+ await count(6);
+ await p.reload();
+ await p.waitForSelector('article');
+ await count(6);
+ await p.click('#bars button[value=process]');
+ await count(32);
+ await p.selectOption('#right','B5');
+ await p.click('#bars button[value=left]');
+ await fit();
+ await p.click('#notes');
+ await count(Object.keys(notes).length);
+ await fit();
+ const actual=await p.locator('article p a').evaluateAll(as=>as.map(a=>[a.hash,a.parentElement.textContent.slice(a.textContent.length+1)]));
+ const expected=data.filter(u=>notes[u.id]).map(u=>{
+   const n=notes[u.id].num;
+   return ['#u-'+u.id.toLowerCase()+'/p'+n,u.points[n-1].text];
+ });
+ assert.deepEqual(actual,expected);
+ await p.selectOption('#focus','原文未確認');
+ await count(13);
+ await p.click('#compare');
+ await fit();
+}
+
 (async()=>{
  for(const engine of [chromium,webkit]){
    const browser=await engine.launch(engine===chromium?{channel:'chrome'}:{});
@@ -160,6 +205,7 @@ async function checkAnalysis(p){
        if(width===1440)await checkDetails(p);
        await checkReview(p,width);
        await checkAnalysis(p);
+       await checkIdeas(p);
        assert.deepEqual(errors,[]);
        console.log(engine.name(),width,'集計・絞り込み・根拠 OK');
        await p.close();
