@@ -115,10 +115,7 @@ def attach_notes(rows):
     print('個別メモ', len(notes), '短文', len({r.split('.')[0] for r in notes}), '校')
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--write', action='store_true', help='索引を生成する')
-    args = parser.parse_args()
+def checked_rows():
     rows = list(index_rows())
     ids = {r[0] for r in rows}
     if (len(ids), len(rows), len(IDEAS)) != (483, 3032, 20):
@@ -127,6 +124,15 @@ def main():
     source = json.dumps([[r[0], r[2], r[4]] for r in rows], ensure_ascii=False)
     if hashlib.sha256(source.encode()).hexdigest() != 'e4cae3c062334b73158ff013502c1c4c8f7d0619c7f443c77ea81d2b037ea8ae':
         raise ValueError('短文が通読時と異なります。参照番号とメモを再確認してください')
+    return rows
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--write', action='store_true', help='索引を生成する')
+    args = parser.parse_args()
+    rows = checked_rows()
+    ids = {r[0] for r in rows}
     attach_notes(rows)
     buf = io.StringIO()
     writer = csv.writer(buf, lineterminator='\n')
