@@ -36,7 +36,7 @@ async function checkReview(p,width){
  await fit();
  if(width<1081)await p.click('summary');
  await fit();
- const table=await p.locator('tbody tr').evaluateAll(rows=>rows.map(r=>[r.querySelector('button').value,...[...r.cells].slice(1).map(c=>+c.textContent)]));
+ const table=await p.locator('details:first-child tbody tr').evaluateAll(rows=>rows.map(r=>[r.querySelector('button').value,...[...r.cells].slice(1).map(c=>+c.textContent)]));
  assert.equal(table.length,21);
  for(const [code,...nums] of table){
    const records=Object.values(drafts).map(d=>d[code]).filter(Boolean);
@@ -54,7 +54,7 @@ async function checkReview(p,width){
      await count(records.filter(d=>d.state===state).length);
    }
  }
- await p.click('tbody button[value="B2"]');
+ await p.click('details:first-child tbody button[value="B2"]');
  await p.selectOption('#also','B3');
  await p.click('#filters button[value="適用候補"]');
  await count(2);
@@ -74,9 +74,9 @@ async function checkReview(p,width){
  await p.fill('#q','該当なしxxxxx');
  await count(0);
  await p.click('button[type=reset]');
- await count(5);
+ await count(10);
  await p.click('button[value=未判定]');
- await count(478);
+ await count(473);
  await p.click('button[value=全校]');
  await count(483);
  await fit();
@@ -85,6 +85,67 @@ async function checkReview(p,width){
  assert.equal(await p.locator('article strong').count(),19);
  await p.fill('#q','os-u06');
  await count(1);
+}
+
+async function checkAnalysis(p){
+ await p.goto(url+'#trend');
+ await p.waitForSelector('#survey meter');
+ for(const key of ['s','g','p']){
+   await p.selectOption('#breakdown',key);
+   const rows=await p.locator('#survey tbody tr').evaluateAll(rs=>rs.map(r=>[...r.cells].slice(3).map(c=>+c.textContent)));
+   assert.deepEqual(rows.pop(),[483,310,793]);
+   assert.deepEqual(rows.reduce((a,r)=>a.map((v,i)=>v+r[i]),[0,0,0]),[483,310,793]);
+   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ }
+ await p.goto(url+'review.html?topic=B2&chart=1');
+ await p.waitForSelector('#matrix button');
+ const fit=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ for(const key of ['g','p','first','s']){
+   await p.selectOption('#by',key);
+   const table=await p.locator('#matrix tbody tr').evaluateAll(rows=>rows.map(r=>[...r.cells].map(c=>c.textContent)));
+   assert.equal(table.pop()[2],'483');
+   assert.equal(table.reduce((sum,row)=>sum+Number(row[2]),0),483);
+   for(const [name,,total,yes,hold,unknown] of table){
+     const schools=data.filter(u=>u.points.length&&(key==='first'?drafts[u.id]['第1軸'].state:u[key])===name);
+     assert.equal(schools.length,+total);
+     assert.equal(schools.filter(u=>drafts[u.id].B2?.state==='適用候補').length,+yes);
+     assert.equal(+total,+yes+ +hold+ +unknown);
+   }
+   await fit();
+ }
+ await p.click('#matrix button[aria-label^="私立 適用候補"]');
+ await p.reload();
+ await p.waitForSelector('article');
+ assert.equal(await p.locator('article').count(),data.filter(u=>u.s==='私立'&&drafts[u.id]?.B2?.state==='適用候補').length);
+ await p.selectOption('#topic','第1軸');
+ await p.click('#filters button[value="保留"]');
+ await p.selectOption('#issue','原文未確認');
+ assert.equal(await p.locator('article').count(),13);
+ await p.click('#preview');
+ await p.waitForSelector('#list .draft');
+ assert.equal(await p.locator('#list article').count(),13);
+ await p.click('#clear');
+ assert(!new URL(p.url()).searchParams.has('pool'));
+ await p.goto(url+'?preview=1&code=B2&decision=適用候補');
+ await p.waitForSelector('#list .draft');
+ assert.equal(await p.locator('#list article').count(),9);
+ await fit();
+ await p.fill('#q','試行錯誤');
+ await p.click('#list .add');
+ await p.click('nav a[href="#compare"]');
+ await p.waitForSelector('#cmp .rh');
+ assert.match(await p.locator('#cmp').innerText(),/試行錯誤を通して/);
+ await p.selectOption('#compareCode','第1軸');
+ assert.match(await p.locator('#cmp').innerText(),/指示がないとき/);
+ await fit();
+ await p.click('nav a[href="#start"]');
+ await p.click('#clear');
+ assert.equal(await p.locator('#cnt b').first().textContent(),'793');
+ await p.selectOption('#code','B3');
+ await p.selectOption('#decision','適用候補');
+ assert.equal(await p.locator('#list article').count(),3);
+ await p.click('#list .draft a');
+ await p.waitForSelector('#v-uni .selected');
 }
 
 (async()=>{
@@ -98,6 +159,7 @@ async function checkReview(p,width){
        p.on('pageerror',e=>errors.push(e.message));
        if(width===1440)await checkDetails(p);
        await checkReview(p,width);
+       await checkAnalysis(p);
        assert.deepEqual(errors,[]);
        console.log(engine.name(),width,'集計・絞り込み・根拠 OK');
        await p.close();

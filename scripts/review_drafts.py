@@ -37,34 +37,36 @@ def build():
     with (ROOT/'docs/phase4-decisions.tsv').open(encoding='utf-8') as stream:
         reader = csv.reader(stream, delimiter='\t')
         next(reader)
-        for uid, topic, state, numbers, reason in reader:
+        for uid, topic, state, numbers, reason, issue in reader:
             school = schools[uid]
             refs = [int(n) for n in numbers.split(',')]
-            if (topic in school['drafts'] or state not in TOPICS[topic] or not reason.strip()
+            if (not issue.strip() or (state == '保留') != (issue != '—') or topic in school['drafts'] or state not in TOPICS[topic] or not reason.strip()
                     or len(refs) != len(set(refs)) or not set(refs) <= school['points'].keys()
                     or (school['read'] == '要点のみ' and state != '保留')):
                 raise ValueError((uid, topic, state, refs))
-            school['drafts'][topic] = dict(state=state, refs=refs, reason=reason)
+            school['drafts'][topic] = dict(state=state, refs=refs, reason=reason, issue=issue)
 
+    if any('第1軸' not in school['drafts'] for school in schools.values()):
+        raise ValueError('第1軸の検討記録が不足しています')
     output = io.StringIO()
     writer = csv.writer(output, lineterminator='\n')
     writer.writerow(['大学ID','大学名','読解範囲'] +
-                    [f'{t} {field}' for t in TOPICS for field in ('適用案','短文番号','理由・留意点')])
+                    [f'{t} {field}' for t in TOPICS for field in ('適用案','短文番号','理由・留意点','保留の論点')])
     for uid, school in schools.items():
         line = [uid, school['name'], school['read']]
         for topic in TOPICS:
             draft = school['drafts'].get(topic)
             if draft:
-                line.extend([draft['state'], ' '.join(map(str, draft['refs'])), draft['reason']])
+                line.extend([draft['state'], ' '.join(map(str, draft['refs'])), draft['reason'], draft['issue']])
             else:
-                line.extend(['未判定', '', '個別案なし。非該当を意味しない'])
+                line.extend(['未判定', '', '個別案なし。非該当を意味しない', ''])
         writer.writerow(line)
     drafts = {uid: s['drafts'] for uid,s in schools.items()}
     payload = json.dumps(drafts, ensure_ascii=False, indent=1) + '\n'
     csv_rows = list(csv.reader(io.StringIO(output.getvalue())))[1:]
     if json.loads(payload) != drafts or [row[0] for row in csv_rows] != list(schools):
         raise ValueError('大学IDまたは適用案の変換不一致')
-    if sum(len(d) for d in drafts.values()) != sum(sum(row[i] != '未判定' for i in range(3, len(row), 3)) for row in csv_rows):
+    if sum(len(d) for d in drafts.values()) != sum(sum(row[i] != '未判定' for i in range(3, len(row), 4)) for row in csv_rows):
         raise ValueError('適用案の件数不一致')
     for t in TOPICS:
         print(t, dict(Counter(d[t]['state'] if t in d else '未判定' for d in drafts.values())))

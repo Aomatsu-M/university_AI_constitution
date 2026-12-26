@@ -42,12 +42,19 @@ nav a[aria-current]{border-color:var(--ink)}
 <select id="sector" aria-label="設置区分"><option value="">設置区分</option><option>国立</option><option>公立</option><option>私立</option></select>
 <select id="status" aria-label="調査状況"><option value="">調査状況</option></select>
 </div>
+<div id="preview" hidden>
+<b>検討用・未確定</b>
+<select id="code" aria-label="ラベル案"></select>
+<select id="decision" aria-label="検討状況"></select>
+<a href="./">通常表示に戻る</a>
+<p class="meta" id="condition"></p>
+</div>
 <div class="extras"><details id="advanced"><summary>詳細条件<span id="active"></span></summary>
 <label>学内文書の最新年 <select id="year"><option value="">すべて</option><option value="2026">2026年以降</option><option value="2025">2025年以降</option><option value="2024">2024年以降</option><option value="old">2023年まで</option></select></label>
 <h2>旧分類（暫定・いずれかに一致）</h2><div class="chips" id="bands"></div>
 <h2>文書の特徴（機械抽出・すべてに一致）</h2><div class="chips" id="feats"></div>
 </details>
-<p>短文は調査時に整理した要点です。原文の引用ではありません。空白で区切ると同じ名称・同じ短文内で検索します。</p></div>
+<a id="try" href="?preview=1">ラベル案で探す（検討用）</a><p>短文は調査時に整理した要点です。原文の引用ではありません。空白で区切ると同じ名称・同じ短文内で検索します。</p></div>
 </div></div>
 <div class="in">
 <div class="bar"><strong id="cnt" aria-live="polite">読み込み中…</strong><button class="txt" id="clear" hidden>条件を全解除</button>
@@ -69,7 +76,11 @@ nav a[aria-current]{border-color:var(--ink)}
 @media(max-width:600px){.sb{grid-template-columns:1fr}.sb>b small{display:inline;margin-left:8px}.hb{grid-template-columns:1fr;gap:2px}}
 </style>
 <section id="v-trend" class="in page" hidden>
-<h1 id="th">旧分類で見る方針の傾向（暫定）</h1>
+<h1>全国の調査状況</h1>
+<p class="cap">棒は調査対象に占める、大学としての方針を確認できた学校の割合です。未確認には入試のみ、授業限定、公開資料未発見などを含みます。</p>
+<label>集計単位 <select id="breakdown"><option value="s">設置区分</option><option value="g">地域</option><option value="p">都道府県</option></select></label>
+<div id="survey" role="region" aria-label="全国の調査状況" tabindex="0"></div>
+<a class="go" href="./review.html?chart=1">ラベル案のグラフ・クロス集計（未確定）</a><h1 id="th">旧分類で見る方針の傾向（暫定）</h1>
 <p class="cap">大学としての方針を確かめられた大学だけを数えています。割合は、その行の大学数を100%としたものです。</p>
 <div class="lg" id="lg"></div>
 <h2>最新の文書の年</h2><p class="cap">いちばん新しい学内向けの文書の年で分けました。日付を確かめられない大学は「不明」です。</p><div id="s-year"></div>
@@ -103,7 +114,7 @@ details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;f
 <label id="topic-label">論点 <select id="topic"></select></label>
 <a class="go" href="#start">一覧に戻る</a></div>
 <p class="meta" id="compare-note">短文は調査時に整理した要点です。短文がなくても、原資料に記載がある場合があります。参考資料は大学単位です。</p>
-<div id="cmp"></div></section>
+<label id="draftCompare" hidden>ラベル案で比較（未確定） <select id="compareCode"></select></label><div id="cmp"></div></section>
 
 <section id="v-about" class="in page" hidden>
 <h1>調査について</h1>
@@ -132,6 +143,7 @@ details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;f
 <noscript><p class="in">一覧の表示にはJavaScriptが必要です。</p></noscript>
 
 <script type="module">
+import {attachDrafts,accepts,statesFor,statusOf} from './drafts.js';
 import {normalize,queryWords,indexSchool,search} from './search.js';
 {
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -196,6 +208,16 @@ function highlight(text, words){
  }
  return chars.map((c,i)=>marked.has(i)?'<mark>'+E(c)+'</mark>':E(c)).join('').replaceAll('</mark><mark>','');
 }
+let topics=null,pool=null;
+function draftInfo(u,code){
+ const d=u.drafts?.[code];
+ if(!d)return statusOf(u,code);
+ const refs=[...d.refs].sort((a,b)=>a-b).map(n=>`<a href="#${u.h}/p${n}">短文${n}</a>`).join('・');
+ return `<b>${E(d.state)}</b>　${E(d.reason)}　${refs}`;
+}
+function options(code){
+ $('decision').replaceChildren(...statesFor(topics[code]).map(v=>new Option(v,v)));
+}
 function resultRow({u,name,hits},words){
  const alias=name && name.name!==u.n ? `<p class="meta">${E(name.role||'別名')}　${highlight(name.name,words)}</p>`:'';
  const note=readNote(u);
@@ -203,15 +225,23 @@ function resultRow({u,name,hits},words){
    : words.length ? '名称に一致' : u.points.length ? pointLink(u,0) : '―';
  return `<article class="u"><div class="school"><h3><a href="#${u.h}">${highlight(u.n,words)}</a></h3>${alias}</div>
  <span>${E(u.p)}</span><span>${E(u.s)}</span><span class="status ${u.points.length?'verified':u.status==='公開資料未発見'?'unknown':''}">${E(u.status)}</span>
- <div class="sample">${short}${note?`<small>${note}</small>`:''}</div>${addB(u)}</article>`;
+ <div class="sample">${S.code?'<p class="draft">'+draftInfo(u,S.code)+'</p>':''}${S.code&&!words.length?'':short}${note?`<small>${note}</small>`:''}</div>${addB(u)}</article>`;
 }
 function list(){
- const {rows,count,words}=search(U,S);
+ const {rows,count,words}=search(S.code?U.filter(u=>(!pool||pool.has(u.id))&&u.points.length&&accepts(u,S.code,S.decision)):U,S);
+ if(topics){
+   const url=new URL(location.href);
+   if(!pool)url.searchParams.delete('pool');
+   url.searchParams.set('code',S.code);
+   url.searchParams.set('decision',S.decision);
+   history.replaceState(null,'',url);
+   $('condition').textContent=S.code?(pool?'集計から引き継いだ'+pool.size+'校が対象。条件を全解除すると全校に戻ります。':'短文あり483校が対象。')+topics[S.code].rule:'論点を選ぶと短文がある483校から絞り込みます。';
+ }
  $('cnt').innerHTML=`<b>${rows.length}</b> 校${words.length?`<span>一致した短文 <b>${count.toLocaleString('ja-JP')}</b> 件</span>`:''}`;
- $('column').textContent=words.length?'一致した短文・名称':'短文の一例';
+ $('column').textContent=S.code?'適用案と根拠（未確定）':words.length?'一致した短文・名称':'短文の一例';
  const extra=S.dirs.length+S.fs.length+Number(!!S.year);
  $('active').textContent=extra?`（${extra}）`:'';
- $('clear').hidden=!(S.q||S.pref||S.sector||S.status||extra||S.scope!=='all');
+ $('clear').hidden=!(S.q||S.pref||S.sector||S.status||S.code||extra||S.scope!=='all');
  $('list').innerHTML=rows.length?cat(rows.slice(0,S.n).map(r=>resultRow(r,words)))
   :'<p class="empty">条件に合う大学がありません。検索語を短くするか、条件を全解除してください。</p>';
  $('more').hidden=rows.length<=S.n;
@@ -221,7 +251,23 @@ function draw(){list();ncmp()}
 function ncmp(){$('ncmp').textContent=S.cmp.length?`（${S.cmp.length}）`:''}
 
 function stack(id,rows){$(id).innerHTML=cat(rows.map(([l,us])=>{const n=us.length;return `<div class="sb"><b>${l}<small>${n}校</small></b><div class="st">${cat([...O].map(k=>{const c=us.filter(u=>u.dir===k).length,p=c/n*100;return c?`<span style="flex:${c} 1 0;background:${col(k)}" data-tip="${E(l)}：${D[k][0]} ${c}校（${Math.round(p)}%）" tabindex="0">${p>=7?Math.round(p)+'%':''}</span>`:''}))}</div></div>`}))}
+function survey(){
+ const by=$('breakdown').value;
+ const groups=new Map();
+ for(const u of U){
+   if(!groups.has(u[by]))groups.set(u[by],[]);
+   groups.get(u[by]).push(u);
+ }
+ groups.set('全国',U);
+ $('survey').innerHTML='<table><thead><tr><th>区分</th><th>確認できた割合</th><th>割合</th><th>確認済</th><th>未確認</th><th>対象</th></tr></thead><tbody>'+
+ cat([...groups].map(([key,schools])=>{
+   const n=schools.length,found=schools.filter(u=>u.points.length).length;
+   return `<tr><th scope="row">${E(key)}</th><td><meter min="0" max="${n}" value="${found}" aria-label="${E(key)}の確認校数"></meter></td><td>${(100*found/n).toFixed(1)}%</td><td>${found}</td><td>${n-found}</td><td>${n}</td></tr>`;
+ }))+'</tbody></table>';
+}
+$('breakdown').onchange=survey;
 function trend(){
+ survey();
  const K=U.filter(u=>u.dir),by=(f,ks)=>ks.map(([l,t])=>[l,K.filter(u=>t(f(u)))]).filter(r=>r[1].length);
  $('lg').innerHTML=cat([...O].map(k=>`<span><i class="sq" style="background:${col(k)}"></i>${D[k][0]}</span>`));
  stack('s-year',by(u=>u.y,[['2026年以降',y=>y>=2026],['2024〜2025年',y=>y===2024||y===2025],['2023年まで',y=>y&&y<=2023],['不明',y=>!y]]));
@@ -298,6 +344,7 @@ function cmp(){
  const fk=FK.filter(f=>us.some(u=>u.f.includes(f)));
  $('cmp').innerHTML=`<div class="cg" role="region" aria-label="大学別の比較表" style="--k:${k}" tabindex="0"><table><thead><tr>${cat(us.map(u=>`<th scope="col"><a href="#${u.h}">${E(u.n)}</a><p class="meta" style="font-weight:400">${E(u.p)}・${E(u.s)}</p><button class="txt" data-cmp="${E(u.id)}" style="font-weight:400;padding:0">外す</button></th>`))}</tr></thead><tbody>
  ${row('調査状況',u=>E(u.status)+' '+readNote(u))}
+ ${topics&&$('compareCode').value?row('検討中・未確定　'+E(topics[$('compareCode').value].title),u=>draftInfo(u,$('compareCode').value)):''}
  ${comparisonRows(us,row)}
  ${row('短文整理の参考資料（大学単位）',u=>references(u)||`<a href="#${u.h}">調査記録を確認</a>`)}
  ${row('旧分類（暫定）',dirL)}${row('要点',u=>base(u)?E(base(u).s):'―')}${row('補足',u=>base(u)?E(base(u).n)||'―':'―')}${row('旧分類の参考資料',u=>{const d=base(u);return d?`<a href="${web(d.l[0]?.u)}" target="_blank" rel="noopener">${E(d.t)}</a><br><span class="meta">${E(d.a)}向け・${E(dt(d.d))}</span>`:'―'})}
@@ -348,6 +395,8 @@ document.addEventListener('click',e=>{
  else if(b.id==='clear'){clear();draw();$('q').focus()}
 });
 function clear(){
+ pool=null;
+ if(topics){S.code=$('code').value='';S.decision='';$('decision').replaceChildren();$('decision').disabled=true;$('compareCode').value=''}
  topic='';
  Object.assign(S,{q:'',scope:'all',pref:'',sector:'',status:'',year:'',dirs:[],fs:[],n:30});
  sync();choices();
@@ -372,6 +421,39 @@ async function start(){
  catch{$('cnt').textContent='一覧を読み込めませんでした。ページを開き直してください。';return}
  U.forEach(u=>{M.set(u.id,u);u.h='u-'+u.id.toLowerCase();if(u.dir)tot[u.dir]++;const o=u.docs.filter(x=>x.sc==='学内');u.nd=o.map(x=>/^\d{4}/.exec(x.d)?x.d.replace(/[年月]/g,'-').slice(0,10):x.y?String(x.y):'').sort().pop()||'';
   u.index=indexSchool(u)});
+ const params=new URLSearchParams(location.search);
+ if(params.get('preview')==='1'){
+   try{
+     topics=await attachDrafts(U);
+     $('try').hidden=true;
+     $('preview').hidden=$('draftCompare').hidden=false;
+     for(const el of [$('code'),$('compareCode')]){
+       el.add(new Option('論点を選択',''));
+       for(const [key,t] of Object.entries(topics))el.add(new Option(key+'　'+t.title,key));
+     }
+     if(params.has('pool'))pool=new Set(params.get('pool').split(',').filter(id=>M.get(id)?.points.length));
+     const code=params.get('code')??'第1軸';
+     S.code=$('code').value=$('compareCode').value=Object.hasOwn(topics,code)?code:'';
+     $('decision').disabled=!S.code;
+     if(S.code){
+       options(S.code);
+       const value=params.get('decision');
+       S.decision=$('decision').value=statesFor(topics[S.code]).includes(value)?value:'記録あり';
+     }
+     $('code').onchange=()=>{
+       S.code=$('compareCode').value=$('code').value;
+       if(!S.code)pool=null;
+       $('decision').disabled=!S.code;
+       if(S.code)options(S.code);else $('decision').replaceChildren();
+       S.decision=$('decision').value;S.n=30;draw();
+     };
+     $('decision').onchange=()=>{S.decision=$('decision').value;S.n=30;draw()};
+     $('compareCode').onchange=cmp;
+   }catch{
+     topics=null;
+     $('try').textContent='検討用データを読み込めません。再試行';
+   }
+ }
  S.cmp=S.cmp.filter(i=>M.has(i));
  const g=new Map();U.forEach(u=>{g.has(u.g)||g.set(u.g,new Set());g.get(u.g).add(u.p)});
  $('pref').insertAdjacentHTML('beforeend',cat([...g].map(([r,p])=>`<optgroup label="${E(r)}">${p.size>1?`<option value="@${E(r)}">${E(r)}すべて</option>`:''}${cat([...p].map(x=>`<option>${E(x)}</option>`))}</optgroup>`)));

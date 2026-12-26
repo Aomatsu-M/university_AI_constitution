@@ -140,3 +140,21 @@ main .page h1{font-size:23px}
 #cmp .cg table{min-width:calc(var(--k)*min(68vw,250px))}
 #cmp .cg{scrollbar-gutter:stable}
 #cmp .cg .rh span{display:inline-block;max-width:75vw}
+#preview{margin:10px 0;padding:9px 12px;background:var(--bg);border-left:4px solid #e49b24}
+#preview select,#compareCode{max-width:100%;margin:4px 0;text-overflow:ellipsis}
+#preview b,.draft b{color:var(--accent)}
+.draft{font-size:14px;margin:0 0 3px}
+#draftCompare{display:block;margin:8px 0}
+#draftCompare[hidden],#try[hidden]{display:none}
+@media(max-width:370px){
+ .top nav{gap:0}
+ .top nav a{padding-inline:0;font-size:12px;flex:none}
+}
+#survey{max-height:370px;overflow:auto;margin:10px 0 18px}
+#survey table{width:100%;font-variant-numeric:tabular-nums;font-size:14px;border-collapse:collapse}
+#survey th,#survey td{text-align:right;padding:5px;border-bottom:1px solid var(--line);white-space:nowrap}
+#survey th:first-child{text-align:left}
+#survey thead th{position:sticky;top:0;background:var(--wash);z-index:1}
+#survey td:nth-child(2){width:45%;min-width:115px}
+#survey meter{width:100%;height:20px;display:block}
+#survey tr:last-child{background:var(--wash);font-weight:bold}
