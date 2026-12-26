@@ -99,7 +99,11 @@ details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;f
 .ls{padding-left:1.3em;max-width:46em}.ls li{margin:8px 0}
 @media(max-width:600px){.def{grid-template-columns:1fr}}
 </style>
-<section id="v-compare" class="in page" hidden><h1>並べてくらべる</h1><div id="cmp"></div></section>
+<section id="v-compare" class="in page" hidden><div class="compare-bar"><h1>並べてくらべる</h1>
+<label id="topic-label">論点 <select id="topic"></select></label>
+<a class="go" href="#start">一覧に戻る</a></div>
+<p class="meta" id="compare-note">短文は調査時に整理した要点です。短文がなくても、原資料に記載がある場合があります。参考資料は大学単位です。</p>
+<div id="cmp"></div></section>
 
 <section id="v-about" class="in page" hidden>
 <h1>調査について</h1>
@@ -194,8 +198,8 @@ function highlight(text, words){
 function resultRow({u,name,hits},words){
  const alias=name && name.name!==u.n ? `<p class="meta">${E(name.role||'別名')}　${highlight(name.name,words)}</p>`:'';
  const note=readNote(u);
- const short=hits.length ? cat(hits.map(i=>`<p class="hit">${highlight(u.points[i].text,words)}</p>`))
-   : words.length ? '名称に一致' : E(u.points[0]?.text||'―');
+ const short=hits.length ? cat(hits.map(i=>`<p class="hit">${pointLink(u,i,words)}</p>`))
+   : words.length ? '名称に一致' : u.points.length ? pointLink(u,0) : '―';
  return `<article class="u"><div class="school"><h3><a href="#${u.h}">${highlight(u.n,words)}</a></h3>${alias}</div>
  <span>${E(u.p)}</span><span>${E(u.s)}</span><span class="status ${u.points.length?'verified':u.status==='公開資料未発見'?'unknown':''}">${E(u.status)}</span>
  <div class="sample">${short}${note?`<small>${note}</small>`:''}</div>${addB(u)}</article>`;
@@ -229,13 +233,55 @@ const dt=d=>{const m=/^(\d{4})-(\d\d)(?:-(\d\d))?$/.exec(d);return m?`${m[1]}年
 const web=u=>/^https?:\/\//.test(u)?E(u):'#start';
 function docH(d,b,reviewDocs=[]){return `<article class="d"><h3>${E(d.t)}${b===d.id?'<span class="base">旧分類の参考資料</span>':''}${reviewDocs.includes(d.id)?'<span class="base">短文整理の参考資料</span>':''}</h3><p class="meta">${E(d.a)}向け・${E(dt(d.d))}${d.r==='一部'?'・一部だけを読んだ文書':d.r==='記録なし'?'・読んだ範囲の記録なし':''}</p><p>${E(d.s)}</p>${d.n?`<p class="note">${E(d.n)}</p>`:''}
  <p>${cat(d.l.map(l=>`<a class="go" href="${web(l.u)}" target="_blank" rel="noopener">${l.r==='本文掲載先'?'公式の文書を開く':'関連する公式ページ'}</a>`))}${cat((d.p||[]).map(p=>`<a class="go" style="font-weight:400" href="${web(p.u)}" target="_blank" rel="noopener">以前の版：${E(p.l)}</a>`))}</p></article>`}
+// 短文番号は大学内の記録順。論点で並べ替えた後も同じ番号で詳細へ移動する。
+const axes=['AIの位置付け','学びの考え方','判断と責任','学生のルール','授業と評価','大学の支援と進め方','理念と専門','その他'];
+const pointWords=()=>S.scope==='name'?[]:queryWords(S.q);
+function pointLink(u,i,words=[]){
+ return `<a class="point-link" href="#${u.h}/p${i+1}"><span>短文${i+1}</span> ${highlight(u.points[i].text,words)}</a>`;
+}
+function references(u){
+ return cat(u.reviewDocs.map(id=>{
+  const d=u.docs.find(doc=>doc.id===id);
+  return `<p class="ref"><a href="${web(d.l[0].u)}" target="_blank" rel="noopener">${E(d.t)} ↗</a>
+   <small>${E(d.a)}向け・${E(dt(d.d))}</small></p>`;
+ }));
+}
+let topic='', compareScroll=[0,0];
+function comparisonRows(us,row){
+ const words=pointWords();
+ const hits=new Map(search(us,{q:words.join(' '),scope:'text',dirs:[],fs:[]}).rows.map(r=>[r.u.id,r.hits]));
+ const available=axes.filter(axis=>us.some(u=>u.points.some(p=>p.axis===axis)));
+ const options=[['','すべての論点'],...available.map(axis=>[axis,axis])];
+ if(words.length)options.splice(1,0,['hits',`「${S.q.trim()}」に一致`]);
+ if(!options.some(([value])=>value===topic))topic='';
+ const select=$('topic');
+ select.replaceChildren(...options.map(([value,label])=>new Option(label,value)));
+ select.value=topic;
+ select.disabled=options.length===1;
+ const display=topic==='hits'?['hits']:available.filter(axis=>!topic||topic===axis);
+ return cat(display.map(axis=>row(axis==='hits'?'検索に一致した短文':axis,u=>{
+  if(!u.points.length)return '<span class="no">短文の記録なし</span>';
+  const indexes=axis==='hits'?hits.get(u.id)||[]:u.points.flatMap((p,i)=>p.axis===axis?[i]:[]);
+  return cat(indexes.map(i=>pointLink(u,i,words)))||'<span class="no">該当する短文なし</span>';
+ })));
+}
+$('topic').addEventListener('change',e=>{
+ topic=e.target.value;
+ const grid=document.querySelector('.cg');
+ const left=grid.scrollLeft;
+ cmp();
+ document.querySelector('.cg').scrollLeft=left;
+});
+
 function uni(u){
  const own=u.docs.filter(d=>d.sc==='学内'),oth=u.docs.filter(d=>d.sc!=='学内'),g={};oth.forEach(d=>(g[d.sc]??=[]).push(d));
  const N={'入試':'入試での扱い','授業限定':'授業ごとの条件（一部の授業だけ）','公募限定':'作品などの公募での条件','投稿限定':'論文集などへの投稿の条件','学習支援限定':'学習支援の資料'};
- $('v-uni').innerHTML=`<p><a href="#start" class="go">一覧にもどる</a></p><div class="dh"><div><h1>${E(u.n)}</h1><p class="meta">${E(u.p)}・${E(u.s)}・${E(dt(u.c))}に調査・${E(u.status)}</p></div>${addB(u)}</div>
+ $('v-uni').innerHTML=`<p><a href="#start" class="go">一覧にもどる</a><a href="#compare" class="go">比較画面へ</a></p><div class="dh"><div><h1>${E(u.n)}</h1><p class="meta">${E(u.p)}・${E(u.s)}・${E(dt(u.c))}に調査・${E(u.status)}</p></div>${addB(u)}</div>
  ${u.points.length?`<h2>整理した短文（${u.points.length}件）</h2>
  <p class="meta">大学単位でまとめた要点です。個々の短文と文書の対応は未確認です。<strong>${readNote(u)||'主な資料の全文を確認'}</strong></p>
- <ol class="points">${cat(u.points.map(p=>`<li>${highlight(p.text,queryWords(S.q))}</li>`))}</ol>`:''}
+ <a class="go" href="#${u.h}/refs">参考資料を見る（${u.reviewDocs.length}件）↓</a>
+ <ol class="points">${cat(u.points.map((p,i)=>`<li tabindex="-1" id="point-${i+1}"><a href="#${u.h}/p${i+1}">短文${i+1}　${E(p.axis)}</a><span>${highlight(p.text,pointWords())}</span></li>`))}</ol>
+ <section id="refs" tabindex="-1"><h2>短文整理の参考資料（${u.reviewDocs.length}件）</h2>${references(u)}</section>`:''}
  ${u.dir?`<div class="lab" style="background:${col(u.dir)}"><b>旧分類（暫定）　${D[u.dir][0]}</b><p>${E(base(u).s)}</p></div>
  <h2>文書の特徴（機械抽出）</h2><p class="fs" style="font-size:16px;color:inherit">${cat(u.f.map(k=>`<span>${F[k][0]}</span>`))}</p>
  <h2>大学としての方針（${own.length}件）</h2>${cat(own.map(d=>docH(d,u.b,u.reviewDocs)))}`
@@ -245,21 +291,39 @@ function uni(u){
 }
 function cmp(){
  const us=S.cmp.map(i=>M.get(i)).filter(Boolean),k=us.length;
+ $('topic-label').hidden=$('compare-note').hidden=!k;
  if(!k){$('cmp').innerHTML='<p style="margin-top:12px">大学の一覧で「＋ 比較」を押すと、4校まで並べられます。</p><button class="big" data-ex style="margin-left:0">例として4校を並べる</button>';return}
- const row=(t,f,c)=>`<tr><td class="rh" colspan="${k}">${t}</td></tr><tr class="nb">${cat(us.map(u=>`<td>${f(u)}</td>`))}</tr>`;
+ const row=(t,f)=>`<tr><td class="rh" colspan="${k}"><span>${t}</span></td></tr><tr class="nb">${cat(us.map(u=>`<td>${f(u)}</td>`))}</tr>`;
  const fk=FK.filter(f=>us.some(u=>u.f.includes(f)));
- $('cmp').innerHTML=`<div class="cg" style="--k:${k}" tabindex="0"><table><thead><tr>${cat(us.map(u=>`<th scope="col"><a href="#${u.h}">${E(u.n)}</a><p class="meta" style="font-weight:400">${E(u.p)}・${E(u.s)}</p><button class="txt" data-cmp="${E(u.id)}" style="font-weight:400;padding:0">外す</button></th>`))}</tr></thead><tbody>
- ${row('調査状況',u=>E(u.status)+' '+readNote(u))}${row('旧分類（暫定）',dirL)}${row('要点',u=>base(u)?E(base(u).s):'―')}${row('補足',u=>base(u)?E(base(u).n)||'―':'―')}${row('根拠の文書',u=>{const d=base(u);return d?`<a href="${web(d.l[0]?.u)}" target="_blank" rel="noopener">${E(d.t)}</a><br><span class="meta">${E(d.a)}向け・${E(dt(d.d))}</span>`:'―'})}
+ $('cmp').innerHTML=`<div class="cg" role="region" aria-label="大学別の比較表" style="--k:${k}" tabindex="0"><table><thead><tr>${cat(us.map(u=>`<th scope="col"><a href="#${u.h}">${E(u.n)}</a><p class="meta" style="font-weight:400">${E(u.p)}・${E(u.s)}</p><button class="txt" data-cmp="${E(u.id)}" style="font-weight:400;padding:0">外す</button></th>`))}</tr></thead><tbody>
+ ${row('調査状況',u=>E(u.status)+' '+readNote(u))}
+ ${comparisonRows(us,row)}
+ ${row('短文整理の参考資料（大学単位）',u=>references(u)||`<a href="#${u.h}">調査記録を確認</a>`)}
+ ${row('旧分類（暫定）',dirL)}${row('要点',u=>base(u)?E(base(u).s):'―')}${row('補足',u=>base(u)?E(base(u).n)||'―':'―')}${row('旧分類の参考資料',u=>{const d=base(u);return d?`<a href="${web(d.l[0]?.u)}" target="_blank" rel="noopener">${E(d.t)}</a><br><span class="meta">${E(d.a)}向け・${E(dt(d.d))}</span>`:'―'})}
  ${cat(fk.map(f=>row(F[f][0],u=>u.f.includes(f)?'<span class="yes">記載あり</span>':'<span class="no">要点には見当たらない</span>')))}</tbody></table></div>${k<4?`<p class="cap" style="margin-top:16px">あと${4-k}校まで足せます。<a href="#start">一覧で選ぶ</a></p>`:''}`;
 }
 const V=['start','trend','compare','about','uni'];let pos=0,cur='';
+history.scrollRestoration='manual';
 function route(){
- const h=location.hash.slice(1),u=U.find(x=>x.h===h),v=u?'uni':V.includes(h)&&h!=='uni'?h:'start';
+ const [h,target]=location.hash.slice(1).split('/'),u=U.find(x=>x.h===h),v=u?'uni':V.includes(h)&&h!=='uni'?h:'start';
  if(cur==='start'&&v!=='start')pos=scrollY;
+ const oldGrid=document.querySelector('.cg');
+ if(cur==='compare'&&oldGrid)compareScroll=[oldGrid.scrollLeft,oldGrid.scrollTop];
+ if(cur==='start'&&v==='compare')compareScroll=[0,0];
  V.forEach(x=>$('v-'+x).hidden=x!==v);
  document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+(u?'start':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(U.length){if(u)uni(u);if(v==='compare')cmp();if(v==='start')draw()}
- if(cur!==v||u)scrollTo(0,v==='start'&&cur?pos:0);cur=v;
+ if(cur!==v||u)scrollTo(0,v==='start'&&cur?pos:0);
+ if(v==='compare')document.querySelector('.cg')?.scrollTo(...compareScroll);
+ if(u&&target){
+  const el=target==='refs' ? $('refs') : /^p[1-9]$/.test(target) && $('point-'+target.slice(1));
+  if(el){
+   el.classList.add('selected');
+   el.focus({preventScroll:true});
+   el.scrollIntoView({block:'center'});
+  }
+ }
+ cur=v;
 }
 const save=()=>{try{localStorage.setItem('cmp',JSON.stringify(S.cmp))}catch{}};
 document.addEventListener('click',e=>{
@@ -283,6 +347,7 @@ document.addEventListener('click',e=>{
  else if(b.id==='clear'){clear();draw();$('q').focus()}
 });
 function clear(){
+ topic='';
  Object.assign(S,{q:'',scope:'all',pref:'',sector:'',status:'',year:'',dirs:[],fs:[],n:30});
  sync();choices();
 }
@@ -290,6 +355,7 @@ const IDS=['q','scope','pref','sector','status','year','sort'];
 function sync(){IDS.forEach(i=>$(i).value=S[i])}
 function update(e){
  if(e.isComposing)return;
+ if(e.target.id==='q'||e.target.id==='scope')topic='';
  S[e.target.id]=e.target.value;
  S.n=30;
  if(U.length)draw();

@@ -96,3 +96,47 @@ mark{color:#252133;background:#ffe481}
  .intro p{font-size:12px;letter-spacing:-.03em}
  .query input::placeholder{font-size:13px}
 }
+
+/* 大学内の短文番号を一覧・比較・詳細で共通にする */
+.sample .point-link,.cg .point-link{display:block;color:inherit;text-decoration:none}
+.point-link span,.points a{color:var(--accent);font-size:13px;font-weight:700}
+.point-link:hover,.point-link:focus-visible{background:var(--wash);text-decoration:underline}
+.point-link+.point-link{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+#v-uni .go,.ref a,.compare-bar a{color:var(--accent)}
+.points{list-style:none;padding:0;margin:0}
+.points li{display:grid;grid-template-columns:14em 1fr;gap:6px;margin:0;padding:10px;border-top:1px solid var(--line)}
+.points a{padding-top:3px}
+.points .selected,#refs.selected{background:var(--wash);box-shadow:inset 4px 0 var(--accent)}
+#refs{margin-top:16px;padding:14px 16px;background:var(--soft);max-width:55em}
+#refs h2{margin:0;font-size:17px}
+.ref{margin:8px 0;overflow-wrap:anywhere}
+.ref small{display:block;color:var(--sub);font-size:13px}
+.compare-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px}
+.compare-bar a{margin-left:auto}
+#topic{max-width:min(52vw,28em);height:42px}
+#v-compare{padding-top:16px}
+#v-compare .meta{margin-top:4px;max-width:none}
+#cmp .cg{margin-top:12px;max-height:68dvh;overflow:auto;scroll-padding-top:128px}
+.cg thead{position:sticky;top:0;background:var(--bg);z-index:1;box-shadow:0 2px var(--line)}
+#cmp th,#cmp td{padding:10px 12px}
+#cmp th{font-size:16px;color:var(--accent)}
+#cmp th p{display:inline;font-size:13px}
+#cmp th a{display:block}
+#cmp th button{margin-left:10px;min-height:32px}
+#cmp .rh{background:var(--wash);color:var(--accent);padding:6px 12px}
+.rh span{position:sticky;left:12px}
+#cmp td+td,#cmp th+th{border-left:1px solid var(--line)}
+@media(max-width:780px){
+ .points li{display:block}
+ .points a{display:block;padding:4px 0}
+ .compare-bar{gap:0 6px}
+ .compare-bar .go{margin-right:0;font-size:14px}
+ #topic-label{order:3;width:100%}
+ #topic{max-width:80%;width:100%}
+ #cmp .cg{max-height:59dvh}
+ #cmp th button{min-height:40px}
+}
+main .page h1{font-size:23px}
+#cmp .cg table{min-width:calc(var(--k)*min(68vw,250px))}
+#cmp .cg{scrollbar-gutter:stable}
+#cmp .cg .rh span{display:inline-block;max-width:75vw}
