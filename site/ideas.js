@@ -1,4 +1,4 @@
-import {attachDrafts} from './drafts.js';
+import {attachDrafts,addTopicOption} from './drafts.js';
 const $=id=>document.getElementById(id);
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const attrs='target="_blank" rel="noopener"';
@@ -15,7 +15,7 @@ async function start(){
  const valid=c=>codes.includes(c);
  const initial=valid(params.get('left'))?params.get('left'):'B2';
  for(const side of ['left','right']){
-   for(const code of codes)$(side).add(new Option(code+'　'+topics[code].title,code));
+   for(const code of codes)addTopicOption($(side),code,topics[code]);
  }
  $('left').value=initial;
  $('right').value=valid(params.get('right'))?params.get('right'):options[initial].other;
@@ -41,7 +41,7 @@ async function start(){
    }else{
      for(const side of ['left','right']){
        const c=$(side).value,o=options[c];
-       $(side+'Note').innerHTML=`<p><b>${o.title===topics[c].title?'維持案':'改称案'}　${esc(o.title)}</b></p><p>${esc(o.note)}</p><a href="./review.html?topic=${c}">根拠と保留例を見る</a>`;
+       $(side+'Note').innerHTML=`<p><b>${c==='B2'?'合意した名称':c==='B9'?'独立候補':o.title===topics[c].title?'維持案':'改称案'}　${esc(o.title)}</b></p><p>${esc(o.note)}</p><a href="./review.html?topic=${c}">根拠と保留例を見る</a>`;
      }
      const yes=(u,c)=>u.drafts[c]?.state==='適用候補';
      const sets={
@@ -56,7 +56,7 @@ async function start(){
        const explicit=u=>u.drafts.B2.refs.some(n=>u.points[n-1].text.includes('試行錯誤'));
        sets.trial=['B2「試行錯誤」の語あり',all.filter(explicit)];
        sets.process=['B2 その他の過程',all.filter(u=>!explicit(u))];
-       $('split').textContent='B2の分割を検討するため、B2の適用候補全校を根拠文に「試行錯誤」の語があるかで読み比べます。語の有無だけで教育思想を判定しません。';
+       $('split').textContent='参考として、B2の適用候補全校を根拠文に「試行錯誤」の語があるかで読み比べます。語の有無だけで教育思想を判定しません。';
      }
      if(!Object.hasOwn(sets,filter))filter='union';
      $('bars').replaceChildren(...Object.entries(sets).map(([key,[name,items]])=>{

@@ -27,6 +27,14 @@ async function checkDetails(p){
  console.log(data.length,'校の詳細、短文、大学単位の参考資料が一致');
 }
 
+async function checkLabels(p,selectors){
+ for(const selector of selectors){
+   const el=p.locator(selector);
+   assert.equal(await el.locator('option[value=B2]').textContent(),'B2　学習のプロセスを重要視する');
+   assert.equal(await el.locator('option[value=B9]').textContent(),'B9　学びの主体は学生である');
+   assert.deepEqual(await el.locator('optgroup[label="教員による説明"] option').evaluateAll(os=>os.map(o=>o.value)),['C6','C7']);
+ }
+}
 async function checkReview(p,width){
  await p.goto(url+'#about');
  await p.click('a[href="./review.html"]');
@@ -37,7 +45,8 @@ async function checkReview(p,width){
  if(width<1081)await p.click('summary');
  await fit();
  const table=await p.locator('details:first-child tbody tr').evaluateAll(rows=>rows.map(r=>[r.querySelector('button').value,...[...r.cells].slice(1).map(c=>+c.textContent)]));
- assert.equal(table.length,21);
+ assert.equal(table.length,22);
+ await checkLabels(p,['#topic','#also']);
  for(const [code,...nums] of table){
    const records=Object.values(drafts).map(d=>d[code]).filter(Boolean);
    const held=records.filter(d=>d.state==='保留').length;
@@ -128,6 +137,7 @@ async function checkAnalysis(p){
  assert(!new URL(p.url()).searchParams.has('pool'));
  await p.goto(url+'?preview=1&code=B2&decision=適用候補');
  await p.waitForSelector('#list .draft');
+ await checkLabels(p,['#code','#compareCode']);
  await p.click('#more');
  assert.equal(await p.locator('#list article').count(),Object.values(drafts).filter(r=>r.B2?.state==='適用候補').length);
  await fit();
@@ -135,7 +145,7 @@ async function checkAnalysis(p){
  await p.click('#list .add');
  await p.click('nav a[href="#compare"]');
  await p.waitForSelector('#cmp .rh');
- assert.match(await p.locator('#cmp').innerText(),/試行錯誤を通して/);
+ assert.match(await p.locator('#cmp').innerText(),/学習のプロセスを重要視する/);
  await p.selectOption('#compareCode','第1軸');
  assert.match(await p.locator('#cmp').innerText(),/指示がないとき/);
  await fit();
@@ -154,6 +164,7 @@ async function checkIdeas(p){
  await p.goto(url+'review.html');
  await p.click('a[href="./ideas.html"]');
  await p.waitForSelector('#bars button');
+ await checkLabels(p,['#left','#right']);
  const fit=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  const rows=p.locator('article');
  const count=async n=>assert.equal(await rows.count(),n);
@@ -188,7 +199,7 @@ async function checkIdeas(p){
  });
  assert.deepEqual(actual,expected);
  await p.selectOption('#focus','原文未確認');
- await count(13);
+ await count(Object.values(notes).filter(n=>n.focus==='原文未確認').length);
  await p.click('#compare');
  await fit();
 }

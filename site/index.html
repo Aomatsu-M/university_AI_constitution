@@ -143,7 +143,7 @@ details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;f
 <noscript><p class="in">一覧の表示にはJavaScriptが必要です。</p></noscript>
 
 <script type="module">
-import {attachDrafts,accepts,statesFor,statusOf} from './drafts.js';
+import {addTopicOption,attachDrafts,accepts,statesFor,statusOf} from './drafts.js';
 import {normalize,queryWords,indexSchool,search} from './search.js';
 {
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -429,7 +429,7 @@ async function start(){
      $('preview').hidden=$('draftCompare').hidden=false;
      for(const el of [$('code'),$('compareCode')]){
        el.add(new Option('論点を選択',''));
-       for(const [key,t] of Object.entries(topics))el.add(new Option(key+'　'+t.title,key));
+       for(const [key,t] of Object.entries(topics))addTopicOption(el,key,t);
      }
      if(params.has('pool'))pool=new Set(params.get('pool').split(',').filter(id=>M.get(id)?.points.length));
      const code=params.get('code')??'第1軸';

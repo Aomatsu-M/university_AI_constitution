@@ -1,4 +1,4 @@
-import {attachDrafts,accepts,statesFor,totals,cross} from './drafts.js';
+import {addTopicOption,attachDrafts,accepts,statesFor,totals,cross} from './drafts.js';
 import {indexSchool,normalize,search} from './search.js';
 
 const $=selector=>document.querySelector(selector);
@@ -79,8 +79,8 @@ async function start(){
  }
  for(const [code,t] of Object.entries(topics)){
    const title=code+'　'+t.title;
-   $('#topic').add(new Option(title,code));
-   if(code!=='第1軸')$('#also').add(new Option(title,code));
+   addTopicOption($('#topic'),code,t);
+   if(code!=='第1軸')addTopicOption($('#also'),code,t);
    const tr=$('tbody').insertRow();
    const b=document.createElement('button');
    b.value=code;
@@ -91,7 +91,14 @@ async function start(){
      change();
      $('#topic').focus();
    };
-   tr.insertCell().append(b);
+   const cell=tr.insertCell();
+   if(t.group&&t.group!==tr.previousElementSibling?.dataset.group){
+     const head=document.createElement('b');
+     head.textContent=t.group;
+     cell.append(head);
+   }
+   tr.dataset.group=t.group;
+   cell.append(b);
    for(let i=0;i<4;i++)tr.insertCell();
  }
  const mobile=matchMedia('(max-width:1080px)');
@@ -145,7 +152,7 @@ async function start(){
    }
    history.replaceState(null,'',url);
 
-   $('#rule').textContent=(t.agreed?'読み分け合意済み　':'読み分け案　')+t.rule;
+   $('#rule').textContent=(t.group?t.group+'　':'')+(t.agreed?'読み分け合意済み　':'読み分け案　')+t.rule;
    $('#filters').replaceChildren(...states.map(value=>{
      const b=document.createElement('button');
      b.value=value;

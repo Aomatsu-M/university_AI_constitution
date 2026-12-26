@@ -2,7 +2,7 @@
 export async function attachDrafts(data){
  const [drafts,topics]=await Promise.all(['review','topics'].map(async name=>(await fetch('./'+name+'.json')).json()));
  const schools=data.filter(u=>u.points.length);
- if(schools.length!==483 || Object.keys(drafts).length!==483 || Object.keys(topics).length!==21 ||
+ if(schools.length!==483 || Object.keys(drafts).length!==483 || Object.keys(topics).length!==22 ||
     schools.reduce((n,u)=>n+u.points.length,0)!==3032)throw Error('件数不一致');
  for(const u of schools){
    const records=drafts[u.id];
@@ -37,4 +37,18 @@ export function cross(rows,code,by){
    groups.get(key).push(r);
  }
  return [...groups].map(([name,items])=>({name,items,counts:totals(items,code)}));
+}
+
+// 共通の見出しにまとめても、選択値と集計は候補ごとに保つ。
+export function addTopicOption(select,code,topic){
+ let target=select;
+ if(topic.group){
+   target=Array.from(select.children).find(el=>el.tagName==='OPTGROUP'&&el.label===topic.group);
+   if(!target){
+     target=document.createElement('optgroup');
+     target.label=topic.group;
+     select.append(target);
+   }
+ }
+ target.append(new Option(code+'　'+topic.title,code));
 }

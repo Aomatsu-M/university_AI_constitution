@@ -1,4 +1,4 @@
-"""第1軸と第2軸20候補の確認資料を作る。適用案は手作業で指定した短文だけを参照する。"""
+"""第1軸と第2軸21候補の確認資料を作る。適用案は手作業で指定した短文だけを参照する。"""
 import argparse
 import csv
 import io
@@ -20,13 +20,20 @@ def descriptions():
         cells = [s.strip() for s in line.split('|')]
         if len(cells) >= 5 and cells[1] in IDEAS:
             info[cells[1]] = cells[2:4]
-    if list(info) != list(TOPICS):
+    # 旧案の記号を保ち、相談後の名称と追加候補だけを更新する。
+    info['B2'] = ['学習のプロセスを重要視する', '調べる、考える、試す、書き直すなどの過程自体に学習上の価値を置く。丸写しの禁止だけでは判断しない。']
+    info['B9'] = ['学びの主体は学生である', '学生自身が考え学ぶことを教育の原則や目標とする。AIを使うかの判断、提出者の責任や本人作成の規定だけでは判断しない。']
+    if info.keys() != TOPICS.keys():
         raise ValueError('案3の候補名と記号を確認してください')
     info['A1'][1] = '対話で考えや理解を深める目的・方法を求める。回数は問わず、相棒などの位置付けだけの例は分ける。'
     info['B3'] = ['まず自分で考えてからAIを使う', 'まず自分の案や予想を作り、その後AIを使う。比較のほか、相談や見直しも含む。']
-    return {code: dict(title=title, rule=rule, states=TOPICS[code],
-                       agreed=code in ('第1軸', 'A1', 'B3'))
-            for code, (title, rule) in info.items()}
+    result = {}
+    for code, states in TOPICS.items():
+        title, rule = info[code]
+        result[code] = dict(title=title, rule=rule, states=states,
+                            group='教員による説明' if code in ('C6', 'C7') else '',
+                            agreed=code in ('第1軸', 'A1', 'B3'))
+    return result
 
 
 def build():
@@ -48,7 +55,7 @@ def build():
 
     if any('第1軸' not in school['drafts'] for school in schools.values()):
         raise ValueError('第1軸の検討記録が不足しています')
-    # 既存20候補に当てはめなかった場合も、その理由と参照文を別に保存する。
+    # 既存21候補に当てはめなかった場合も、その理由と参照文を別に保存する。
     notes = {}
     with (ROOT/'docs/phase4-unassigned.tsv').open(encoding='utf-8') as stream:
         for uid, num, focus, reason in list(csv.reader(stream, delimiter='\t'))[1:]:
@@ -67,17 +74,17 @@ def build():
         raise ValueError('見直し案の候補記号を確認')
     evidence = io.StringIO()
     summary = csv.writer(evidence, lineterminator='\n')
-    summary.writerow(['大学ID','大学名','読解範囲','候補','現行案','状態','着目点・保留理由の区分','検討理由','短文番号','整理した短文','ローカル詳細'])
+    summary.writerow(['大学ID','大学名','読解範囲','候補','共通見出し','現行案','状態','着目点・保留理由の区分','検討理由','短文番号','整理した短文','ローカル詳細'])
     titles = descriptions()
     for uid, school in schools.items():
         for code in list(IDEAS) + ['']:
             if code and code in school['drafts']:
                 d = school['drafts'][code]
-                fields = [code,titles[code]['title'],d['state'],d['issue'],d['reason']]
+                fields = [code,titles[code]['group'],titles[code]['title'],d['state'],d['issue'],d['reason']]
                 refs = sorted(d['refs'])
             elif not code and uid in notes:
                 m = notes[uid]
-                fields = ['', '', '候補への適用を見送り', m['focus'], m['reason']]
+                fields = ['', '', '', '候補への適用を見送り', m['focus'], m['reason']]
                 refs = [m['num']]
             else:
                 continue

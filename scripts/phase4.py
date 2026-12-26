@@ -42,6 +42,7 @@ IDEAS = {
     'B6': '体験|感情|気持ち|経験|自分の思い|振り返|内省|感想',
     'B7': '仲間|友人|他者|人との|人と人|人間同士|議論|話し合|教員との|学生同士|対面で',
     'B8': '使わず|使わない|独力|自力|頼らず|頼らない|に頼ると|使用しない|用いず|自分の力で',
+    'B9': '主体|自律|自主|能動|学びの主|学ぶのは|自ら学|学びの本質|学修の本質|学習の本質|自分で考え|自分の頭|自ら考え|自ら問い|自ら調べ|自分で調べ|自分で学|自分の学び|自らの学|自学|学生自身|思考の代行|自分の言葉',
     'C1': '自己判断|自己決定|自分で判断|自ら判断|学生.{0,8}(?:決め|判断|選択)|使うか|使うかどうか|利用するか|裁量',
     'C2': '使いたくない|使わない学生|使わない人|選択肢|代替|代わりの|別の方法|不利益|強制|望まない',
     'C3': '誠実|公正|学問.{0,6}倫理|学術倫理|インテグリティ|正直',
@@ -109,7 +110,7 @@ def attach_notes(rows):
             raise ValueError((topic, expected - reviewed))
         print(topic, '索引語一致', len(expected), '通読で追加', len(reviewed - expected))
     if not all(any(code in n for n in notes.values()) for code in IDEAS):
-        raise ValueError('20候補のいずれかに読み合わせ例がありません')
+        raise ValueError('21候補のいずれかに読み合わせ例がありません')
     for ref, row in by_ref.items():
         row.insert(-1, '／'.join(f'【{k}】{v}' for k, v in notes.get(ref, {}).items()))
     print('個別メモ', len(notes), '短文', len({r.split('.')[0] for r in notes}), '校')
@@ -118,7 +119,7 @@ def attach_notes(rows):
 def checked_rows():
     rows = list(index_rows())
     ids = {r[0] for r in rows}
-    if (len(ids), len(rows), len(IDEAS)) != (483, 3032, 20):
+    if (len(ids), len(rows), len(IDEAS)) != (483, 3032, 21):
         raise ValueError('対象校・短文・候補数を確認してください')
     # 同じ件数で短文の順序や文言が変わっても、古いメモを誤って結び付けない。
     source = json.dumps([[r[0], r[2], r[4]] for r in rows], ensure_ascii=False)
