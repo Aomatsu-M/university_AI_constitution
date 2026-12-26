@@ -1,16 +1,32 @@
-"""合意した3論点の確認資料を作る。適用案は手作業で指定した短文だけを参照する。"""
+"""第1軸と第2軸20候補の確認資料を作る。適用案は手作業で指定した短文だけを参照する。"""
 import argparse
 import csv
 import io
 import json
 from collections import Counter
-from phase4 import ROOT, checked_rows
+from phase4 import ROOT, IDEAS, checked_rows
 
 TOPICS = {
     '第1軸': ['原則利用可', '原則利用不可', '指示・許可が必要', '確認・相談を求める', '確認を推奨', '保留'],
+    **{code: ['適用候補', '保留'] for code in IDEAS},
     'A1': ['適用候補', '位置付けのみ', '保留'],
-    'B3': ['適用候補', '保留'],
 }
+
+
+def descriptions():
+    # 案3から名称と読み分けだけを取得。大学例や旧判定は参照しない。
+    info = {'第1軸': ['指示がないとき', '学部の授業課題・レポートの原則と行動。確認の推奨・義務・許可を分ける。丸写しの禁止や申告だけで可否を決めない。']}
+    for line in (ROOT/'docs/label-kangaekata-draft3.md').read_text(encoding='utf-8').splitlines():
+        cells = [s.strip() for s in line.split('|')]
+        if len(cells) >= 5 and cells[1] in IDEAS:
+            info[cells[1]] = cells[2:4]
+    if list(info) != list(TOPICS):
+        raise ValueError('案3の候補名と記号を確認してください')
+    info['A1'][1] = '対話で考えや理解を深める目的・方法を求める。回数は問わず、相棒などの位置付けだけの例は分ける。'
+    info['B3'] = ['まず自分で考えてからAIを使う', 'まず自分の案や予想を作り、その後AIを使う。比較のほか、相談や見直しも含む。']
+    return {code: dict(title=title, rule=rule, states=TOPICS[code],
+                       agreed=code in ('第1軸', 'A1', 'B3'))
+            for code, (title, rule) in info.items()}
 
 
 def build():
@@ -48,10 +64,13 @@ def build():
     csv_rows = list(csv.reader(io.StringIO(output.getvalue())))[1:]
     if json.loads(payload) != drafts or [row[0] for row in csv_rows] != list(schools):
         raise ValueError('大学IDまたは適用案の変換不一致')
+    if sum(len(d) for d in drafts.values()) != sum(sum(row[i] != '未判定' for i in range(3, len(row), 3)) for row in csv_rows):
+        raise ValueError('適用案の件数不一致')
     for t in TOPICS:
         print(t, dict(Counter(d[t]['state'] if t in d else '未判定' for d in drafts.values())))
     return {ROOT/'docs/phase4-schools.csv': output.getvalue().encode('utf-8-sig'),
-            ROOT/'site/review.json': payload.encode()}
+            ROOT/'site/review.json': payload.encode(),
+            ROOT/'site/topics.json': (json.dumps(descriptions(), ensure_ascii=False, indent=1)+'\n').encode()}
 
 
 if __name__ == '__main__':

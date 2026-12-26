@@ -6,116 +6,71 @@
 <title>ラベルの適用案と根拠｜大学の生成AI利用方針</title>
 <style>
 *{box-sizing:border-box}
-body{margin:auto;max-width:1240px;padding:18px clamp(12px,3vw,38px);color:#202941;font:15px/1.65 system-ui,sans-serif}
+body{margin:auto;max-width:1560px;padding:18px clamp(12px,3vw,38px);color:#202941;font:15px/1.65 system-ui,sans-serif}
 a{color:#353bb2;text-underline-offset:3px}
 h1{font-size:1.35rem;margin:12px 0 4px}
 small{color:#566177;font-size:13px;display:block}
 strong{background:#ffea9c;padding:2px 7px;font-size:14px;vertical-align:middle}
-nav,form,#filters{display:flex;gap:6px;flex-wrap:wrap}
+form,#filters{display:flex;gap:6px;flex-wrap:wrap}
 form{align-items:center;justify-content:space-between;margin:16px 0 6px}
-button,input{font:inherit;font-size:14px;border:1px solid #bbc4d6;border-radius:6px;background:white;color:inherit;padding:6px 10px;cursor:pointer}
+button,input,select{font:inherit;font-size:14px;border:1px solid #bbc4d6;border-radius:6px;background:white;color:inherit;padding:6px 10px;cursor:pointer}
 input{cursor:text;max-width:100%;width:232px}
 button:hover{border-color:#413bbd}
 [aria-pressed=true]{background:#3938aa;color:white;border-color:transparent}
 #filters [aria-pressed=true]{background:#006a62}
 #rule{margin:8px 0 12px}
 #count{font-weight:bold;margin:18px 0 4px}
-article{border-top:1px solid #cdd4e1;padding:13px 5px;display:grid;grid-template-columns:20% 28% 1fr;gap:18px;overflow-wrap:anywhere}
+article{border-top:1px solid #cdd4e1;padding:13px 5px;display:grid;grid-template-columns:23% 28% 1fr;gap:18px;overflow-wrap:anywhere}
 article:nth-child(odd){background:#f6f8fc}
 h2{font-size:16px;margin:0}
 b{color:#006a62}
 p{margin:0 0 4px}
-@media(max-width:760px){article{grid-template-columns:1fr;gap:6px}input{width:100%;font-size:16px}nav button{padding:5px 7px}}
+@media(max-width:760px){article{grid-template-columns:1fr;gap:6px}input{width:100%;font-size:16px}}
+select{max-width:100%;text-overflow:ellipsis}
+form{justify-content:flex-start;background:#eef1fa;padding:10px}
+label{font-size:13px;display:grid;gap:3px;min-width:0}
+form button{align-self:end}
+.layout{display:grid;grid-template-columns:minmax(365px,32%) minmax(0,1fr);gap:24px;margin-top:14px}
+summary{cursor:pointer;font-weight:bold;color:#353bb2}
+table{width:100%;font-size:13px;font-variant-numeric:tabular-nums;border-collapse:collapse}
+td,th{padding:5px 3px;text-align:right;border-bottom:1px solid #dce0ea}
+th{white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td:first-child{width:100%}
+td button{width:100%;text-align:left;padding:4px;font-size:13px;border-color:transparent}
+td:nth-child(2){color:#006a62;font-weight:bold}
+tr:has([aria-pressed=true]){background:#eef1fa}
+section,details{min-width:0}
+#topic{font-weight:bold;color:#353bb2;font-size:16px}
+aside{padding:7px 0;border-bottom:1px solid #bbc4d6;font-size:14px}
+@media(max-width:1080px){.layout{display:block}details{margin-bottom:14px}}
+@media(max-width:620px){form{display:grid;grid-template-columns:1fr 1fr}label:first-child,label:last-of-type{grid-column:1/-1}select{width:100%;font-size:16px}table,td button{font-size:12px}td,th{padding:4px 2px}}
 </style>
 <a href="./#start">← 大学検索へ</a>
 <h1>ラベルの適用案と根拠 <strong>未確定</strong></h1>
 <small>短文がある483校が対象です。短文は調査時に整理した要点です。大学名・短文番号から別タブで大学詳細と大学単位の参考資料を確認できます。</small>
 <small>「保留」は根拠に判断を迷う点があります。「未判定」は個別案がなく、非該当とは限りません。件数は検討の進捗を示します。</small>
 <form>
-<nav aria-label="論点">
-<button type="button" value="第1軸">第1軸　指示がないとき</button>
-<button type="button" value="A1">A1　対話と思考</button>
-<button type="button" value="B3">B3　まず自分で考える</button>
-</nav>
-<input type="search" aria-label="大学名・別名・大学ID" placeholder="大学名・別名・大学ID">
+<label>大学名・別名・大学ID・短文<input type="search" id="q" placeholder="例　口頭試問"></label>
+<label>都道府県<select id="pref"><option value="">全国</option></select></label>
+<label>設置区分<select id="sector"><option value="">すべて</option></select></label>
+<label>組み合わせる第2軸の適用候補<select id="also"><option value="">指定なし</option></select></label>
+<button type="reset">条件を解除</button>
 </form>
+<aside id="base"></aside>
+<div class="layout">
+<details>
+<summary>全論点の集計から選ぶ</summary>
+<small>学校数。参考はA1の「位置付けのみ」。複数の論点に同じ大学が含まれます。</small>
+<table aria-label="論点別の検討状況"><thead><tr><th>論点</th><th>具体案</th><th>参考</th><th>保留</th><th>未判定</th></tr></thead><tbody></tbody></table>
+</details>
+<section aria-label="論点ごとの記録">
+<label>確認する論点<select id="topic"></select></label>
 <p id="rule"></p>
 <div id="filters" role="group" aria-label="適用案で絞り込み"></div>
 <div id="count" role="status">読み込み中…</div>
 <main></main>
-<script type="module">
-import {indexSchool,normalize} from './search.js';
-const rules={
- '第1軸':'学部の授業課題・レポートについて明示された原則や行動を確認します。丸写しの禁止や申告義務だけから可否を推測しません。',
- A1:'対話を通して考えや理解を深める目的・方法を確認します。回数は問いません。「相棒」などの位置付けだけの例は分けます。',
- B3:'まず自分の案や予想を作り、その後にAIを使う順序を確認します。比較のほか、相談や見直しも含みます。'
-};
-const $=s=>document.querySelector(s);
-const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-const url=new URL(location.href);
-let topic=url.searchParams.get('topic'),state='記録あり';
-if(!Object.hasOwn(rules,topic))topic='第1軸';
-function row({u,d,status}){
- const link='./#u-'+u.id.toLowerCase();
- const attrs='target="_blank" rel="noopener"';
- const texts=d ? [...d.refs].sort((a,b)=>a-b).map(n=>
-   `<p><a ${attrs} href="${link}/p${n}">短文${n}</a>　${esc(u.points[n-1].text)}</p>`).join('') : '';
- return `<article><div><h2><a ${attrs} href="${link}">${esc(u.n)}</a></h2>
- <small>${u.id}　${u.p}・${u.s}</small><small>読解範囲　${u.read==='要点のみ'?'要点のみ（原文未確認）':u.read}</small></div>
- <div><b>${status}</b><div>${d?esc(d.reason):'個別案なし'}</div></div><div>${texts}</div></article>`;
-}
-async function start(){
- const [data,drafts]=await Promise.all(['data','review'].map(async name=>(await fetch('./'+name+'.json')).json()));
- const schools=data.filter(u=>u.points.length);
- if(schools.length!==483 || Object.keys(drafts).length!==483 ||
-    schools.reduce((n,u)=>n+u.points.length,0)!==3032)throw Error('件数不一致');
- for(const u of schools){
-   u.keys=[normalize(u.id),...indexSchool(u).names.map(n=>n.key)];
-   for(const d of Object.values(drafts[u.id])){
-     if(d.refs.some(n=>!u.points[n-1]))throw Error('短文番号不一致');
-   }
- }
- function render(){
-   const q=normalize($('input').value);
-   const rows=schools.filter(u=>u.keys.some(k=>k.includes(q))).map(u=>{
-     const d=drafts[u.id][topic];
-     return {u,d,status:d?.state??'未判定'};
-   });
-   const accepts=(r,key)=>key==='全校'||(key==='記録あり'?!!r.d:r.status===key);
-   for(const button of document.querySelectorAll('#filters button')){
-     button.setAttribute('aria-pressed',state===button.value);
-     button.textContent=button.value+' '+rows.filter(r=>accepts(r,button.value)).length;
-   }
-   const shown=rows.filter(r=>accepts(r,state));
-   $('#count').textContent=shown.length+'校'+(shown.length?'':'　条件を変えてください');
-   $('main').innerHTML=shown.map(row).join('');
- }
- function change(key){
-   topic=key;
-   state='記録あり';
-   url.searchParams.set('topic',topic);
-   history.replaceState(null,'',url);
-   $('#rule').textContent=rules[topic];
-   for(const button of document.querySelectorAll('nav button')){
-     button.setAttribute('aria-pressed',button.value===topic);
-     button.onclick=()=>change(button.value);
-   }
-   const states=new Set(schools.map(u=>drafts[u.id][topic]?.state).filter(Boolean));
-   $('#filters').replaceChildren(...['記録あり',...states,'未判定','全校'].map(value=>{
-     const b=document.createElement('button');
-     b.value=value;
-     b.onclick=()=>{state=value;render()};
-     return b;
-   }));
-   render();
- }
- $('form').onsubmit=e=>e.preventDefault();
- $('input').oninput=render;
- change(topic);
-}
-start().catch(error=>{
- $('#count').textContent='確認用データを読み込めません。データを照合し、再読み込みしてください。';
- console.error(error);
-});
-</script>
+</section>
+</div>
+<script type="module" src="./review.js"></script>
 </html>

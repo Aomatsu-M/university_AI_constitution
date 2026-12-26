@@ -47,3 +47,20 @@ assert.equal(find('Ａｉ').count, find('ai').count);
 assert.equal(find('知性', {pref:'北海道', sector:'国立', status:'学内'}).count, 1);
 assert.equal(find('', {status:'公開資料未発見'}).rows.length, 255);
 console.log('全校・別名・短文の照合 OK');
+
+// 共有文書を含め、大学別の文書ID・掲載先の順番をマスターと照合する。
+const master=read('data/master.json');
+const sources=new Map(master.sources.map(s=>[s.id,s.url]));
+const documents=new Map(master.documents.map(d=>[d.id,d]));
+const documentsBySchool=new Map(schools.map(u=>[u.id,[]]));
+for(const doc of master.documents){
+  for(const uid of doc.universityIds)documentsBySchool.get(uid).push(doc.id);
+}
+for(const u of schools){
+  assert.deepEqual(u.docs.map(d=>d.id).sort(),documentsBySchool.get(u.id).sort());
+  for(const d of u.docs){
+    assert.deepEqual(d.l.map(l=>l.u),documents.get(d.id).sourceIds.map(id=>sources.get(id)));
+    for(const link of d.l)assert.match(new URL(link.u).protocol,/^https?:$/);
+  }
+}
+console.log(documents.size,'文書の大学ID・掲載先の照合 OK');
