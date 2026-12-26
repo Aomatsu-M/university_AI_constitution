@@ -1,0 +1,484 @@
+﻿大学ID,大学名,既存文書ID,前回の読解範囲,旧分類見直し23校,限定資料8校,指示や条件の参照候補,発想や情報収集の参照候補,文章生成や作成の参照候補,推敲や校正の参照候補,提出や転用の参照候補,読み合わせメモ（判定前）,主な文書URL
+HK-U01,北海道大学,HK-D01,全文,,,3,,,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.open-ed.hokudai.ac.jp/news/31-3.html
+HK-U02,北海道教育大学,HK-D02,全文,,,概 4 7,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hokkyodai.ac.jp/info_important_hue/honbu/detail/3842.html
+HK-U03,小樽商科大学,HK-D03,全文,,,6,,,,概 4,利用の申告や記録とは別に、利用前の条件があるか。,https://www.obihiro.ac.jp/wp/wp-content/uploads/2026/11/d776259f7a526db6383deac058d1d03e.pdf#page=1
+HK-U04,室蘭工業大学,HK-D04,全文,,,5,,,,2 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://muroran-it.ac.jp/campuslife/study_sup/generative_ai/
+HK-U05,帯広畜産大学,HK-D03,全文,,,6,,,,概 4,利用の申告や記録とは別に、利用前の条件があるか。,https://www.obihiro.ac.jp/wp/wp-content/uploads/2026/11/d776259f7a526db6383deac058d1d03e.pdf#page=1
+HK-U06,北見工業大学,HK-D03,全文,,,6,,,,概 4,利用の申告や記録とは別に、利用前の条件があるか。,https://www.obihiro.ac.jp/wp/wp-content/uploads/2026/11/d776259f7a526db6383deac058d1d03e.pdf#page=1
+HK-U07,旭川医科大学,HK-D05,全文,,,1,,概,,5,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.asahikawa-med.ac.jp/newstopics/single/post_463.html
+HK-U08,札幌医科大学,HK-D06 HK-D07,全文,,,概 4 6 7,5,1 2,5,2,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://web.sapmed.ac.jp/jp/summary/section/foundation/ij0qnk0000000pnx-att/u4p8gb0000000u32.pdf#page=1
+HK-U09,釧路公立大学,HK-D08,全文,,,概 2 3 5,,,,概 3,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.kushiro-pu.ac.jp/campuslife/lesson_course/c4490h0000000heg.html
+HK-U10,公立はこだて未来大学,HK-D09,全文,,,概 3 6 7,,9,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.fun.ac.jp/about/generative_ai/
+HK-U11,名寄市立大学,HK-D10,全文,,,概 6 8,2,,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nayoro.ac.jp/guide/2026-0604-AI.html
+HK-U13,公立千歳科学技術大学,HK-D11 HK-D12,一部,,,概 3 5 8,,5,4,,本文は下書きも許可の対象。本人が書いた文の校正について別に確認する。,https://www.chitose.ac.jp/info/generative_ai/studies
+HK-U14,旭川市立大学,HK-D14,全文,,,概 3,,概 2,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.asahikawa-u.ac.jp/news/post-news230522-21595/
+HK-U15,札幌大学,HK-D15,全文,,,概 5,,,概,概 2 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.sapporo-u.ac.jp/news/su-news/2023/07060255.html
+HK-U16,札幌学院大学,HK-D16,全文,,,5,,,,3 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.sgu.ac.jp/education/ai_caution.html
+HK-U18,藤女子大学,HK-D17,全文,,,概 2 4,,,,概 2,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.fujijoshi.ac.jp/newstopics/single/6275
+HK-U19,北星学園大学,HK-D18,全文,,,3,,1 7,,概 4 5,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.hokusei.ac.jp/news/165586/
+HK-U20,北海学園大学,HK-D19,全文,,,概 3,,,,概 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.hgu.jp/info/news/20230421-01.html
+HK-U21,北海道科学大学,HK-D20,全文,,,5,,,,5,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.hus.ac.jp/news/detail/e17e4b50899246ab1848528b321bc8e6da3482e7-16542/
+HK-U22,酪農学園大学,HK-D21,全文,,,6,,,,概 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.rakuno.ac.jp/28167.html
+HK-U23,北海道医療大学,HK-D23,全文,,,概 5,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hoku-iryo-u.ac.jp/assets/pdf/hinic/ai_guideline.pdf
+HK-U24,北海商科大学,HK-D24,全文,,,概 3,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hokkai.ac.jp/news/2023/05/19/230519_1/
+HK-U25,星槎道都大学,HK-D25,全文,,,概 4,,,,,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.seisadohto.ac.jp/20026/uploads/2023/11/AIguideline_20231113.pdf#page=1
+HK-U26,北海道情報大学,HK-D26,全文,,,概 4 5 6,,,,2 3 7,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.do-johodai.ac.jp/topics/9690905/
+HK-U27,札幌国際大学,HK-D27 HK-D52,全文,,,概 4,,,,6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.siu.ac.jp/student-life/detail.html?content=322
+HK-U30,日本赤十字北海道看護大学,HK-D28,一部,,,概 1 3,,概 1 3,,概 1 2,許可の例外は出力だけで作るレポートの規定。部分利用の可否は推定しない。,https://www.rchokkaido-cn.ac.jp/campus_life/pdf/gakuseibinran.pdf#page=37
+HK-U32,天使大学,HK-D29,全文,,,概 5,,3,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tenshi.ac.jp/uploads/files/%EF%BC%88%E5%AE%8C%E6%88%90%EF%BC%89%E5%A4%A9%E4%BD%BF%E5%A4%A7%E5%AD%A6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90AI%E3%81%AE%E5%8F%96%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf
+HK-U35,札幌保健医療大学,HK-D53 HK-D31,全文,,,概 4,,2,,概 5,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.sapporo-hokeniryou-u.ac.jp/news/289
+TN-U01,弘前大学,TN-D01,要点のみ,,,概 1 2,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hirosaki-u.ac.jp/wp-content/uploads/2023/11/AI_hirosaki_univ.pdf#page=1
+TN-U02,青森公立大学,TN-D02,全文,,,概 9,4,,,7,特定の活動に関する制限を、通常課題にも適用する根拠があるか。,https://www.nebuta.ac.jp/university-information/aokodai-education/seiseiai
+TN-U04,青森大学,TN-D04,全文,○,,3 5 6,概 1 4,3 5,,3,情報収集を奨励。着想を課題に取り入れる際の出典表示と生成文の提出を区別する。,https://www.aomori-u.ac.jp/wp/wp-content/uploads/2025/05/46ea366979bf0a52481e3c9552f5f40d.pdf#page=1
+TN-U05,青森中央学院大学,TN-D05,全文,,,概 6,2,概,,概 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.aomoricgu.ac.jp/nortice/chat-gptai
+TN-U08,八戸工業大学,TN-D06,全文,,,概 4 6,,,,,許可を原則とし、指示がないときには事前相談を求める。相談後の手続きを確認。,https://www.hi-tech.ac.jp/wp-content/uploads/2023/05/eabb32efb8253951be1bc8b39fa7c263.pdf#page=1
+TN-U10,弘前医療福祉大学,TN-D08,全文,,,概 6 7,,,,5,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.hirosakiuhw.jp/students/
+TN-U11,岩手大学,TN-D09,全文,,,概 6 7,,,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.iwate-u.ac.jp/upload/seiseiAIrikatuyou20250723.pdf#page=1
+TN-U12,岩手県立大学,TN-D10,一部,,,概,2,,,概 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.iwate-pu.ac.jp/storage/website/2602-ad722587d7281f8ecf7f41df7db6c0be/page/hd-505e623a-dbaa-4393-8a8a-b291f6734dd9/4162d98152426c0fe1689130fcc9a8d3.pdf
+TN-U13,岩手医科大学,TN-D21,一部,,,,,,,概 1,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/11/ba657927837a7191a34b588ff67bcd0f.pdf
+TN-U16,盛岡大学,TN-D12,要点のみ,,○,概,,,,,対象を限定した資料。学部の通常課題に適用できる全学資料が別にあるか。,https://library.morioka-u.ac.jp/drupal/sites/default/files/%E5%9B%B3%E6%9B%B8%E9%A4%A8%E6%8C%87%E5%8D%97%E6%9B%B8_%E7%AC%AC4%E7%89%88%28Web%E7%89%88%29.pdf#page=14
+TN-U17,秋田大学,TN-D13,全文,,,概 4,,,,,特定の活動に関する制限を、通常課題にも適用する根拠があるか。,https://www.lib.akita-u.ac.jp/top/sites/default/files/pdf/guidebook/guide2026.pdf#page=10
+TN-U19,秋田公立美術大学,TN-D17,一部,,,,,,,概 1 2,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.akibi.ac.jp/akibi_cms/assets/uploads/2026/05/tebiki2026.pdf
+TS-U01,東北大学,TS-D01 TS-D02,一部,,,概 6,,5,,2,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://olg.cds.tohoku.ac.jp/forstudents/ai-tools
+TS-U02,宮城教育大学,TS-D04 TS-D05,全文,,,概 6 7,,1 4,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.miyakyo-u.ac.jp/post-230725-2/index.html
+TS-U03,宮城大学,TS-D06 TS-D53,一部,,,概 1 3 4,,,,概 2 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.myu.ac.jp/academics/news/folder005/2023/6846/
+TS-U04,東北学院大学,TS-D07,全文,,,概,,概,,7,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://drive.google.com/file/d/1GqAHazpfKCpE1AJjAEVM_eLraqD8M5Fr/view?usp=sharing
+TS-U06,東北福祉大学,TS-D12 TS-D13,全文,,,概 7,概 1 3,,9,3 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tfu.ac.jp/aboutus/various_policy.html
+TS-U07,東北工業大学,TS-D15,全文,○,,概 3,,,,2 3,教員が制限した場合の規定から、無指示時の許可を推定しない。,https://www.tohtech.ac.jp/dept/ai/images/pdf/use_AI_20260401.pdf#page=1
+TS-U08,宮城学院女子大学,TS-D37,一部,,○,,,,,,対象を限定した資料。学部の通常課題に適用できる全学資料が別にあるか。,https://www.mgu.ac.jp/dbook/career/2027/pageindices/index118.html
+TS-U11,東北文化学園大学,TS-D17 TS-D38,全文,,,概 6 8,概 4 8,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://storage-prod.tbgu.ac.jp/www.tbgu.ac.jp/2026/03/12101926/788efe12a83bea2af083882fe041250d.pdf
+TS-U12,尚絅学院大学,TS-D18,一部,,,,,概,,概 1 2,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.shokei.jp/visitor/files/guidebook11.pdf?2026=#page=4
+TS-U14,石巻専修大学,TS-D20 TS-D21,全文,,,概 4 5 6,3,1,,4 5 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.senshu-u.ac.jp/ishinomaki/albums/abm.php?d=1229&f=abm00057724.pdf&n=%E7%9F%B3%E5%B7%BB%E5%B0%82%E4%BF%AE%E5%A4%A7%E5%AD%A6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90%EF%BC%A1%EF%BC%A9%E3%81%AE%E5%8F%96%E6%89%B1%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf#page=1
+TS-U16,山形大学,TS-D22,全文,,,概 6 7,,,,概 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.yamagata-u.ac.jp/jp/files/9517/8348/6467/2026.7.6AI.pdf
+TS-U17,山形県立保健医療大学,TS-D24,全文,,,概 8,概,2,概,2 4 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.yachts.ac.jp/life/media-download/3165/360febf071efbeee/#page=178
+TS-U20,東北芸術工科大学,TS-D25,全文,,,4 6,概 1 2,,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tuad.ac.jp/about/policy/
+TS-U23,福島大学,TS-D28,全文,,,概 5 6,,,,4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.fukushima-u.ac.jp/university/efforts/R5_aiguide.pdf#page=1
+TS-U24,会津大学,TS-D30,全文,,,概 1 2 3 4 5,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://u-aizu.ac.jp/files/cd87075ead451e35bcfebed5b79f71c88450a7d1.pdf#page=1
+TS-U26,医療創生大学,TS-D33,全文,,,,概,,,概 3,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.isu.ac.jp/information/university_policy.html
+TS-U30,福島学院大学,TS-D35,全文,,,5,,概,2,3 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.fukushima-college.ac.jp/wp-content/themes/fukushimacollege_2026_SSL_1.2/img/disclosures_study/fgu_campus_life_2026_daigaku.pdf
+KK-U01,筑波大学,KK-D01,一部,,,概 6 8,9,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tsukuba.ac.jp/about/action-management/pdf/AI-20241114134800-1.pdf
+KK-U02,茨城大学,KK-D08,一部,,○,概 2,,,,概 1,対象を限定した資料。学部の通常課題に適用できる全学資料が別にあるか。,https://cge.lae.ibaraki.ac.jp/document/ryugakusei_guidebook_jp2025.pdf
+KK-U03,筑波技術大学,KK-D09,全文,,,概,,,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tsukuba-tech.ac.jp/announcements/2024/10/10001433.html
+KK-U05,茨城キリスト教大学,KK-D11,一部,,,概 1,,,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.icc.ac.jp/campus/course/class/tncui50000001ltr-att/2026rishuyoran.pdf#page=43
+KK-U06,流通経済大学,KK-D12,全文,,,,,,,概 2,利用の申告や記録とは別に、利用前の条件があるか。,https://www2.rku.ac.jp/ipc/info/nw_guide.html
+KK-U07,常磐大学,KK-D55,一部,,,概 1 2 4,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tokiwa.ac.jp/student/navi/regist/
+KK-U08,つくば国際大学,KK-D20,全文,,,概 6 7,,2,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://tius.ac.jp/students/tiu-about-the-use-of-generative-ai.html
+KK-U09,日本国際学園大学,KK-D50,全文,,,概 3,,,,2 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.japan-iu.ac.jp/assets/guidebook/2026%E5%B9%B4%E5%BA%A6%E5%B1%A5%E4%BF%AE%E3%83%BB%E5%AD%A6%E7%94%9F%E7%94%9F%E6%B4%BB%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF.pdf
+KK-U11,アール医療専門職大学,KK-D53,一部,,,概 1,,概 1,,概 1,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://a-ru.ac.jp/university/pdf/handbook.pdf
+KK-U12,宇都宮大学,KK-D41,全文,,,概 1 3 5,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.utsunomiya-u.ac.jp/docs/20230428chatgpt.pdf
+KK-U13,足利大学,KK-D24,全文,,,,,,,概 2 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.ashitech.ac.jp/news/2023-au/20230814-GenerativeAI.html
+KK-U14,白鴎大学,KK-D25,全文,,,概,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://hakuoh.jp/about/about_18_04_04.html
+KK-U15,作新学院大学,KK-D26,全文,○,,概 4 6,2,,,概 4,教育・研究での推進と、授業で指示に従う規定を別々に読む。,https://www.sakushin-u.ac.jp/topics/page.php?id=2226
+KK-U16,国際医療福祉大学,KK-D27,全文,,,概 4 5 6 10,,6,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.iuhw.ac.jp/about/pdf/guideline_genai_utilization.pdf
+KK-U17,宇都宮共和大学,KK-D30,全文,,,概,,,,概 2,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.kyowa-u.ac.jp/student/file/citylife/chatgpt.pdf
+KK-U18,文星芸術大学,KK-D32,全文,,,概 3 5,,,,概 2 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://geidai.bunsei.ac.jp/news/%E6%96%87%E6%98%9F%E8%8A%B8%E8%A1%93%E5%A4%A7%E5%AD%A6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E7%94%9F%E6%88%90ai%E3%81%AE%E5%88%A9%E7%94%A8%E3%81%A4%E3%81%84%E3%81%A6/
+KK-U21,群馬大学,KK-D34,全文,,,概 5 8,4 7,,,概 2 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.gunma-u.ac.jp/studentlife/stu010/g170739
+KK-U22,群馬県立女子大学,KK-D36,全文,,,概 4 5,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.gpwu.ac.jp/info/asset/000425_01.pdf
+KK-U23,群馬県立県民健康科学大学,KK-D37,一部,,,,,4,,概 1 2 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.gchs.ac.jp/cms/wp-content/uploads/2026/05/809d661c215dc958c6299760ba6ebe24-1.pdf#page=45
+KK-U25,高崎経済大学,KK-D38,全文,,,,,,,概,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.tcue.ac.jp/news/1726.html
+KK-U26,育英大学,KK-D51,全文,,,,2,,,概 4,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.ikuei-g.ac.jp/college/news/pdf/856288a8958fc0e242115bdb0532a0c2104b604e.pdf
+KK-U27,ぐんま未来大学,KK-D46,全文,,,概 1 2 4,,5,,2 4,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.gmu.ac.jp/wp2024/wp-content/uploads/2026/04/34043f66b5d94372de66857abc670765.pdf
+KK-U29,群馬医療福祉大学,KK-D48 KK-D47 KK-D49,一部,,,概 6 7 9,,3,,5 8,2027年4月施行の規程への言及あり。現行の適用範囲を要確認。,https://www.shoken-gakuen.jp/pdf/ai-guidelines/ai-guidelines-gakusei.pdf
+KK-U30,高崎健康福祉大学,KK-D39,全文,,,概 7,,,,5 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.takasaki-u.ac.jp/public/76877
+KK-U31,高崎商科大学,KK-D52,全文,,,概 4 7,,4,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tuc.ac.jp/docs/AI_gaidorain.pdf
+KK-U34,共愛学園前橋国際大学,KK-D40,全文,,,概 2 3 5 6,,,,2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kyoai.ac.jp/information/20230720-7970/
+KK-U35,東京福祉大学,KK-D44,一部,,○,概 4,,,,概 2 3,対象を限定した資料。学部の通常課題に適用できる全学資料が別にあるか。,https://www.tokyo-fukushi.ac.jp/foreignstudent/images/pdf/2026fsmanual_jp.pdf#page=7
+ST-U01,埼玉大学,ST-D02 ST-D01,一部,,,概 5 6 8 9,,6,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.saitama-u.ac.jp/media/20230727AIguideline.pdf
+ST-U02,埼玉県立大学,ST-D21,全文,,,概 3 5 6,,,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.spu.ac.jp/Portals/0/2026kyomu/%E7%94%9F%E6%88%90AI/%E7%94%9F%E6%88%90AI%E3%81%AE%E5%88%A9%E6%B4%BB%E7%94%A8%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E5%9F%BA%E6%9C%AC%E6%96%B9%E9%87%9D%EF%BC%882026%E6%94%B9%E8%A8%82%E7%89%88%EF%BC%89.pdf
+ST-U03,浦和大学,ST-D03,全文,,,概 3 5,,3,4,3,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.urawa.ac.jp/urawa-info/important/8992
+ST-U05,埼玉医科大学,ST-D47,全文,,,概,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.saitama-med.ac.jp/albums/abm.php?d=412&f=abm00008778.pdf&n=%E4%BF%9D%E5%8C%BB_%E5%AD%A6%E7%94%9F%E4%BE%BF%E8%A6%A7_2026%E5%B9%B4%E5%BA%A6_Web%E7%94%A8.pdf#page=131
+ST-U07,埼玉工業大学,ST-D07 ST-D06,全文,,,概 5,,概 3,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.sit.ac.jp/news/230615_1/
+ST-U08,十文字学園女子大学,ST-D10 ST-D09,一部,,,概 5 6 7,,7,,,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.jumonji-u.ac.jp/campuslife/ai_guidelines/
+ST-U09,城西大学,ST-D12 ST-D11,一部,,,概 6,,,,2 3,指示がなくても使用範囲を明記。利用そのものの許可とは区別する。,https://www.josai.ac.jp/news-archive/aboutcgpt/
+ST-U10,尚美学園大学,ST-D15,一部,,,概 3 4 5,,概,4,4,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://library.shobi-u.ac.jp/lib/ja/reportguide
+ST-U11,駿河台大学,ST-D16,全文,,,概 5,,5,,3,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.surugadai.ac.jp/news/001166.html
+ST-U12,聖学院大学,ST-D22 ST-D17,全文,,,概 4,3,3,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.seigakuin-univ.ac.jp/news/197/
+ST-U14,日本栄養大学,ST-D18,全文,,,3 5,2,概 3,,,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.eiyo.ac.jp/news/2024/041102.html
+ST-U16,東都大学,ST-D32,全文,,,概,,2 6,,4 5,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.tohto.ac.jp/news/4417/
+ST-U18,獨協大学,ST-D36,全文,,,概 3,4,1,,,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.dokkyo.ac.jp/information/2023/20230515006421.html
+ST-U19,日本医療科学大学,ST-D39,全文,,,,,,,概 2,利用の申告や記録とは別に、利用前の条件があるか。,https://www.nims.ac.jp/wp/info/%E5%AD%A6%E7%94%9F%E3%81%AB%E3%82%88%E3%82%8B%E7%94%9F%E6%88%90%E7%B3%BBai%E3%81%AE%E5%88%A9%E7%94%A8%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%B3%A8%E6%84%8F%E7%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/
+ST-U20,日本工業大学,ST-D40,全文,,,概 4,,,,概 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nit.ac.jp/download_file/view/5145/2166
+ST-U24,文教大学,ST-D43,全文,,,概 5,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.bunkyo.ac.jp/news/archive/2023/story_40369.php
+CB-U01,千葉大学,CB-D01,全文,,,概 2 3,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://drive.google.com/file/d/1ZultuLWXNLJ53M43ExrYG8cIfwqcCnCO/view
+CB-U03,放送大学,CB-D05 CB-D06,全文,,,概 3,,,,概 2,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.ouj.ac.jp/gakubu/about/tani-nintei/assets/pdf/Guidelines_for_Handling_Misconduct_at_OUJ.pdf
+CB-U04,愛国学園大学,CB-D73,一部,,○,,,1 2,,概 2,対象を限定した資料。学部の通常課題に適用できる全学資料が別にあるか。,https://aikoku-u.ac.jp/application/files/2817/7847/4369/AGU_international_student_guide26.pdf
+CB-U05,植草学園大学,CB-D07,全文,,,,,,,概 2 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.uekusa.ac.jp/news/90025/
+CB-U06,SBC東京医療大学,CB-D69,一部,,,概,概 3,概,,概 4,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.sbctmu.ac.jp/wordpress/wp-content/uploads/2026/06/%E7%AC%AC43%E5%8F%B7%E5%9B%B3%E6%9B%B8%E9%A4%A8%E5%A0%B1260528.pdf
+CB-U11,神田外語大学,CB-D11,一部,,,概,,,,概 5,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.kandagaigo.ac.jp/kuis/cms/wp-content/uploads/2026/04/2026_handbook_01.pdf
+CB-U12,敬愛大学,CB-D83,全文,,,概 5 6 7 8,,,,概 6,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.u-keiai.ac.jp/information/20230518a/
+CB-U14,三育学院大学,CB-D25,全文,,,概,,,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://saniku.ac.jp/files/64d41b2b350bd898061fa7172c416991ca5785aa.pdf
+CB-U17,城西国際大学,CB-D27,全文,,,概 5,概,,,概 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.jiu.ac.jp/johocenter/09/%E5%9F%8E%E8%A5%BF%E5%9B%BD%E9%9A%9B%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%88%90Al%E5%88%A9%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf
+CB-U18,聖徳大学,CB-D96,要点のみ,,○,概 2,,,,,対象を限定した資料。学部の通常課題に適用できる全学資料が別にあるか。,https://tk.seitoku-u.ac.jp/news/important/%E3%80%90%E5%9C%A8%E5%AD%A6%E7%94%9F%E3%81%AE%E6%96%B9%E3%81%B8%E3%80%91%E8%A9%A6%E9%A8%93%E3%83%BB%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E2%BD%A3%E6%88%90ai/
+CB-U20,千葉科学大学,CB-D29,全文,,,概 7,,3,,概 3 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.cis.ac.jp/2025/10/06/post-1134/
+CB-U22,千葉工業大学,CB-D32,一部,,○,概 1 2 3 4 5,1,,,,対象を限定した資料。学部の通常課題に適用できる全学資料が別にあるか。,https://chibatech.ac.jp/faculty/dl53f30000001n10-att/2026_nendo_zenki_summary.pdf
+CB-U23,千葉商科大学,CB-D33,全文,,,2 4 6,,,,8,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.cuc.ac.jp/news/2023/mstsps000002xag8.html
+CB-U24,中央学院大学,CB-D39,全文,,,,5,概,5,4,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.cgu.ac.jp/campuslife/pc/AIguidelines.html
+CB-U25,東京基督教大学,CB-D85,全文,,,概 6,,,3,4 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tci.ac.jp/info/disclosuretop/academic_info/file/curriculum_guideline_BA_2026.pdf#page=45
+CB-U26,東京情報大学,CB-D43,全文,,,概,,,,概 2 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tuis.ac.jp/campus-life/noticeofusinggenerativeai/
+CB-U27,明海大学,CB-D45,全文,,,概 2 4,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.meikai.ac.jp/news/20230801-2/
+CB-U28,麗澤大学,CB-D48 CB-D49,全文,,,概 6 8 9,,,,3 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://cite.reitaku-u.ac.jp/news/2025-04-01/1268
+CB-U29,和洋女子大学,CB-D92,全文,,,,,概 4,,概,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.wayo.ac.jp/students/news/2025/students_0409
+KN-U01,横浜国立大学,KN-D01 KN-D42,全文,,,概 5,,,,概 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.ynu.ac.jp/hus/kyomu/30235/detail.html
+KN-U02,横浜市立大学,KN-D25,全文,,,概 1 6,8,,概,概 3,文法・つづりの確認に対する開示の例外を、本文の生成まで広げない。,https://www.yokohama-cu.ac.jp/students/edu/dr3e6400000246d4-att/dr3e64000002470y.pdf
+KN-U05,麻布大学,KN-D28,全文,,,7,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.azabu-u.ac.jp/topics/2024/0514_43797.html
+KN-U06,神奈川大学,KN-D29 KN-D45,全文,,,,,,,概 3 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.kanagawa-u.ac.jp/news/details_26552.html
+KN-U07,神奈川工科大学,KN-D30 KN-D71,全文,,,概 5,,4,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kait.jp/news/220.html
+KN-U08,神奈川歯科大学,KN-D72,全文,,,概,,,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kdu.ac.jp/dental/assets/pdf/hogosha/courseGuide2026_5.pdf#page=24
+KN-U10,関東学院大学,KN-D32,全文,,,,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://univ.kanto-gakuin.ac.jp/news/20230517-0001.html
+KN-U11,グローバルBiz専門職大学,KN-D48,全文,,,,7,,,概 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://gpu.ac.jp/wp/wp-content/uploads/2024/05/seiseiAI_policy.pdf
+KN-U12,相模女子大学,KN-D33 KN-D49,全文,,,概 6 8,,4 5 6,4,3,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.sagami-wu.ac.jp/student/class/ai_guide/
+KN-U14,湘南医療大学,KN-D34,全文,,,概 5 6,,概 4,,4,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://sums.ac.jp/pdf/disclosure/02-05ai-usage-commitment.pdf
+KN-U16,湘南工科大学,KN-D36 KN-D75,全文,,,概 4,,,,3 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.shonan-it.ac.jp/campuslife/syllabus/ai_tools/
+KN-U17,昭和音楽大学,KN-D50,全文,,,,,,,概 1,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.tosei-showa-music.ac.jp/files/bb4ccbabb32f74eea2476edfc4f3ab78c8423751.pdf
+KN-U19,星槎大学,KN-D52,全文,,,概,6,,,概 1,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://gred.seisa.ac.jp/cms/wp-content/uploads/2026/11/%E6%98%9F%E6%A7%8E%E5%A4%A7%E5%AD%A6-%E7%94%9F%E6%88%90AI%E5%88%A9%E6%B4%BB%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%8820260619ver.%EF%BC%89.pdf
+KN-U20,洗足学園音楽大学,KN-D55,全文,,,概,8,,8,3 6 7,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.senzoku.ac.jp/music/about/pdf/data/2026/guideline_ai.pdf
+KN-U21,鶴見大学,KN-D57,全文,,,概 5 6,3,2,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tsurumi-u.ac.jp/soshiki/2/231127.html
+KN-U24,東洋英和女学院大学,KN-D59 KN-D60 KN-D79,一部,,,概 6,,7,,2 4 7 9,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.toyoeiwa.ac.jp/daigaku/about/data/generativeai_policy_student.pdf
+KN-U25,日本映画大学,KN-D61,全文,,,,,概,,概 2,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.eiga.ac.jp/wp/wp-content/uploads/2026/11/binran2026.pdf
+KN-U29,横浜商科大学,KN-D63 KN-D64,一部,,,概 3,,概 1 4,,,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.shodai.ac.jp/news-topics/355/
+KN-U30,横浜創英大学,KN-D65,一部,,,,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.soei.ac.jp/wp-content/uploads/2026/10/Binran_Gakubu_2026.pdf
+KN-U31,横浜美術大学,KN-D66,全文,,,,概 1 2 6,,,,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.yokohama-art.ac.jp/news/31351
+KN-U32,横浜薬科大学,KN-D67,全文,,,,,,,概 2 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.hamayaku.ac.jp/currentstudent/affairs/
+KN-U33,ZEN大学,KN-D80,全文,,,6,,2,,,本人の経験や感情を表す活動では扱いが異なる。課題の目的を残す。,https://img.zen-univ.jp/disclosure/10_disclosure-seiseiai.pdf
+TK-U01,東京大学,TK-D01 TK-D02 TK-D03 TK-D04 TK-D05,一部,,,概,,2 5,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://utelecon.adm.u-tokyo.ac.jp/gen-ai/education/ai-use-policy-levels/
+TK-U02,東京科学大学,TK-D07,一部,,,概,,,,2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=2886&contentsId=&contentsDataId=&prevId=&key=2dc55df027ea5c06e52ffe366e7dfb92.pdf&fileName=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6+%E7%94%9F%E6%88%90AI%E5%88%A9%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3
+TK-U03,東京外国語大学,TK-D08 TK-D09 TK-D133,全文,,,概 5,,1 4,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tufs.ac.jp/documents/education/guideline/ai_guideline.pdf
+TK-U05,東京農工大学,TK-D13,全文,,,概 4 5,7,,,,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.tuat.ac.jp/documents/tuat/NEWS/info/AIGuideline_20260202.pdf
+TK-U08,お茶の水女子大学,TK-D15,全文,,,概 6,概,1,概 5,2 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.ocha.ac.jp/campuslife/menu/002/001/d017883.html
+TK-U09,電気通信大学,TK-D16,全文,,,4,,,,概 2 3 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.uec.ac.jp/news/announcement/2023/20230725_5328.html
+TK-U10,一橋大学,TK-D17,全文,,,3 5,1,6,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,http://www.hit-u.ac.jp/1284wp/wp-content/uploads/2023/10/89a662cd6ce7d39f0d62a3727d1977c7-1.pdf
+TK-U100,東洋学園大学,TK-D98,要点のみ,,,概,,,,概 2 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.tyg.jp/info/detail.html?id=17383
+TK-U101,二松学舎大学,TK-D99,一部,,,概 2 3 4 5,,概 5,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nishogakusha-u.ac.jp/about/disclosure/common/pdf/guideline2026.pdf
+TK-U102,日本大学,TK-D100,要点のみ,,,概 2,,,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nihon-u.ac.jp/blog/2023/05/13914/
+TK-U105,日本社会事業大学,TK-D101,全文,,,,,,,概 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.jcsw.ac.jp/information/entry-2075.html
+TK-U106,日本獣医生命科学大学,TK-D102 TK-D128 TK-D129 TK-D130,全文,,,概 1 5 6 10,,10,9,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.nvlu.ac.jp/wp-content/uploads/2024/09/Guidelines-for-Usage-of-Generative-AI-at-Nippon-Veterinary-and-Life-Science-University.pdf
+TK-U107,日本女子大学,TK-D103,全文,,,概 2 4,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www3.jwu.ac.jp/sisc/ss2/files/200_gen/2024/ChatGPT.pdf
+TK-U109,日本赤十字看護大学,TK-D104,全文,,,概 2 6,,概 4,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.redcross.ac.jp/wp/wp-content/uploads/2026/07/Generative_AI_Guidelines_Revised.pdf
+TK-U11,東京都立大学,TK-D18,全文,,,概,,,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tmu.ac.jp/news/topics/36660.html
+TK-U113,文京学院大学,TK-D105,全文,,,,,,,概 1,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.bgu.ac.jp/students/wp-content/uploads/sites/26/2026/05/2913125f55c26526860545638031219b.pdf
+TK-U114,法政大学,TK-D106 TK-D107 TK-D108,一部,,,概 5 7 9,,概 8,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hoseikyoiku.jp/lf/project/view.php?c=topics_view&pk=1687401621
+TK-U115,星薬科大学,TK-D109 TK-D110 TK-D111,全文,○,,4,,,,4,安全なツールを選ぶ推奨と、課題で使える工程を分ける。,https://www.hoshi.ac.jp/kyoiku/aiguideline/
+TK-U116,武蔵大学,TK-D112,全文,,,概 5,,概 4,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.musashi.ac.jp/news/legn3e0000006ocl.html
+TK-U117,武蔵野大学,TK-D114 TK-D113,一部,,,5,,,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.musashino-u.ac.jp/news/detail/20230519-2000.html
+TK-U118,武蔵野音楽大学,TK-D115,全文,,,,,,,3,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.musashino-music.ac.jp/wordpress/wp-content/uploads/2026/01/students_infomation_pdf_06.pdf
+TK-U119,武蔵野美術大学,TK-D116 TK-D117,全文,,,概 1 4 5,,概,,概 2 3,利用の申告や記録とは別に、利用前の条件があるか。,https://www.musabi.ac.jp/news/20260401_03_01/
+TK-U12,青山学院大学,TK-D19,全文,,,概 3 4,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.aoyama.ac.jp/post02/2024/news_20240424_01
+TK-U120,明治大学,TK-D118 TK-D119,全文,,,概 6 7,,,,4,利用の申告や記録とは別に、利用前の条件があるか。,https://www.meiji.ac.jp/ai/ai_guideline.html
+TK-U121,明治学院大学,TK-D120,全文,,,概 3 5 6 7,,3,,3,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.meijigakuin.ac.jp/about/aipolicy/
+TK-U122,明治薬科大学,TK-D121,全文,,,概 4 6,1,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.my-pharm.ac.jp/education/s_aiguideline/
+TK-U125,ヤマザキ動物看護大学,TK-D122,一部,,,概 1 2,,,概 1,概 1,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://univ.yamazaki.ac.jp/Portals/0/pdf/Information%20and%20Guide%202026（学生便覧）.pdf
+TK-U127,立正大学,TK-D123,全文,,,概 3 5,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.ris.ac.jp/campus_life/student_life/generate_ai/huspbv0000000kcm-att/regarding-the-use-of-generative_AI.pdf
+TK-U128,ルーテル学院大学,TK-D124,全文,○,,,,,,4,対人援助で自分の言葉を重視。使用状況の開示が許可を兼ねるかは要確認。,https://www.luther.ac.jp/college/president.html
+TK-U129,和光大学,TK-D125,全文,,,概 4,,,,3,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.wako.ac.jp/news/2023/05/post-151.html
+TK-U13,亜細亜大学,TK-D20,全文,,,概 3 5,,,,2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.asia-u.ac.jp/about/compliance/generative_ai.html
+TK-U130,早稲田大学,TK-D126,全文,,,,,2,,概 4 5,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.waseda.jp/top/news/89507
+TK-U14,跡見学園女子大学,TK-D21,全文,,,概 3 4,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.atomi.ac.jp/univ/wordpress/wp-content/uploads/2023/07/242766461e3b4d827c51d501642d0948.pdf
+TK-U15,桜美林大学,TK-D22,全文,,,5,,,,,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.obirin.ac.jp/about/ai_guideline.html
+TK-U17,嘉悦大学,TK-D23 TK-D24,全文,○,,概 4 5,概 2,,,概 3,論点整理は推奨、課題への直接利用は不正。直接利用に含む工程を確認。,https://www.kaetsu.ac.jp/news/about/17302/
+TK-U18,学習院大学,TK-D25,全文,,,概 4 5 6 7,,,,4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.univ.gakushuin.ac.jp/news/29052.html
+TK-U19,北里大学,TK-D127,全文,,,概 4 7 8,8,2,8,,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.kitasato-u.ac.jp/cdhe/news/download/gen_ai_guidelines_document.pdf
+TK-U20,共立女子大学,TK-D26 TK-D27,全文,,,概 6 8,,,,2,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.kyoritsu-wu.ac.jp/institute_for_promotion/higher_education/news/detail.html?id=6062
+TK-U22,国立音楽大学,TK-D28,全文,,,概 5 6,,,,概 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kunitachi.ac.jp/introduction/data/generative_AI_policy.html
+TK-U23,慶應義塾大学,TK-D29 TK-D30,全文,,,概 3 5,,4,,4,可否不明時の事前確認と、指示がなくても記録を残す規定は別。,https://www.students.keio.ac.jp/com/class/registration/ai-guideline-for-academic-use.html
+TK-U24,工学院大学,TK-D31,全文,,,概 3,,,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kogakuin.ac.jp/news/2023/051002.html
+TK-U25,國學院大學,TK-D32 TK-D33 TK-D34,全文,,,概 6 7,,,,,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://img-kokugakuin.com/wp/wp-content/uploads/2026/12/cde51e239e9c0027cc62ae943eeac751.pdf
+TK-U26,国際基督教大学,TK-D35 TK-D36,全文,,,概 5 6 7,,,,概 4,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.icu.ac.jp/academics/undergraduate/policy/
+TK-U28,国際ファッション専門職大学,TK-D37,全文,,,概 2 5 6 7 10,,,,概 5,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.piif.ac.jp/news/2896/
+TK-U29,国士舘大学,TK-D38,全文,,,概 3 4 5,3,,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kokushikan.ac.jp/current/news/005715.html
+TK-U30,こども教育宝仙大学,TK-D39,全文,,,概,,,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hosen.ac.jp/hosen-news/region/news/university/4643/
+TK-U31,駒澤大学,TK-D40,全文,,,,,,,,利用の申告や記録とは別に、利用前の条件があるか。,https://www.komazawa-u.ac.jp/topics/2023/0427-14264.html
+TK-U32,駒沢女子大学,TK-D41,全文,,,概 2 3 4 5,1,,1,3,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.komajo.ac.jp/uni/guidance/generative-ai.html
+TK-U33,産業能率大学,TK-D42,全文,,○,2,概 1,,,,対象を限定した資料。学部の通常課題に適用できる全学資料が別にあるか。,https://www.sanno.ac.jp/undergraduate/ic/virus.html
+TK-U34,実践女子大学,TK-D43,全文,,,概,,,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.jissen.ac.jp/notice/year2023/20230615_news1.html
+TK-U35,芝浦工業大学,TK-D44,全文,,,概,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.shibaura-it.ac.jp/headline/detail/nid00003130.html
+TK-U36,順天堂大学,TK-D45,全文,,,概 4,,2,概 3,1,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.juntendo.ac.jp/assets/attachmentfile/attachmentfile-file-5424.pdf
+TK-U37,上智大学,TK-D46 TK-D47,全文,,,概 3 4,,概,,概,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://piloti.sophia.ac.jp/assets/uploads/2025/11/GuidelinesGenerativeAI_20251111_J.pdf
+TK-U38,情報経営イノベーション専門職大学,TK-D48,全文,,,概 3 6,,,,,全授業で使う方針が、全課題の全工程で使用を求める意味かを確認。,https://www.i-u.ac.jp/news/20250910/
+TK-U39,昭和医科大学,TK-D49 TK-D50,全文,,,概 6,,,,2 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.showa-u.ac.jp/albums/abm.php?d=7263&f=abm00069513.pdf&n=SHOWA_genAI_guideline.pdf
+TK-U41,昭和薬科大学,TK-D51,全文,,,概 4 6 8,,,6,概 3 8,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.shoyaku.ac.jp/about/public/pdf/generative_ai.pdf
+TK-U44,白百合女子大学,TK-D52 TK-D53 TK-D54,全文,,,概 4 6,,2,,3,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.shirayuri.ac.jp/news/2023/qelo890000000bih-att/a1702341690897.pdf
+TK-U45,杉野服飾大学,TK-D55,全文,,,概 5,,,,概 2 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.sugino-fc.ac.jp/media/20240527_sugino_AI_guide.pdf
+TK-U46,成蹊大学,TK-D56 TK-D57,全文,,,5 7,概,概 2,,,特定の活動に関する制限を、通常課題にも適用する根拠があるか。,https://www.seikei.ac.jp/university/sched/important/2025/000018.html
+TK-U47,成城大学,TK-D58,全文,,,概 6,,,,4 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.seijo.ac.jp/students/inner-info/jtmo42000001a33t.html
+TK-U48,聖心女子大学,TK-D59,一部,,,概 2,,概,,,卒業論文に限った条件。通常レポートの根拠にしない。,https://www.u-sacred-heart.ac.jp/assets/images/about/data/2026_rishyu.pdf
+TK-U52,創価大学,TK-D60,全文,,,概 4 5,2,,,概,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.soka.ac.jp/news/2025/04/ai/
+TK-U56,拓殖大学,TK-D61,全文,,,4 5 6,概 1,,,概 4,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.takushoku-u.ac.jp/newsportal/summary/summary_231124_18958.html
+TK-U57,多摩大学,TK-D62,全文,○,,3,,,,概 4 6,積極活用の方針、出力の直接使用禁止、引用時の出典表示を区別する。,https://www.tama.ac.jp/topics/news/2023/06/post-10849.html
+TK-U58,玉川大学,TK-D63,全文,,,概 3 4 5,,概,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tamagawa.jp/university/news/detail_22039.html
+TK-U60,中央大学,TK-D65 TK-D64,全文,○,,5 6 8,,,,概 5,日常的な利用の推奨と教員が理由を示して制限できる規定を併記する。,https://www.chuo-u.ac.jp/aboutus/efforts/generative_ai/attention/
+TK-U62,帝京大学,TK-D67 TK-D68,全文,,,概 8,,2,6,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.teikyo-u.ac.jp/application/files/2617/0848/4098/ai_policy_02.pdf
+TK-U68,東京医科大学,TK-D69 TK-D70,全文,,,概 4 5,,1,,,学生の選択を尊重する方針と看護学科の確認手続きを区別する。,https://www.tokyo-med.ac.jp/for-students/media/docs/AI-guideline-for-students.pdf
+TK-U69,東京医療学院大学,TK-D71,全文,,,概 6 7,,,,概 4 6,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.u-ths.ac.jp/files/student/2026CampusGuide.pdf
+TK-U70,東京医療保健大学,TK-D72 TK-D132,一部,,,概 4 5,,,,概 3,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.thcu.ac.jp/about/pdf/disclosure/5/guideline2026.pdf
+TK-U74,東京経済大学,TK-D73 TK-D74 TK-D131,全文,,,概 4 5,,,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tku.ac.jp/news/2023/2023-05-10-031.html
+TK-U75,東京工科大学,TK-D75,要点のみ,,,概,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.teu.ac.jp/information/2023.html?id=96
+TK-U76,東京工芸大学,TK-D76,全文,,,概 3,,,,,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.cc.t-kougei.ac.jp/generative-ai/
+TK-U77,東京歯科大学,TK-D77,全文,,,概,,2,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tdc.ac.jp/about/terms/ai-guideline/
+TK-U79,東京純心大学,TK-D78,全文,,,概 6,,4,,概 3 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.t-junshin.ac.jp/univ/wp-content/uploads/Revised-version-of-Generative-AI-Utilization-Guidelines-20240930.pdf
+TK-U81,東京女子大学,TK-D79,全文,,,,,,,5,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.twcu.ac.jp/main/campuslife/aidatascience-center/guideline.html
+TK-U83,東京女子体育大学,TK-D80,全文,,,,概,概 1,,4,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.twcpe.ac.jp/news/college/20230721000008527.html
+TK-U84,東京神学大学,TK-D81,一部,,,,,概,,概 1 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.tuts.ac.jp/wordpress/wp-content/uploads/2026/04/神学部神学科2026年度履修の手引.pdf
+TK-U87,東京造形大学,TK-D82,全文,,,概 6,概,,,概 5,本人の判断に委ねる範囲と、担当教員の別の指示が優先する範囲を確認。,https://www.zokei.ac.jp/news/2023/18898/
+TK-U88,東京通信大学,TK-D83,全文,○,,概 5,,,,4,社会人に必要な力としての推奨と授業担当者の判断を混ぜない。,https://www.internet.ac.jp/wp-content/uploads/2024/10/guideline_ai.pdf
+TK-U89,東京電機大学,TK-D84,全文,,,概 3,,,,概 3 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.dendai.ac.jp/about/tdu/activities/policy_generativeai.html
+TK-U90,東京都市大学,TK-D85 TK-D86 TK-D88,一部,○,,概 7 9,,3,,5,共創の相手という位置付けと授業での指示遵守は両立する。,https://www.tcu.ac.jp/guidance/policies/
+TK-U91,東京農業大学,TK-D90,全文,,,概 4 5 6,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nodai.ac.jp/news/article/aichatgpt/
+TK-U94,東京未来大学,TK-D91,全文,,,5,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.tokyomirai.ac.jp/release/wp-content/uploads/%E5%AF%BE%E8%A9%B1%E5%9E%8BAI%E3%81%AE%E5%88%A9%E7%94%A8%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%9C%AC%E5%AD%A6%E3%81%AE%E6%96%B9%E9%87%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf
+TK-U96,東京理科大学,TK-D92,全文,,,,,,,概,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.tus.ac.jp/today/archive/20230526_0922_1.html
+TK-U97,東邦大学,TK-D93,全文,,,概 5 6 7 8,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.toho-u.ac.jp/upnews/2026/20261001_AI.html
+TK-U98,桐朋学園大学,TK-D94,全文,,,概 2 4,概 1,,,,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://files.microcms-assets.io/assets/fb8be6ddd9ae44beb10b49c9e2d02263/2ec93e55de804bab882f5454b35b8dec/23U_AI_Guideline.pdf
+TK-U99,東洋大学,TK-D96 TK-D95,全文,,,概 3 4 6 7,,,,,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://drive.google.com/file/d/1Dpv4ih2te02NsyR2XUvx8SVUUbq5DaQm/view
+YN-U03,山梨県立大学,YN-D01 YN-D02 YN-D03,全文,,,概 5,4,,4,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.yamanashi-ken.ac.jp/media/generative-ai-gakusei.pdf
+YN-U05,身延山大学,YN-D05,一部,,,概 2,,1,,2 3,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.min.ac.jp/img/pdf/handbook-2026-r5.pdf
+YN-U06,山梨英和大学,YN-D06,全文,,,概 4,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.yamanashi-eiwa.ac.jp/post-50513/
+YN-U07,山梨学院大学,YN-D07,全文,,,概 5 6,1,,,概,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.ygu.ac.jp/news/2022/
+NG-U03,新潟大学,NG-D01,全文,,,概,2,概,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.niigata-u.ac.jp/news/2023/409517/
+NG-U04,三条市立大学,NG-D02,全文,,,概 4,,,,5,自己判断で使う方針。課題での例外と本人の責任の範囲を確認。,https://www.sanjo-u.ac.jp/info/2510/
+NG-U05,長岡造形大学,NG-D03,一部,,,概,4,,,概 2 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nagaoka-id.ac.jp/wp-content/uploads/2026/04/guide-lerning_2026.pdf
+NG-U09,敬和学園大学,NG-D04,全文,,,概 5,,,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.keiwa-c.ac.jp/aipolicy/
+NG-U10,長岡大学,NG-D05,全文,,,5 7,6,2,6,,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.nagaokauniv.ac.jp/cms/wp-content/themes/nagaokauniv/file/rishuguide2026.pdf
+NG-U11,長岡崇徳大学,NG-D06,全文,,,概 1 3 5 6,,概 3,,概,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://sutoku-u.ac.jp/cms/wp-content/uploads/2023/12/d32be7cb1098bddeb0f8d352f44c875d.pdf
+NG-U12,新潟医療福祉大学,NG-D07,全文,,,概 2 6,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nuhw.ac.jp/assets/pdf/about/ai_policy_attention.pdf
+NG-U13,新潟薬科大学,NG-D08,全文,,,1,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.nus.ac.jp/news/news-11791/
+NG-U16,新潟国際情報大学,NG-D09,全文,,,概,,,,概 2 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nuis.ac.jp/35156-2/
+NG-U17,新潟産業大学,NG-D10,全文,,,概 3,,,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nsu.ac.jp/wp-content/uploads/2026/07/604810ece6ef4c23be7c3145ed721cd2.pdf
+NG-U20,新潟リハビリテーション大学,NG-D11 NG-D12,全文,,,概 6 7,概,2,概,5,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://nur.ac.jp/reha/wp-content/uploads/6a153cc490c94bcffcd569981a4c9346.pdf
+NN-U01,信州大学,NN-D01 NN-D02 NN-D03,一部,○,,概 5,3,,,,教員が条件を示す責務と、条件が未提示の場合の学生の義務を区別する。,https://www.shinshu-u.ac.jp/news/2023/07/ai.html
+NN-U02,公立諏訪東京理科大学,NN-D04,全文,,,5,,,,概 2 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.sus.ac.jp/topics/20231030_01/
+NN-U04,長野県看護大学,NN-D05,全文,,,概 2 5,5,概 3,5,,本文・主張・結論の生成と、誤字修正や構成支援を分ける。,https://www.nagano-nurs.ac.jp/media/seiseiAI.pdf
+NN-U05,長野県立大学,NN-D06,要点のみ,,,概 2,,,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.u-nagano.ac.jp/media/seiseiaiguidelinever1.pdf
+NN-U06,佐久大学,NN-D07,全文,,,概 6,,,,概 3 4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.saku.ac.jp/wp_saku/wp-content/uploads/2025/07/using_generative_ai_20250716.pdf
+NN-U07,清泉大学,NN-D08,全文,,,,5,,,概 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.seisen-jc.ac.jp/info/2023/07/chat-gpt.php
+NN-U09,松本大学,NN-D09,全文,,,概 6 7 8,,,,5,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.matsumoto-u.ac.jp/research/pdf/GenerationAI_guidelines.pdf
+TY-U01,富山大学,TY-D01,全文,,,概 3 6,4,2 6,,,利用の申告や記録とは別に、利用前の条件があるか。,https://www.u-toyama.ac.jp/wp/wp-content/uploads/2609AI-guideline.pdf
+TY-U02,富山県立大学,TY-D02,全文,○,,概 4 5,,,,,当面は教員の指示を仰ぐ。事前の許可まで必要かは原文で確認する。,https://www.pu-toyama.ac.jp/tpu/wp-content/uploads/2023/05/52e4376a03d5850b288a4d79350a4a78-1-1.pdf
+TY-U03,富山国際大学,TY-D03,全文,,,,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.tuins.ac.jp/wp-content/uploads/2026/05/handbook_2026.pdf
+TY-U04,高岡法科大学,TY-D04,全文,,,概 4,,,,,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.takaoka.ac.jp/14351
+IK-U01,金沢大学,IK-D02 IK-D01,全文,,,2 4,,3,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2025/04/kiitukemasshi_2025.pdf
+IK-U03,石川県立看護大学,IK-D03,全文,,,概 4 6,,2,,5,特定の活動に関する制限を、通常課題にも適用する根拠があるか。,https://www.ishikawa-nu.ac.jp/wp-content/uploads/2026/10/909c419dc08c5a9f4eed6c57d29a01f0.pdf
+IK-U06,金沢医科大学,IK-D04,全文,,,概 5,,,,,特定の活動に関する制限を、通常課題にも適用する根拠があるか。,https://www.kanazawa-med.ac.jp/assets/Student_Usage_Guidelines.pdf
+IK-U08,金沢工業大学,IK-D05,全文,,,概 2 3,,,,4,学生の場面ごとの判断と、課題固有の条件の関係を確認。,https://www.kanazawa-it.ac.jp/campus_guide/2026/chapter_2/list_6/page_5.html
+IK-U10,金沢星稜大学,IK-D06 IK-D07,全文,,,概 4,1,5,1,概 2 5,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://start.seiryo-u.ac.jp/WSR/pdf/ai-guidelines.pdf
+IK-U11,金城大学,IK-D08,全文,,,概,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.kinjo.ac.jp/kjc/wp/wp-content/uploads/2023/06/AI2023.pdf
+IK-U12,北陸大学,IK-D09 IK-D10,全文,,,概 3 5 7,,,,3 8,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hokuriku-u.ac.jp/doc/research/ai_guideline.pdf
+IK-U13,北陸学院大学,IK-D11,全文,,,概 4,,1 2,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hokurikugakuin.ac.jp/univ/wp_univ/wp-content/uploads/2023/12/777e36e77cfb71fa2e1730fddea979ed.pdf
+FI-U01,福井大学,FI-D01,全文,,,2 5,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.u-fukui.ac.jp/cont_life/academic/generative_ai/
+FI-U02,敦賀市立看護大学,FI-D02,全文,,,概,概,,,概 4,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://tsuruga-nu.ac.jp/pages/281/detail=1/b_id=876/r_id=704/
+FI-U03,福井県立大学,FI-D03,全文,,,3 4,,,,概 3,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.fpu.ac.jp/news/d000000zzzzzzzzzzzzzzzzzzzzo_d/fil/R7_ChatGPT.pdf
+FI-U04,仁愛大学,FI-D04,全文,,,概,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.jindai.ac.jp/news/ju-net/joho20230704
+FI-U05,福井医療大学,FI-D05,全文,,,概 3 4 5,6,,,概 2,公式資料で確認。使用可否の明言がない課題も無許可に含む。課題外の意見交換は別。,https://www.fukui-hsu.ac.jp/wp-content/uploads/2024/05/60a6b7e8116c535b3073142ba5aebb81.pdf
+FI-U06,福井工業大学,FI-D06 FI-D07,全文,,,概 4 6 7,,,,概 2 3 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.fukui-ut.ac.jp/introduction/public/ai-guideline/
+GF-U01,岐阜大学,GF-D01,全文,,,概 4 5,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.gifu-u.ac.jp/campus_life/about_g_education/ai.html
+GF-U02,岐阜県立看護大学,GF-D02,全文,,,4,,3,,概 2 6,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.gifu-cn.ac.jp/about/corp/actions/ai.html
+GF-U04,朝日大学,GF-D03,全文,,,概 4,概,,概,5,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.asahi-u.ac.jp/media/ai_guidelines_for_%20students.pdf
+GF-U06,岐阜協立大学,GF-D04,全文,,,5,3,概 5,,概 3 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.gku.ac.jp/campuslife/syllabus/doc/2026_gakubu_youran_1.pdf
+GF-U07,岐阜聖徳学園大学,GF-D05,一部,,,概,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.shotoku.ac.jp/news/040680.html
+SZ-U01,静岡大学,SZ-D01,一部,,,概 2,,概,,概 1 2,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://web.hedc.shizuoka.ac.jp/hedc/wp-content/uploads/2026/03/2026-risyuannai-1.pdf
+SZ-U02,浜松医科大学,SZ-D02,全文,,,概 7,,5,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.hama-med.ac.jp/mt_files/fbe4dc94abb5ef084b864f9ec9336cee.pdf
+SZ-U03,静岡県立大学,SZ-D04,全文,,,6,,,,概 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.u-shizuoka-ken.ac.jp/campuslife/class/ai/
+SZ-U07,静岡産業大学,SZ-D05,一部,,,概 6,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.ssu.ac.jp/campus-life/book2026/?pNo=31
+SZ-U10,聖隷クリストファー大学,SZ-D06 SZ-D07,全文,○,,概 4 6 8,,,,,学部の部分利用は教員に相談。大学院の禁止を学部に広げない。,https://www.seirei.ac.jp/media/aiguidelines_gakubu2.pdf
+SZ-U11,常葉大学,SZ-D08,全文,,,概 3,5,,,4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.tokoha-u.ac.jp/media/20240213_seiseiAI-guideline.pdf
+SZ-U12,浜松学院大学,SZ-D09,全文,○,,概 4 5,,,,概 4,課題にAIの文章を使う場合の例外と、文章を転用しない下調べを区別する。,https://www.hamagaku.ac.jp/hgu/news/6005/
+AI-U02,豊橋技術科学大学,AI-D01,全文,,,5 6 7,,,,概 4,利用の申告や記録とは別に、利用前の条件があるか。,https://www.tut.ac.jp/news/241128-22286.html
+AI-U03,名古屋大学,AI-D02 AI-D03,全文,,,概 6 7 8,,,,概 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nagoya-u.ac.jp/about-nu/declaration/ai/index.html
+AI-U04,名古屋工業大学,AI-D04,全文,,,5 6,,,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nitech.ac.jp/edu/ai.html
+AI-U05,愛知県立大学,AI-D05,全文,,,概 4 5,,,,概 2 5,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.bur.aichi-pu.ac.jp/kyoken/Gudelines_for_Use_of_Generative_AI20261001.pdf
+AI-U07,名古屋市立大学,AI-D06 AI-D07,全文,,,概 3 5,,,,6,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.nagoya-cu.ac.jp/media/AIguide_Stu_ver1.pdf
+AI-U08,愛知大学,AI-D08,全文,,,概 5 6,,,,概 2,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.aichi-u.ac.jp/news/65617
+AI-U11,愛知学院大学,AI-D09 AI-D10 AI-D11,全文,,,概 4 5 8,,,,4,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.agu.ac.jp/guide/ideal/
+AI-U12,愛知学泉大学,AI-D12 AI-D40 AI-D41,全文,,,概 4 6,概,,概,,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.gakusen.ac.jp/nyushi2/news/news_topics/nt_231025.html
+AI-U14,愛知工科大学,AI-D13,全文,,,,,,,4,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.aut.ac.jp/outline/policy/
+AI-U16,愛知淑徳大学,AI-D14,全文,,,概 4,,,,概 2,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.aasa.ac.jp/news/ad2023/028127.html
+AI-U17,愛知東邦大学,AI-D16 AI-D17 AI-D15,全文,,,概 4 6,1,,5,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.aichi-toho.ac.jp/wp-content/uploads/2023/09/%E7%94%9F%E6%88%90AI-%E5%88%A9%E6%B4%BB%E7%94%A8%E6%96%B9%E9%87%9D.pdf
+AI-U18,愛知文教大学,AI-D18 AI-D19,全文,,,概 6 8,概,,概,2 4 5 7 9,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.abu.ac.jp/students/guidline.pdf
+AI-U19,愛知みずほ大学,AI-D20 AI-D21,全文,,,概 5,,,,概 2 3 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.mizuho-c.ac.jp/wp-content/uploads/2023/07/gpt.pdf
+AI-U26,椙山女学園大学,AI-D22,一部,,,概 5,3,,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.sugiyama-u.ac.jp/univ/campus/study/mtcov30000000isu-att/07_kango_rishu_2026.pdf
+AI-U27,星城大学,AI-D23,全文,,,概 4,,,,,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.seijoh-u.ac.jp/news/upfiles/0dcfdba0500bb46ecfd40406ff6bf0ec94294eba.pdf
+AI-U29,中京大学,AI-D24 AI-D25,全文,,,概 3,,6,,概 2 3,指示がない場合の規定は出力をそのまま使った提出に関するもの。,https://www.chukyo-u.ac.jp/student-staff/news/%E3%80%90%E6%95%99%E5%93%A1%E5%90%91%E3%81%91%E3%80%91%E7%94%9F%E6%88%90%E7%B3%BBAI%E3%81%B8%E3%81%AE%E5%AF%BE%E5%BF%9C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf
+AI-U30,中部大学,AI-D26,一部,,,概 4 5 6,,,,概 2 3,利用の申告や記録とは別に、利用前の条件があるか。,https://www.chubu.ac.jp/news/24270/
+AI-U31,東海学園大学,AI-D28,全文,,,概 2 5 6,,,,概 4,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.tokaigakuen-u.ac.jp/pickup/generative-ai/
+AI-U34,豊橋創造大学,AI-D29,全文,,,概,,概,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.sozo.ac.jp/file/pdf_file/2026-univ-rishu.pdf
+AI-U39,名古屋学芸大学,AI-D30 AI-D31,全文,,,概 4 5 6,1 6,概 5,1,概 4,利用の申告や記録とは別に、利用前の条件があるか。,https://moodle.nuas.ac.jp/pluginfile.php/32464/mod_label/intro/%E3%80%90%E5%AD%A6%E7%94%9F%E3%80%91%E6%9C%AC%E5%AD%A6%E3%81%AE%E6%95%99%E8%82%B2%E7%A0%94%E7%A9%B6%E6%B4%BB%E5%8B%95%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%AD%A6%E7%94%9F%E3%81%AE%E7%94%9F%E6%88%90AI%E3%81%AE%E5%88%A9%E6%B4%BB%E7%94%A8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf
+AI-U40,名古屋経済大学,AI-D32,全文,○,,概,,概,,6,代筆やそのままの利用と、視点を得るための対話を区別する。,https://www.nagoya-ku.ac.jp/newsblog/5815/
+AI-U46,名古屋文理大学,AI-D33,全文,,,4 7,5,,5,概 2,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.nagoya-bunri.ac.jp/about/generate_ai_students/
+AI-U48,南山大学,AI-D34,全文,,,概 4 5 7,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://office.nanzan-u.ac.jp/KYOUMU/item/The%20Use%20of%20Generative%20AI%20and%20Key%20Considerations_20260519.pdf
+AI-U50,日本福祉大学,AI-D35 AI-D36,全文,,,5 6,概 1,8,,3 6,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.n-fukushi.ac.jp/users/students/ai-guideline/
+AI-U52,藤田医科大学,AI-D37,全文,,,9,,2,,6,利用の申告や記録とは別に、利用前の条件があるか。,https://www.fujita-hu.ac.jp/about/j93sdv000000bw74-att/j93sdv000000pxij.pdf
+AI-U53,名城大学,AI-D38,全文,○,,6 7 8,概 1,,,6,思考整理の推奨や大学指定のツールだけでは、個々の課題の可否は決まらない。,https://www.meijo-u.ac.jp/itc/info/pdf/rules_12.pdf
+ME-U01,三重大学,ME-D01,全文,,,概 7,,,,6,利用の申告や記録とは別に、利用前の条件があるか。,https://www.mie-u.ac.jp/students/20230530AIryuuijikou.pdf
+ME-U03,皇學館大学,ME-D02,全文,,,,,,,概 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.kogakkan-u.ac.jp/about/pdf/AI_guidelines.pdf
+ME-U06,四日市大学,ME-D03,全文,,,概 6 7 8,6,,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.yokkaichi-u.ac.jp/yokkaichi-info/wp-content/uploads/2026/07/GenerativeAI_guidelines_v2.0_2026.pdf
+ME-U07,四日市看護医療大学,ME-D04,全文,,,概 4,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.y-nm.ac.jp/main/wp-content/themes/y-nm/assets/pdf/campuslife/ai.pdf
+SG-U01,滋賀大学,SG-D01 SG-D02,全文,,,3 4 6,,,,3,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.shiga-u.ac.jp/information/cooperation-plannin/generative_ai/ai_basic-concept/
+SG-U02,滋賀医科大学,SG-D03 SG-D04 SG-D05,全文,,,5,,4,,4,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.shiga-med.ac.jp/introduction/ai
+SG-U03,滋賀県立大学,SG-D06 SG-D07,全文,,,概 5 6 7,,1,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.usp.ac.jp/info2/items/AIguideline_students_3.pdf
+SG-U04,成安造形大学,SG-D08,全文,,,概 3,,,,2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.seian.ac.jp/wp/wp-content/uploads/2025/02/45ba2c3e197677eb4b7007c2d4441b31.pdf
+SG-U06,長浜バイオ大学,SG-D09,全文,,,概 4 5 7,,概,,概 3,提出物での利用を勧める方針と、教員が別に指示した場合の優先関係を残す。,https://www.u-presscenter.jp/article/25719
+SG-U08,びわこ成蹊スポーツ大学,SG-D10 SG-D11,全文,,,概 3,概,概 2,概 3,概 2 3 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://biwako-seikei.jp/target/students/pdf/generative_ai.pdf
+KT-U01,京都大学,KT-D01 KT-D02,全文,,,概 5 7 9,1 2,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://oei.kyoto-u.ac.jp/use-of-generative-ai/ai-guideline/
+KT-U02,京都教育大学,KT-D03,全文,,,概 2,,,,,サポート対象のサービスと、課題で使用できるかを区別する。,https://www.kyokyo-u.ac.jp/c_ipc/news/349.html
+KT-U03,京都工芸繊維大学,KT-D04,全文,,,概 6 7,,,,概 3 5,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.kit.ac.jp/wp/wp-content/uploads/2025/04/generativeAI.pdf
+KT-U05,京都府立大学,KT-D05,全文,,,概 5,,,,2 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kpu.ac.jp/media/20230703aiguidline.pdf
+KT-U06,京都府立医科大学,KT-D07 KT-D06,全文,,,概 5 6 7 8,,5,,4 5,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.kpu-m.ac.jp/doc/library/files/40547.pdf
+KT-U08,大谷大学,KT-D08,全文,,,概 3 4 7,,2,,概 4,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.otani.ac.jp/iqa/nab3mq0000088fzw-att/sfpjr7000001b10x.pdf
+KT-U09,京都医療科学大学,KT-D09,全文,,,概 3,,,,概,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.kyoto-msc.jp/campus_life/ai_guideline/
+KT-U10,京都外国語大学,KT-D10,全文,,,概 4 5,,,概 7,,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.kufs.ac.jp/news/detail.html?id=8XmyLKqO
+KT-U13,京都芸術大学,KT-D11,全文,,,3 4 5 6,,2 6,,,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.kyoto-art.ac.jp/info/ai-policy/
+KT-U14,京都光華大学,KT-D12,全文,,,3 5,,,概,概 2,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.koka.ac.jp/news/14360/
+KT-U15,京都産業大学,KT-D13 KT-D14,全文,,,概 4 5,,,,概 4 6,利用の申告や記録とは別に、利用前の条件があるか。,https://www.kyoto-su.ac.jp/torikumi/ai-basic-stance/ai-guideline/
+KT-U17,京都精華大学,KT-D15,全文,,,概 3 4,,,,概 3,利用の申告や記録とは別に、利用前の条件があるか。,https://www.kyoto-seika.ac.jp/about/report/gjh1lq00000029dg-att/ai_guidelines.pdf
+KT-U18,京都先端科学大学,KT-D16,全文,○,,概,,,,概 4,自習への活用推奨と、課題へのそのままの転用禁止を区別する。,https://www.kuas.ac.jp/news/23414/
+KT-U19,京都橘大学,KT-D17,全文,,,4,3,,3,概 2,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.tachibana-u.ac.jp/assets/img/mt/a842c582bae6c2827833726d963b40251517dcbf.pdf
+KT-U20,京都ノートルダム女子大学,KT-D18,全文,,,概,,4,,概,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.notredame.ac.jp/nd/instsec/class/
+KT-U21,京都美術工芸大学,KT-D19,全文,,,概 3,,,,概 3 4,利用の申告や記録とは別に、利用前の条件があるか。,https://www.kyobi.ac.jp/img/pdf/2-8-2_2026.pdf
+KT-U26,同志社大学,KT-D20 KT-D21,全文,,,概 4 5,,1,,3 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.doshisha.ac.jp/students/learning_genai/index.html
+KT-U27,同志社女子大学,KT-D22,全文,,,概 3,,,,概 2 3,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.dwc.doshisha.ac.jp/current/generative_AI
+KT-U28,花園大学,KT-D23,一部,,,概 2,,,,概,特定の活動に関する制限を、通常課題にも適用する根拠があるか。,https://www.hanazono.ac.jp/for_student/test_grades/regular_exam/
+KT-U29,佛教大学,KT-D24 KT-D25 KT-D26,全文,,,概 4,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.bukkyo-u.ac.jp/news/info/20230728-26340.html
+KT-U30,平安女学院大学,KT-D27,全文,,,概 4 6 7,,2,,3 5,公式資料で確認。教員の指示がなければガイドラインに従って利用する。,https://www.heian.ac.jp/topics/20260930
+KT-U32,立命館大学,KT-D28,全文,,,概 4,,2 4,,4 6,2027年4月開講科目からの扱い。現行の授業と分ける。,https://www.ritsumei.ac.jp/file.jsp?id=686918
+KT-U33,龍谷大学,KT-D29,全文,,,概 4 5,,,,3,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.ryukoku.ac.jp/nc/news/entry-17641.html
+OS-U01,大阪大学,OS-D01,全文,,,,,概 1,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.osaka-u.ac.jp/ja/news/topics/2023/04/17001
+OS-U02,大阪教育大学,OS-D02,全文,,,概 4 6,,,,概 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://osaka-kyoiku.ac.jp/Portals/0/files/academic/20230601_ai_consideration.pdf
+OS-U03,大阪公立大学,OS-D03 OS-D04,要点のみ,,,概 1 3 4,,,,概 2,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://lms.omu.ac.jp/pluginfile.php/126/mod_forum/attachment/311473/%E2%91%A2%E3%80%90%E5%AD%A6%E7%94%9F%E7%94%A8%E3%80%91%E7%94%9F%E6%88%90AI%E3%82%AB%E3%82%99%E3%82%A4%E3%83%88%E3%82%99%E3%83%A9%E3%82%A4%E3%83%B3_240415%E6%8E%B2%E8%BC%89.pdf?forcedownload=1
+OS-U04,藍野大学,OS-D05 OS-D06,全文,,,5,,,,概 2 5 6,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://univ.aino.ac.jp/topics/2023/08/1048.php
+OS-U06,追手門学院大学,OS-D07,全文,,,概 4 6 7,,,,概 3 7,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.otemon.ac.jp/education/teaching/study/pdf/change/2026/ai_guidelines.pdf
+OS-U08,大阪医科薬科大学,OS-D08 OS-D09 OS-D10 OS-D11,全文,,,概 2 4 6,,,,概,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.ompu.ac.jp/about/g-ai/index.html
+OS-U10,大阪大谷大学,OS-D12,全文,,,,,,,概 1,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.osaka-ohtani.ac.jp/iz/uploads/files/17113751676243af01def8d9db.pdf
+OS-U11,大阪音楽大学,OS-D13,全文,,,概,,,,概 1 2 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.daion.ac.jp/news/seiseiai230920/
+OS-U12,大阪学院大学,OS-D14,全文,,,概,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.ogu.ac.jp/genai/
+OS-U15,大阪経済法科大学,OS-D15,全文,,,概 5,,,,概 3,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.keiho-u.ac.jp/news/2023/20230705.html
+OS-U16,大阪芸術大学,OS-D16,全文,,,概 6,2,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.osaka-geidai.ac.jp/whatsnew/useofai
+OS-U17,大阪工業大学,OS-D17,全文,,,概 5,2,,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.oit.ac.jp/news/notice/Information9355.html
+OS-U20,大阪産業大学,OS-D19 OS-D18,全文,,,概 6,,,,概 4,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.osaka-sandai.ac.jp/about/public/ai_policy.html
+OS-U21,大阪歯科大学,OS-D20,全文,,,概 2 4 5 7,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.osaka-dent.ac.jp/about/prof/20261126AIguideline.pdf
+OS-U24,大阪女学院大学,OS-D21,全文,,,4,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.wilmina.ac.jp/2356
+OS-U26,大阪成蹊大学,OS-D22,一部,,,概 5 8,,,,概 2 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://univ.osaka-seikei.jp/students/pdf/guide_univ.pdf?ver=260401
+OS-U28,大阪体育大学,OS-D23 OS-D24 OS-D25,全文,,,5 7,概,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.ouhs.jp/wp/wp-content/uploads/ai_guideline_2604.pdf
+OS-U29,大阪電気通信大学,OS-D26,全文,,,概,,,,4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.osakac.ac.jp/campuslife/guide/ai-guideline/
+OS-U31,大阪人間科学大学,OS-D27,全文,,,5,5,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.ohs.ac.jp/fiscal/2024/12970/
+OS-U35,関西大学,OS-D28 OS-D29,全文,,,概 4 6 7,1,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kansai-u.ac.jp/ja/about/pr/news/info/2026/11/post_94994.html
+OS-U36,関西医科大学,OS-D30,全文,,,概 3,概 3,,,概 4,公式資料で確認。情報収集は制限せず、AIで完成させた課題を自分の成果として示すことは禁止。,https://www.kmu.ac.jp/news/20260614ai.html
+OS-U38,関西外国語大学,OS-D31,全文,,,,,,,概,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.kansaigaidai.ac.jp/info/assets/file/info.disclosure.publication.policies08.pdf
+OS-U40,近畿大学,OS-D32,全文,,,6,1,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.kindai.ac.jp/news-pr/important/_upload/261001.pdf
+OS-U43,四天王寺大学,OS-D33,全文,,,,6,,,概,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.shitennoji.ac.jp/important/652/
+OS-U44,摂南大学,OS-D34,全文,,,概 5,,,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.setsunan.ac.jp/about/activity/ai-policy/
+OS-U48,宝塚大学,OS-D35,全文,,,4,2,,,3,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.takara-univ.ac.jp/about/generative-ai.html
+OS-U49,帝塚山学院大学,OS-D36,全文,,,概,概 1,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tezuka-gu.ac.jp/wp-content/uploads/2023/09/%E7%94%9F%E6%88%90AI%E3%81%AE%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf
+OS-U50,梅花女子大学,OS-D37,全文,,,概 2 3,,,,概,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.baika.ac.jp/assets/pdf/aboutus/approach/ai_guidelines.pdf
+OS-U52,阪南大学,OS-D38 OS-D39,全文,,,概 4 6 7,,4,,3 4 5,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.hannan-u.ac.jp/gaiyou/mrrf43000000hel6-att/llinfi00000vbh4v.pdf
+OS-U54,桃山学院大学,OS-D40,一部,,,概 3 5 7,,,,概 3,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.andrew.ac.jp/newstopics3/2024/jbo7mq000000fixz.html
+OS-U55,森ノ宮医療大学,OS-D41,一部,,,概 3 4,,,,4,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.morinomiya-u.ac.jp/images/ckupload/files/%E6%A3%AE%E3%83%8E%E5%AE%AE%E5%8C%BB%E7%99%82%E5%A4%A7%E5%AD%A62026%E5%AD%A6%E7%94%9F%E4%BE%BF%E8%A6%A7%E6%89%8B%E5%B8%B3(11).pdf#page=62
+OS-U56,大和大学,OS-D42,全文,,,6,概 3,,概,概 3 5,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.yamato-u.ac.jp/wp/wp-content/uploads/2023/09/ai_katsuyo2023.pdf
+HG-U01,神戸大学,HG-D01,全文,,,概 3,,1,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kobe-u.ac.jp/ja/announcement/20240321-63519/
+HG-U02,兵庫教育大学,HG-D02 HG-D03,全文,,,概 6 7,,概 2,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hyogo-u.ac.jp/info/5299045.php
+HG-U04,神戸市外国語大学,HG-D04 HG-D05,全文,,,概 6,1,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kobe-cufs.ac.jp/campuslife/files/20250701_common_guideline_generetavie_AI_jp.pdf
+HG-U06,兵庫県立大学,HG-D06,全文,,,概 4 6,5,,5,2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.u-hyogo.ac.jp/c78f72c4cc5287759a925e12962a96a79662fe1d.pdf
+HG-U14,甲南大学,HG-D07,全文,,,概 6 7,,4,,概 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.konan-u.ac.jp/kyohmu/aao/book/2026/2026konan-u_guidebook.pdf#page=102
+HG-U15,甲南女子大学,HG-D08,全文,,,概 4 8 9,,5 10,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.konan-wu.ac.jp/download/ai_guideline
+HG-U17,神戸学院大学,HG-D09,全文,,,5,,,,3,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.kobegakuin.ac.jp/news/b4252246afe2af0feb90.html
+HG-U19,神戸国際大学,HG-D10,全文,,,,2,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.kobe-kiu.ac.jp/wp-content/themes/kiu/pdf/rules_for_using_generative_ai.pdf
+HG-U20,神戸松蔭大学,HG-D11,全文,,,概 4,3,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.shoin.ac.jp/guide/philosophy/policy/ai_usagerules.html
+HG-U21,神戸女学院大学,HG-D12,全文,,,5,,概 3,,概 5,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.kobe-c.ac.jp/news/230523chatgpt/
+HG-U22,神戸女子大学,HG-D13,全文,,,5,2 6,4,6,,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.kobe-wu.ac.jp/news-events/article/article-202305080002878/
+HG-U23,神戸親和大学,HG-D14 HG-D15,全文,,,概 4 6 7 8,,,,概 6,利用の申告や記録とは別に、利用前の条件があるか。,https://www.kobe-shinwa.ac.jp/campuslife/ai/
+HG-U24,神戸常盤大学,HG-D16,全文,,,,2,,,概 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://kobe-tokiwa.jp/news/79d167af9c48840589cbe01f5c49663d03ef3211.pdf
+HG-U26,園田学園大学,HG-D17,全文,,,4,1,,,,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.sonoda-u.ac.jp/campuslife/ai-guidelines
+HG-U29,姫路獨協大学,HG-D18,全文,,,概 4 5,5,,,4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.himeji-du.ac.jp/news/2023/09/30323/
+HG-U31,兵庫医科大学,HG-D19,全文,,,,,,,概 3 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.hyo-med.ac.jp/files/20250328/026f2828a42e629601e465cecbca40b80ec7d24b.pdf#page=70
+HG-U32,武庫川女子大学,HG-D20 HG-D21,全文,,,概 4 5 7,1,3,,概 3,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://info.mukogawa-u.ac.jp/publicity/alertsdownload?id=311&file=2&extension=.pdf
+HG-U33,流通科学大学,HG-D22,要点のみ,,,概 3,,,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.umds.ac.jp/230508-2/
+NR-U01,奈良教育大学,NR-D01,全文,,,,,,,3,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.nara-edu.ac.jp/students/AIchuuikanki.pdf
+NR-U04,奈良県立医科大学,NR-D02,全文,,,概,,,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.naramed-u.ac.jp/university/nyushijoho/gakuseiseikatu/documents/seiseikeaiguideline.pdf
+NR-U05,畿央大学,NR-D03,全文,,,概 4 5,概,,概,4,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.kio.ac.jp/wpmlmain/wp-content/uploads/2026/12/20261201_AIriyou.pdf
+NR-U07,天理大学,NR-D04,全文,,,概 3,1,,,概 2,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.tenri-u.ac.jp/about/guideline/generative-ai/
+NR-U08,奈良大学,NR-D05,全文,,,,1,3,,3 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.nara-u.ac.jp/2025aiguidezantei.pdf
+WK-U01,和歌山大学,WK-D01,全文,,,概 5 6,3,2,3,4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.wakayama-u.ac.jp/_files/00719933/ChatGPT.pdf
+WK-U02,和歌山県立医科大学,WK-D02,全文,○,,概 4 6,,,,4,事前に指示を仰ぐ規定と無許可使用の禁止がある。対象工程を原文で確認する。,https://www.wakayama-med.ac.jp/gakunai/files/seiseiAI.pdf
+WK-U04,和歌山信愛大学,WK-D03,全文,,,概,,,,概 1 2,特定の活動に関する制限を、通常課題にも適用する根拠があるか。,https://www.wsu.ac.jp/cms/wp_shinai/wp-content/uploads/wsu_rishu_tebiki_edu_2026.pdf
+TT-U01,鳥取大学,TT-D01 TT-D02,全文,,,概 5 7,,,,概 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.tottori-u.ac.jp/about/effort/ai/
+SM-U02,島根県立大学,SM-D01,全文,,,概 4 7,,,,概 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.u-shimane.ac.jp/files/uploads/%E7%94%9F%E6%88%90AI%E6%B4%BB%E7%94%A8%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%EF%BC%88%E5%AD%A6%E7%94%9F%E5%90%91%E3%81%91%EF%BC%89%EF%BC%88ver.%201.0%EF%BC%89_1.pdf
+OY-U01,岡山大学,OY-D01 OY-D02,全文,,,概 1,,,,概 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.inec.okayama-u.ac.jp/topics/topics02/
+OY-U02,岡山県立大学,OY-D03,全文,,,概 3 4 8,7,,7,,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.oka-pu.ac.jp/cms/wp-content/uploads/2023/11/20231120_seiseikeiai_guideline.pdf
+OY-U06,岡山商科大学,OY-D04,一部,,,4 6,概,概 3,概,4,構成・結論を生成させない規定は卒業論文が対象。通常課題の記述と分ける。,https://www.osu.ac.jp/cms/wp-content/uploads/2026/06/23_disclosures-rule_20260622.pdf
+OY-U07,岡山理科大学,OY-D05 OY-D06,全文,,,概 4 5 6,,2 3,2,3,利用の申告や記録とは別に、利用前の条件があるか。,https://www.ous.ac.jp/topics/detail.php?id=3556
+OY-U08,川崎医科大学,OY-D07 OY-D08,全文,,,4 5 9,,,,5,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://m.kawasaki-m.ac.jp/outline/public_ai.php
+OY-U10,環太平洋大学,OY-D09,全文,,,概 4 5,,,4,概 2,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://ipu-japan.ac.jp/ipu/wp-content/uploads/2024/05/df2716330e4d16b757f3bf4f4eb9d79a.pdf
+OY-U11,吉備国際大学,OY-D10,全文,,,,概 1,,,,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://kiui.jp/files/uploads/ai_2025.pdf
+OY-U12,倉敷芸術科学大学,OY-D11,全文,,,概 3 5,,2,,概 2 4,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.kusa.ac.jp/images/1002ai.pdf
+OY-U15,就実大学,OY-D12,全文,,,概 7,6,,6,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.shujitsu.ac.jp/news/detail/6282
+OY-U16,中国学園大学,OY-D13,要点のみ,,,概 1,,,,概 2,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.cjc.ac.jp/gakuen/12743.html
+OY-U17,ノートルダム清心女子大学,OY-D14,全文,,,概 6,,,,4,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.ndsu.ac.jp/images/blog/16887765712c8575c577536adc20e263a62133b116/16887765712c8575c577536adc20e263a62133b116_1001.pdf
+HS-U01,広島大学,HS-D02 HS-D01,全文,,,概 5 8,,6,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://momiji.hiroshima-u.ac.jp/momiji-top/learning/generative_ai.html
+HS-U03,尾道市立大学,HS-D03,全文,,,概 3 6 7,,6,,概 3 4 6,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.onomichi-u.ac.jp/campus_life/generativeAI.html
+HS-U05,広島市立大学,HS-D04,一部,,,,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.hiroshima-cu.ac.jp/uploads/2022/03/98860614456942d1334eeb59172df88a-20260814082349201.pdf
+HS-U07,エリザベト音楽大学,HS-D05,全文,,,概 2 3,,,,概 2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.eum.ac.jp/about/AI20231208.pdf
+HS-U08,日本赤十字広島看護大学,HS-D06 HS-D07 HS-D08,全文,,,概 5 7,,2,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.jrchcn.ac.jp/soshiki/2/12695.html
+HS-U11,広島工業大学,HS-D09,全文,○,,,,,,概 3,情報の検証や批判的分析を求める記述と、レポートへの転用の扱いを分ける。,https://www.it-hiroshima.ac.jp/news/2024/05/ai-2.html
+HS-U12,広島国際大学,HS-D10,全文,,,概 3 4 6,6,,6,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hirokoku-u.ac.jp/news/ai.html
+HS-U13,広島修道大学,HS-D11,全文,,,概 4,,概 3,,3,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.shudo-u.ac.jp/zaigaku/news/20230509President.html
+HS-U17,福山大学,HS-D12,全文,,,概 1 5,4,,,概 2 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.fukuyama-u.ac.jp/campuslife/crc/crc_ict/
+HS-U18,福山平成大学,HS-D13,全文,,,概 1 3 5,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.heisei-u.ac.jp/campuslife/ai-guideline/%E7%A6%8F%E5%B1%B1%E5%B9%B3%E6%88%90%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%88%90AI%E3%81%AE%E3%82%AB%E3%82%99%E3%82%A4%E3%83%88%E3%82%99%E3%83%A9%E3%82%A4%E3%83%B3.pdf
+HS-U19,安田女子大学,HS-D14,要点のみ,,,,概 1,,概 1,,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.yasuda-u.ac.jp/info/page/ai.html
+HS-U20,広島女学院大学,HS-D15,全文,,,概 2 3 4 5,,概 3,,概 3 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.hju.ac.jp/news/2023/09/ai-ver-1-0.php
+YG-U01,山口大学,YG-D01,全文,,,概 2 4,,,,概 2,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://ds0n.cc.yamaguchi-u.ac.jp/~k-kyoumu/wp-content/uploads/risyu_1/risyu_1_2026.pdf
+YG-U04,周南公立大学,YG-D02,全文,,,概,,,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.shunan-u.ac.jp/student/lecture/lecinfo/
+YG-U06,宇部フロンティア大学,YG-D03,全文,,,概 4,,1,,概 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.frontier-u.jp/wp-content/uploads/2026/09/a1de04d3c7e8667deffc021ccdb1cf0a.pdf
+YG-U10,山口学芸大学,YG-D04,全文,,,概 3 4 5 6,5,1,5,概 2,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.y-gakugei.ac.jp/infomation/1317/
+TU-U01,徳島大学,TU-D01 TU-D02,全文,,,概 2 5 6 7 8,9,9,9,3,公式資料で確認。指示がない場合の教員への確認は推奨。義務に読み替えない。,https://www.tokushima-u.ac.jp/campus/education/guideline.html
+TU-U03,四国大学,TU-D03,要点のみ,,,概 1,,,,概 1,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.shikoku-u.ac.jp/news/important/20230518-3.html
+TU-U04,徳島文理大学,TU-D04,全文,,,4,概,,,概 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.bunri-u.ac.jp/info/2023071400027/
+KA-U01,香川大学,KA-D01,全文,,,概 4,,,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kagawa-u.ac.jp/files/9616/9294/3744/AI.pdf
+KA-U02,香川県立保健医療大学,KA-D02,一部,,,概 3,,,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kagawa-puhs.ac.jp/about/pdf/handbook.pdf
+EH-U01,愛媛大学,EH-D01 EH-D02,全文,,,4 5,,,,4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.ehime-u.ac.jp/tp_20231116_kyo/
+EH-U02,愛媛県立医療技術大学,EH-D03,全文,,,概,,,,2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.epu.ac.jp/event/2023/08/ai.html
+EH-U04,松山大学,EH-D04,全文,,,概 4 5,概,概,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.matsuyama-u.ac.jp/life/kyomu/kyomu/
+KC-U01,高知大学,KC-D04 KC-D01,一部,○,,概 1 2 3,,,,概,成績に直接関わるレポートでの未承認利用と、試験の明示的な許可条件を分ける。,https://www.kochi-u.ac.jp/education-support/courses/learning-guide/
+KC-U02,高知県立大学,KC-D02,全文,,,概 5,,,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.u-kochi.ac.jp/site/daigaku-annai/ai.html
+KC-U03,高知工科大学,KC-D03,全文,,,概,3,,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kochi-tech.ac.jp/disclosure/univ/ai.html
+FK-U01,九州大学,FK-D01 FK-D02 FK-D03,全文,,,概 4 5 8,,,,概 3 4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://mirai.kyushu-u.ac.jp/topics/1463/
+FK-U02,九州工業大学,FK-D04,全文,,,概 2 3 4,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kyutech.ac.jp/campuslife/entry-9875.html
+FK-U03,福岡教育大学,FK-D05 FK-D06,全文,,,概 4 5 7 8,,5,,概 2 7,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.fukuoka-edu.ac.jp/information/u28vtn00000012lz-att/u28vtn00000012mv.pdf
+FK-U10,九州国際大学,FK-D07,全文,,,概,1,1,,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kiu.ac.jp/wp-content/uploads/2016/06/KIU_Generation_AI_usageGuidelines.pdf
+FK-U17,純真学園大学,FK-D08,全文,,,概 2 3 6,1,,,3,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.junshin-u.ac.jp/assets/files/GenerativeAIGuidelines_forStudents.pdf
+FK-U18,西南学院大学,FK-D09,全文,,,概 4 6,,6,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.seinan-gu.ac.jp/campuslife/class/fo0flp0000005aj2-att/251125_seiseiaiguideline.pdf
+FK-U19,西南女学院大学,FK-D10,全文,,,概 3 4 5,,,,概 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.seinan-jo.ac.jp/guide/message/
+FK-U21,第一薬科大学,FK-D11,全文,,,5,1,,,概 4,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.daiichi-cps.ac.jp/assets/uploads/2023/09/AI_guideline_20230905.pdf
+FK-U24,西日本工業大学,FK-D12,全文,,,概 4,,,,3 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www3.nishitech.ac.jp/burger_editor/burger_editor/dl/1210__MV9saWZlLWd1aWRlbGluZXMyMDI2.pdf
+FK-U26,日本赤十字九州国際看護大学,FK-D13,全文,,,3,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.jrckicn.ac.jp/wp/wp-content/uploads/2023/06/f3c306ad7ed04acefde40d7d2dc79193.pdf
+FK-U27,日本経済大学,FK-D14,全文,,,概 3 5 7,概,1,概,2 6,補助利用の推奨と生成物の課題利用を区別。概要と短文で禁止対象の表現が異なるので原文を再確認。,https://www.jue.ac.jp/information/generation-ai-guideline/
+FK-U28,福岡大学,FK-D15,全文,,,概 4 5,3,,3,2 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.fukuoka-u.ac.jp/news/24/03/07134506.html
+FK-U29,福岡看護大学,FK-D16,全文,,,概 4,,,,概 2 3 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://n.fdcnet.ac.jp/news/archives/337
+FK-U30,福岡工業大学,FK-D17,全文,,,,,,概 2,3,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.fit.ac.jp/pdf/fd/2023/seiseiaishishin20231025.pdf
+FK-U33,福岡歯科大学,FK-D18,一部,,,,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://lanm.fdcnet.ac.jp/m365/copilot-chat/
+FK-U34,福岡女学院大学,FK-D19,全文,,,2,,,,概 2 3,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.fukujo.ac.jp/university/news/archives/1378
+FK-U36,令和健康科学大学,FK-D20,全文,,,概,,概,,概 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.rhs-u.ac.jp/rhs/wp-content/uploads/2024/06/%E3%80%87%E5%AD%A6%E7%94%9F%E5%90%91%E3%81%91%E7%94%9F%E6%88%90AI%E3%81%AE%E5%88%A9%E6%B4%BB%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3.pdf
+FK-U37,サイバー大学,FK-D21 FK-D22,全文,,,概 3 6 7 8 10 11,1,3,,概 5,条件が示されない場合も思考を補うか代替するかで判断。報告の任意性とは別。,https://www.cyber-u.ac.jp/pdf/about/generative-ai_guideline_std.pdf
+SA-U01,佐賀大学,SA-D01 SA-D02,全文,,,概 6,,,,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.sc.admin.saga-u.ac.jp/chatgpt.html
+SA-U03,西九州大学,SA-D04 SA-D03,全文,○,,概 7,4 5,5,,4,教育・研究・地域貢献での推進方針から、課題での無条件の許可は導けない。,https://www.nisikyu-u.ac.jp/uploads/ck/root/files/aiguideline.pdf
+NS-U01,長崎大学,NS-D01,全文,○,,概,,,,概 2 3,レポートへの流用不可と授業での指示遵守を区別。流用の範囲を原文で確かめる。,https://www.nagasaki-u.ac.jp/ja/news/news3948.html
+NS-U02,長崎県立大学,NS-D02,全文,,,概 10,,4 5,6,3 5 6,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.sun.ac.jp/cms_data/media/36550b9e796095b8ea17211261f9e9ac45e0f543.pdf
+NS-U03,活水女子大学,NS-D03,全文,,,1 4 6,,3,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.kwassui.ac.jp/university/lib/pdf/jouhoukoukai/AIriyoushishin2026.pdf
+NS-U06,長崎国際大学,NS-D04,要点のみ,,,,,,,概 1,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www1.niu.ac.jp/topics/important/2023/5660.html
+NS-U07,長崎純心大学,NS-D05,全文,,,概 3 4,,概,,,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.n-junshin.ac.jp/univ/profile/principle/policy/
+KM-U01,熊本大学,KM-D01 KM-D02,全文,,,概 5 6,,,,概 2 3 4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kumamoto-u.ac.jp/whatsnew/jouhou/gai_gakusei
+KM-U04,九州ルーテル学院大学,KM-D03 KM-D04 KM-D05,全文,,,概 4 5 6 8,,3 7,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.klc.ac.jp/news/1123/
+KM-U05,熊本学園大学,KM-D06 KM-D07,全文,,,概 4 6 7,,,,概 2 4 6,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.kumagaku.ac.jp/gakusei/risyu/shiken
+KM-U06,熊本保健科学大学,KM-D08 KM-D09,全文,,,概 3 4,,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kumamoto-hsu.ac.jp/top_news/news/109/
+OT-U01,大分大学,OT-D01,全文,,,概 2 4,,2,,2,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.oita-u.ac.jp/01oshirase/ai_20230501.html
+OT-U02,大分県立看護科学大学,OT-D02,全文,,,概 3,,,,,提出物に関する注意や制限とは別に、準備や推敲の可否を示しているか。,https://www.oita-nhs.ac.jp/soshiki/11/generativeai.html
+OT-U03,日本文理大学,OT-D03,全文,,,概 4,5,,,3 4,確認先と時点は何か。必須の手続きか、迷ったときの助言か。,https://www.nbu.ac.jp/topics/post.php?169015656921042=all=1
+OT-U05,立命館アジア太平洋大学,OT-D04,全文,,,概 4 6,,2,,,事前の許可や指示が必要な範囲と、例外の条件は何か。,https://www.apu.ac.jp/academic/assets/file/class_info/policyforAI/Precautions_for_using_AI_in_education_and_learning_J.pdf
+MZ-U01,宮崎大学,MZ-D01 MZ-D02,全文,,,4 6,,,,概 3 6,補助的な利用の説明は、評価される課題にもどこまで適用されるか。,https://www.miyazaki-u.ac.jp/manabi-jim/7e2b6d2a2be96ef031f4bdd83ca2c2be7960c6d6.pdf
+MZ-U03,宮崎公立大学,MZ-D03,全文,,,概 6,,,,概 4 5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.miyazaki-mu.ac.jp/mediafile/e7da5416f03ace43586701f96d2735b1.pdf
+MZ-U04,九州医療科学大学,MZ-D04 MZ-D05 MZ-D06,全文,,,概 5 6 8,,,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.phoenix.ac.jp/parent/generative-ai-guidelines
+MZ-U06,宮崎国際大学,MZ-D07,全文,,,6,,,,,学部の通常課題で、指示がない場合に適用できる規定があるか。,https://www.miu.ac.jp/news/archives/11395/
+MZ-U07,宮崎産業経営大学,MZ-D08,全文,,,概 4,概 1,,,概 3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.miyasankei-u.ac.jp/2023-05-12/14303/
+KG-U01,鹿児島大学,KG-D01 KG-D02 KG-D03 KG-D04,全文,,,概 2 5,,6,,3,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.kagoshima-u.ac.jp/education/ai-2.html
+KG-U02,鹿屋体育大学,KG-D05,全文,,,概,3,,3,概,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.nifs-k.ac.jp/news/information/75800/
+KG-U05,志學館大学,KG-D06,全文,,,概 5,概,2,,概,作成や代行に関する制限は、発想や自分の文章の校正にまで及ぶか。,https://www.shigakukan.ac.jp/information/%e7%94%9f%e6%88%90ai%ef%bc%88%e4%ba%ba%e5%b7%a5%e7%9f%a5%e8%83%bd%ef%bc%89%e3%81%ae%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/
+OW-U01,琉球大学,OW-D01 OW-D02,全文,○,,7 8,,,,4,教育・研究・業務の別に示された例から、学生の課題に適用する条件を確認する。,https://www.u-ryukyu.ac.jp/wp-content/uploads/2023/09/24d2480c1e7aa390d164d4efb33f3df9.pdf
+OW-U03,沖縄県立芸術大学,OW-D03,全文,,,概,,6,,4,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.okigei.ac.jp/news/opua_generative-ai_guidelines.html
+OW-U04,名桜大学,OW-D04,全文,,,概 6,,,3,5,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://www.meio-u.ac.jp/student/assets/ai_1.pdf
+OW-U07,沖縄国際大学,OW-D05 OW-D06,一部,,,概 5 9,,2 5,,,授業ごとの指示が出ていない場合に、学生が取る行動まで定めているか。,https://p1.ssl-dl.jp/dl/79457-0142d6a67aa9311476b1c7bf213316f7
